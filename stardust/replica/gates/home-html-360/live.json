@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cliffordchance.com/home.html",
+  "width": 360,
+  "at": "2026-12-07T12:00:30.232Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-07T12:00:30.232Z",
+    "height": 8479
+  }
+}

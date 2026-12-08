@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Migration result</title>
+<link rel="stylesheet" href="spectrum.css">
+<style>
+  body { background-color: var(--spectrum-bg-app); }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; }
+  header { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .meta { color: var(--spectrum-text-subdued); margin: 0 0 24px; }
+  .spectrum-panel { margin-bottom: 16px; }
+  .spectrum-panel-header { margin: 0; padding: 0 16px; }
+  details.spectrum-panel > summary { cursor: pointer; list-style: none; }
+  details.spectrum-panel > summary::-webkit-details-marker { display: none; }
+  details.spectrum-panel > summary > h2 { margin: 0; font: inherit; }
+  details.spectrum-panel > summary > h2::before { content: "\25B8"; display: inline-block; width: 1em; margin-right: 6px; color: var(--spectrum-text-subdued); }
+  details.spectrum-panel[open] > summary > h2::before { content: "\25BE"; }
+  .panel-body { padding: 16px; }
+  .panel-body > :last-child { margin-bottom: 0; }
+  .bar { height: 8px; border-radius: 9999px; background-color: var(--spectrum-gray-200); overflow: hidden; }
+  .bar span { display: block; height: 100%; background-color: var(--spectrum-accent-bg); }
+  ol.steps { list-style: none; padding: 0; margin: 0; }
+  ol.steps li { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 0; }
+  ol.steps li + li { border-top: 1px solid var(--spectrum-gray-200); }
+  details summary { cursor: pointer; }
+  table.pages { margin-top: 8px; }
+  table.pages td { word-break: break-all; }
+  table.pages td .spectrum-badge { word-break: normal; }
+  @media (max-width: 400px) { table.pages th, table.pages td { padding: 8px 4px; } }
+  table { width: 100%; border-collapse: collapse; }
+  th, td { padding: 8px; text-align: left; border-bottom: 1px solid var(--spectrum-gray-200); }
+  th { color: var(--spectrum-text-subdued); font-weight: 700; }
+  .panel-body h3 { margin: 16px 0 4px; }
+  ol.todo { padding-left: 20px; margin: 0 0 16px; }
+  ol.todo li { margin: 6px 0; }
+  ul.all { columns: 2; margin: 4px 0; padding-left: 18px; }
+  .spectrum-panel-header .spectrum-badge { margin-left: 8px; vertical-align: middle; }
+  #blocks-used table.blocks { table-layout: fixed; }
+  #blocks-used table.blocks th:nth-child(1) { width: 26%; }
+  #blocks-used table.blocks th:nth-child(2) { width: 32%; }
+  #blocks-used td { overflow-wrap: break-word; vertical-align: top; }
+  #blocks-used td:last-child { overflow-wrap: anywhere; }
+  #blocks-used tr.group td { border-top: 1px solid var(--spectrum-gray-300); }
+  #blocks-used td.block { font-weight: 700; }
+  #blocks-used .block-pages { display: block; font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .variant { display: inline-block; padding: 0 6px; margin: 0 4px 2px 0; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-sm); font-family: var(--spectrum-font-code); }
+  #blocks-used .variant-inline { font-family: var(--spectrum-font-code); font-weight: 400; color: var(--spectrum-text-subdued); }
+  #blocks-used .default, #blocks-used .blocks-count { color: var(--spectrum-text-subdued); }
+  #blocks-used .default { font-style: italic; }
+  #blocks-used .blocks-count { margin: 0; }
+  #blocks-used button.more { padding: 0; border: 0; background: none; color: var(--spectrum-text-accent); font: inherit; cursor: pointer; text-decoration: underline; }
+  #blocks-used .blocks-popover { width: min(520px, 90vw); max-height: 80vh; overflow: auto; overflow-wrap: anywhere; padding: 16px 20px; border: 1px solid var(--spectrum-gray-300); border-radius: var(--spectrum-radius-lg); background-color: var(--spectrum-bg-layer-1); box-shadow: var(--spectrum-shadow-elevated); }
+  #blocks-used .blocks-popover::backdrop { background-color: color-mix(in srgb, var(--spectrum-gray-900) 35%, transparent); }
+  #blocks-used .popover-head { display: flex; justify-content: space-between; align-items: start; gap: 12px; }
+  #blocks-used .popover-head h3 { margin: 0; }
+  #blocks-used ul.popover-pages { columns: 2; padding-left: 20px; margin: 12px 0 0; }
+  #blocks-used ul.popover-pages li { padding: 4px 0; break-inside: avoid; }
+  /* A browser without the popover API would show every page list inline; ':popover-open' is invalid there. */
+  @supports not selector(:popover-open) {
+    #blocks-used .blocks-popover, #blocks-used .more { display: none; }
+  }
+  #blocks-used .bp-radio { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  #blocks-used .bp-page, #blocks-used .bp-range { display: none; }
+  #blocks-used .pager { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; flex-wrap: wrap; }
+  #blocks-used .labels { display: flex; flex-wrap: wrap; gap: 4px; }
+  #blocks-used .bp-radio:focus-visible ~ .pager label { outline: 2px solid var(--spectrum-focus-ring); }
+  #bp-1:checked ~ table .bp-page-1 { display: table-row-group; }
+  #bp-1:checked ~ .pager .bp-range-1 { display: inline; }
+  #bp-1:checked ~ .pager label[for="bp-1"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+  #bp-2:checked ~ table .bp-page-2 { display: table-row-group; }
+  #bp-2:checked ~ .pager .bp-range-2 { display: inline; }
+  #bp-2:checked ~ .pager label[for="bp-2"] { background-color: var(--spectrum-gray-200); font-weight: 700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Migration result</h1>
+    <span class="spectrum-badge spectrum-badge--positive">Ready</span>
+  </header>
+  <p class="meta">Source site: <a href="https://www.cliffordchance.com/" target="_blank" rel="noopener">https://www.cliffordchance.com/</a><br>Preview site: <a href="https://main--1b59072c--aemcoder.aem.page/" target="_blank" rel="noopener">https://main--1b59072c--aemcoder.aem.page/</a><br>Finished: 2026-12-07 22:25 UTC</p>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>What's done</h2></summary>
+    <div class="panel-body">
+      <p>All 100 pages are live on the new platform and match the current site&#39;s design, including the header menus and search panel. The overview dashboard and delivery report are ready.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Next steps</h2></summary>
+    <div class="panel-body">
+      <p>We are wrapping up the handover, including the decisions that stay with you on search, client sign-in and turning on analytics and consent.</p>
+      <ol class="todo">
+        <li><strong>Make it yours.</strong> Move this result into your own site and GitHub repository: use <strong>Make it yours</strong> on this migration in AEM Coder.</li>
+        <li><strong>Review the pages</strong> on the <a href="https://main--1b59072c--aemcoder.aem.page/" target="_blank" rel="noopener">preview site</a>.</li>
+        <li><strong>Switch on analytics and tags</strong> when you are ready: see <em>Before you switch them on</em> under Analytics and tags.</li>
+      </ol>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Pages</h2></summary>
+    <div class="panel-body">
+      <p>This migration covers 100 pages. 100 of 100 are published on the preview site; 100 have passed the side-by-side check against the original.</p>
+      <details>
+        <summary>100 pages in this migration</summary>
+        <table class="pages">
+          <thead><tr><th>Source page</th><th>On the preview site</th><th>Status</th></tr></thead>
+          <tbody>
+          <tr><td><a href="https://www.cliffordchance.com/home.html" target="_blank" rel="noopener">https://www.cliffordchance.com/home.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/home" target="_blank" rel="noopener">Clifford Chance | Global Law Firm</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/au.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/au.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/au" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/be.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/be.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/be" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/br.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/br.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/br" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/cn.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/cn.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cn" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/cz.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/cz.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cz" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/de.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/de.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/de" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/es.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/es.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/es" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/fr.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/fr.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/fr" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/gb.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/gb.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/gb" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/it.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/it.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/it" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/jp.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/jp.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/jp" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/lu.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/lu.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/lu" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ma.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ma.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ma" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/nl" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/pl.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/pl.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/pl" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ro.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ro.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ro" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ru.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ru.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ru" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/sa.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/sa.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sa" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/sg.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/sg.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sg" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/tr.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/tr.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/tr" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/us.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/us.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/us" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/ae.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/ae.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ae" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/au.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/au.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/au" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/be.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/be.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/be" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/br.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/br.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/br" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/cn.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/cn.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cn" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/cz.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/cz.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cz" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/de.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/de.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/de" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/es.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/es.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/es" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/fr.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/fr.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/fr" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/gb.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/gb.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/gb" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/it.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/it.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/it" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/jp.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/jp.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/jp" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/lu.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/lu.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/lu" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/ma.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/ma.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ma" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/nl.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/nl.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/nl" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/pl.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/pl.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/pl" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/ro.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/ro.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ro" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/ru.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/ru.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ru" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/sg.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/sg.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/sg" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/tr.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/tr.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/tr" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/partners/us.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/partners/us.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/us" target="_blank" rel="noopener">People</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ahmed-shafiek" target="_blank" rel="noopener">Ahmed Shafiek</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/angad-chaturvedi.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/angad-chaturvedi.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/angad-chaturvedi" target="_blank" rel="noopener">Angad Chaturvedi</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/emma_milne.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/emma_milne.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/emma-milne" target="_blank" rel="noopener">Emma Milne</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gareth-dray" target="_blank" rel="noopener">Gareth Dray</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ilaria-ribis.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ilaria-ribis.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ilaria-ribis" target="_blank" rel="noopener">Ilaria Ribis</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/james-dadford.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/james-dadford.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/james-dadford" target="_blank" rel="noopener">James Dadford</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/massimiliano-valli.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/massimiliano-valli.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/massimiliano-valli" target="_blank" rel="noopener">Massimiliano Valli</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nader-koudsi" target="_blank" rel="noopener">Nader Koudsi</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/oonagh-mccullagh.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/oonagh-mccullagh.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/oonagh-mccullagh" target="_blank" rel="noopener">Oonagh McCullagh</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/paul-langley.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/paul-langley.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/paul-langley" target="_blank" rel="noopener">Paul Langley</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/prachi-trivedi.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/prachi-trivedi.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/prachi-trivedi" target="_blank" rel="noopener">Prachi Trivedi</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/rachael-petersen.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/rachael-petersen.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/rachael-petersen" target="_blank" rel="noopener">Rachael Petersen</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sima-al-baterni.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sima-al-baterni.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sima-al-baterni" target="_blank" rel="noopener">Sima Al Baterni</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/suzanne-dand.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/suzanne-dand.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/suzanne-dand" target="_blank" rel="noopener">Suzanne Dand</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/vany-attarian.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/vany-attarian.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/vany-attarian" target="_blank" rel="noopener">Vany Attarian</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gibbs-johnson.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gibbs-johnson.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gibbs-johnson" target="_blank" rel="noopener">Gibbs Johnson</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicholas-chan.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicholas-chan.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicholas-chan" target="_blank" rel="noopener">Nicholas Chan</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/noor-alkooheji.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/noor-alkooheji.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/noor-alkooheji" target="_blank" rel="noopener">Noor AlKooheji</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/kimberly-ng" target="_blank" rel="noopener">Kimberly Ng</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tosin-murana.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tosin-murana.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tosin-murana" target="_blank" rel="noopener">Tosin Murana</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gavin_goodwin.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gavin_goodwin.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gavin-goodwin" target="_blank" rel="noopener">Gavin Goodwin</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adrian-low.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adrian-low.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adrian-low" target="_blank" rel="noopener">Adrian Low</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tom-lloyd.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tom-lloyd.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tom-lloyd" target="_blank" rel="noopener">Tom Lloyd</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sher-khan.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sher-khan.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sher-khan" target="_blank" rel="noopener">Sher Khan</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/greg-jehle" target="_blank" rel="noopener">Greg Jehle</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/callum-gribbin" target="_blank" rel="noopener">Callum Gribbin</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/inaamul-laher" target="_blank" rel="noopener">Inaamul Laher</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stephen-chance" target="_blank" rel="noopener">Stephen Chance</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/damon-dae-il-kim" target="_blank" rel="noopener">Damon Dae-Il Kim</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/jonathan-roux" target="_blank" rel="noopener">Jonathan Roux</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/mhairi-cruickshank" target="_blank" rel="noopener">Mhairi Cruickshank</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/josh-morrison" target="_blank" rel="noopener">Josh Morrison</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/aishah-bashir" target="_blank" rel="noopener">Aishah Bashir</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tanvi-pahwa" target="_blank" rel="noopener">Tanvi Pahwa</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sami-rahim" target="_blank" rel="noopener">Sami Rahim</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stavros-paterakis" target="_blank" rel="noopener">Stavros Paterakis</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sophie-larsen" target="_blank" rel="noopener">Sophie Larsen</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/victoria-st-amour" target="_blank" rel="noopener">Victoria St-Amour</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicole-buncher" target="_blank" rel="noopener">Nicole Buncher</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marya-manna" target="_blank" rel="noopener">Marya Manna</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/saby-mahmud" target="_blank" rel="noopener">Saby Mahmud</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marius-fritz" target="_blank" rel="noopener">Marius Fritz</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/cheuk-yin-cheung" target="_blank" rel="noopener">Cheuk yin Cheung</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/belinda-brady" target="_blank" rel="noopener">Belinda Brady</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/terrence-moloney" target="_blank" rel="noopener">Terrence Moloney</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/serena-chang" target="_blank" rel="noopener">Serena Chang</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/maya-al-qazaz" target="_blank" rel="noopener">Maya Al Qazaz</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nabeela-afifi" target="_blank" rel="noopener">Nabeela Afifi</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/pearl-mahaga" target="_blank" rel="noopener">Pearl Mahaga</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/alekhya-prakash" target="_blank" rel="noopener">Alekhya Prakash</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adil-tirmizey" target="_blank" rel="noopener">Adil Tirmizey</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ibrahim-hassan" target="_blank" rel="noopener">Ibrahim Hassan</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/daniel-corban" target="_blank" rel="noopener">Daniel Corban</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          <tr><td><a href="https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html" target="_blank" rel="noopener">https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html</a></td><td><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/matthew-judkins" target="_blank" rel="noopener">Matthew Judkins</a></td><td><span class="spectrum-badge spectrum-badge--positive">Checked</span></td></tr>
+          </tbody>
+        </table>
+      </details>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Page templates</h2></summary>
+    <div class="panel-body">
+      <table>
+        <thead><tr><th>Template</th><th>Pages</th><th>Desktop</th><th>Mobile</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Home page</td><td>1</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>People directories</td><td>45</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+          <tr><td>Lawyer profiles</td><td>54</td><td>—</td><td>—</td><td><span class="spectrum-badge">Not recorded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" id="blocks-used">
+    <summary class="spectrum-panel-header"><h2>Blocks used</h2></summary>
+    <div class="panel-body">
+      <p>7 blocks in 7 variants across 100 pages. These are the building blocks your authors will work with.</p>
+      <input type="radio" name="blocks-page" id="bp-1" class="bp-radio" checked>
+      <input type="radio" name="blocks-page" id="bp-2" class="bp-radio">
+      <table class="blocks">
+        <thead><tr><th>Block</th><th>Variant</th><th>Pages</th></tr></thead>
+        <tbody class="bp-page bp-page-1">
+          <tr class="group"><td class="block">contact-details<span class="block-pages">54 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-0-0">View 54 pages</button></td></tr>
+          <tr class="group"><td class="block">news-cards<span class="block-pages">54 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-1-0">View 54 pages</button></td></tr>
+          <tr class="group"><td class="block">profile-header<span class="block-pages">54 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-2-0">View 54 pages</button></td></tr>
+          <tr class="group"><td class="block">people-finder<span class="block-pages">45 pages</span></td><td><span class="default">default</span></td><td><button class="more" popovertarget="blocks-pages-3-0">View 45 pages</button></td></tr>
+          <tr class="group"><td class="block">hero-carousel<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--1b59072c--aemcoder.aem.page/home" target="_blank" rel="noopener">Clifford Chance | Global Law Firm</a></td></tr>
+        </tbody>
+        <tbody class="bp-page bp-page-2">
+          <tr class="group"><td class="block">insight-cards<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--1b59072c--aemcoder.aem.page/home" target="_blank" rel="noopener">Clifford Chance | Global Law Firm</a></td></tr>
+          <tr class="group"><td class="block">news-strip<span class="block-pages">1 page</span></td><td><span class="default">default</span></td><td><a href="https://main--1b59072c--aemcoder.aem.page/home" target="_blank" rel="noopener">Clifford Chance | Global Law Firm</a></td></tr>
+        </tbody>
+      </table>
+      <nav class="pager" aria-label="Pages of blocks"><span class="bp-range bp-range-1">Blocks 1–5 of 7</span><span class="bp-range bp-range-2">Blocks 6–7 of 7</span><div class="labels"><label for="bp-1" class="spectrum-button spectrum-button--quiet">1</label><label for="bp-2" class="spectrum-button spectrum-button--quiet">2</label></div></nav>
+      <div popover id="blocks-pages-0-0" class="blocks-popover" aria-labelledby="blocks-pages-0-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-0-0-title">contact-details <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 54 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-0-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ahmed-shafiek" target="_blank" rel="noopener">Ahmed Shafiek</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/angad-chaturvedi" target="_blank" rel="noopener">Angad Chaturvedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/emma-milne" target="_blank" rel="noopener">Emma Milne</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gareth-dray" target="_blank" rel="noopener">Gareth Dray</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ilaria-ribis" target="_blank" rel="noopener">Ilaria Ribis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/james-dadford" target="_blank" rel="noopener">James Dadford</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/massimiliano-valli" target="_blank" rel="noopener">Massimiliano Valli</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nader-koudsi" target="_blank" rel="noopener">Nader Koudsi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/oonagh-mccullagh" target="_blank" rel="noopener">Oonagh McCullagh</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/paul-langley" target="_blank" rel="noopener">Paul Langley</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/prachi-trivedi" target="_blank" rel="noopener">Prachi Trivedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/rachael-petersen" target="_blank" rel="noopener">Rachael Petersen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sima-al-baterni" target="_blank" rel="noopener">Sima Al Baterni</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/suzanne-dand" target="_blank" rel="noopener">Suzanne Dand</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/vany-attarian" target="_blank" rel="noopener">Vany Attarian</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gibbs-johnson" target="_blank" rel="noopener">Gibbs Johnson</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicholas-chan" target="_blank" rel="noopener">Nicholas Chan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/noor-alkooheji" target="_blank" rel="noopener">Noor AlKooheji</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/kimberly-ng" target="_blank" rel="noopener">Kimberly Ng</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tosin-murana" target="_blank" rel="noopener">Tosin Murana</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gavin-goodwin" target="_blank" rel="noopener">Gavin Goodwin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adrian-low" target="_blank" rel="noopener">Adrian Low</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tom-lloyd" target="_blank" rel="noopener">Tom Lloyd</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sher-khan" target="_blank" rel="noopener">Sher Khan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/greg-jehle" target="_blank" rel="noopener">Greg Jehle</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/callum-gribbin" target="_blank" rel="noopener">Callum Gribbin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/inaamul-laher" target="_blank" rel="noopener">Inaamul Laher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stephen-chance" target="_blank" rel="noopener">Stephen Chance</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/damon-dae-il-kim" target="_blank" rel="noopener">Damon Dae-Il Kim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/jonathan-roux" target="_blank" rel="noopener">Jonathan Roux</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/mhairi-cruickshank" target="_blank" rel="noopener">Mhairi Cruickshank</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/josh-morrison" target="_blank" rel="noopener">Josh Morrison</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/aishah-bashir" target="_blank" rel="noopener">Aishah Bashir</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tanvi-pahwa" target="_blank" rel="noopener">Tanvi Pahwa</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sami-rahim" target="_blank" rel="noopener">Sami Rahim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stavros-paterakis" target="_blank" rel="noopener">Stavros Paterakis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sophie-larsen" target="_blank" rel="noopener">Sophie Larsen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/victoria-st-amour" target="_blank" rel="noopener">Victoria St-Amour</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicole-buncher" target="_blank" rel="noopener">Nicole Buncher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marya-manna" target="_blank" rel="noopener">Marya Manna</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/saby-mahmud" target="_blank" rel="noopener">Saby Mahmud</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marius-fritz" target="_blank" rel="noopener">Marius Fritz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/cheuk-yin-cheung" target="_blank" rel="noopener">Cheuk yin Cheung</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/belinda-brady" target="_blank" rel="noopener">Belinda Brady</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/terrence-moloney" target="_blank" rel="noopener">Terrence Moloney</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/serena-chang" target="_blank" rel="noopener">Serena Chang</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/maya-al-qazaz" target="_blank" rel="noopener">Maya Al Qazaz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nabeela-afifi" target="_blank" rel="noopener">Nabeela Afifi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/pearl-mahaga" target="_blank" rel="noopener">Pearl Mahaga</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/alekhya-prakash" target="_blank" rel="noopener">Alekhya Prakash</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adil-tirmizey" target="_blank" rel="noopener">Adil Tirmizey</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ibrahim-hassan" target="_blank" rel="noopener">Ibrahim Hassan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/daniel-corban" target="_blank" rel="noopener">Daniel Corban</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/matthew-judkins" target="_blank" rel="noopener">Matthew Judkins</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-1-0" class="blocks-popover" aria-labelledby="blocks-pages-1-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-1-0-title">news-cards <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 54 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-1-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ahmed-shafiek" target="_blank" rel="noopener">Ahmed Shafiek</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/angad-chaturvedi" target="_blank" rel="noopener">Angad Chaturvedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/emma-milne" target="_blank" rel="noopener">Emma Milne</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gareth-dray" target="_blank" rel="noopener">Gareth Dray</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ilaria-ribis" target="_blank" rel="noopener">Ilaria Ribis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/james-dadford" target="_blank" rel="noopener">James Dadford</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/massimiliano-valli" target="_blank" rel="noopener">Massimiliano Valli</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nader-koudsi" target="_blank" rel="noopener">Nader Koudsi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/oonagh-mccullagh" target="_blank" rel="noopener">Oonagh McCullagh</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/paul-langley" target="_blank" rel="noopener">Paul Langley</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/prachi-trivedi" target="_blank" rel="noopener">Prachi Trivedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/rachael-petersen" target="_blank" rel="noopener">Rachael Petersen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sima-al-baterni" target="_blank" rel="noopener">Sima Al Baterni</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/suzanne-dand" target="_blank" rel="noopener">Suzanne Dand</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/vany-attarian" target="_blank" rel="noopener">Vany Attarian</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gibbs-johnson" target="_blank" rel="noopener">Gibbs Johnson</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicholas-chan" target="_blank" rel="noopener">Nicholas Chan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/noor-alkooheji" target="_blank" rel="noopener">Noor AlKooheji</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/kimberly-ng" target="_blank" rel="noopener">Kimberly Ng</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tosin-murana" target="_blank" rel="noopener">Tosin Murana</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gavin-goodwin" target="_blank" rel="noopener">Gavin Goodwin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adrian-low" target="_blank" rel="noopener">Adrian Low</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tom-lloyd" target="_blank" rel="noopener">Tom Lloyd</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sher-khan" target="_blank" rel="noopener">Sher Khan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/greg-jehle" target="_blank" rel="noopener">Greg Jehle</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/callum-gribbin" target="_blank" rel="noopener">Callum Gribbin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/inaamul-laher" target="_blank" rel="noopener">Inaamul Laher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stephen-chance" target="_blank" rel="noopener">Stephen Chance</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/damon-dae-il-kim" target="_blank" rel="noopener">Damon Dae-Il Kim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/jonathan-roux" target="_blank" rel="noopener">Jonathan Roux</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/mhairi-cruickshank" target="_blank" rel="noopener">Mhairi Cruickshank</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/josh-morrison" target="_blank" rel="noopener">Josh Morrison</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/aishah-bashir" target="_blank" rel="noopener">Aishah Bashir</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tanvi-pahwa" target="_blank" rel="noopener">Tanvi Pahwa</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sami-rahim" target="_blank" rel="noopener">Sami Rahim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stavros-paterakis" target="_blank" rel="noopener">Stavros Paterakis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sophie-larsen" target="_blank" rel="noopener">Sophie Larsen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/victoria-st-amour" target="_blank" rel="noopener">Victoria St-Amour</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicole-buncher" target="_blank" rel="noopener">Nicole Buncher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marya-manna" target="_blank" rel="noopener">Marya Manna</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/saby-mahmud" target="_blank" rel="noopener">Saby Mahmud</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marius-fritz" target="_blank" rel="noopener">Marius Fritz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/cheuk-yin-cheung" target="_blank" rel="noopener">Cheuk yin Cheung</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/belinda-brady" target="_blank" rel="noopener">Belinda Brady</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/terrence-moloney" target="_blank" rel="noopener">Terrence Moloney</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/serena-chang" target="_blank" rel="noopener">Serena Chang</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/maya-al-qazaz" target="_blank" rel="noopener">Maya Al Qazaz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nabeela-afifi" target="_blank" rel="noopener">Nabeela Afifi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/pearl-mahaga" target="_blank" rel="noopener">Pearl Mahaga</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/alekhya-prakash" target="_blank" rel="noopener">Alekhya Prakash</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adil-tirmizey" target="_blank" rel="noopener">Adil Tirmizey</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ibrahim-hassan" target="_blank" rel="noopener">Ibrahim Hassan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/daniel-corban" target="_blank" rel="noopener">Daniel Corban</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/matthew-judkins" target="_blank" rel="noopener">Matthew Judkins</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-2-0" class="blocks-popover" aria-labelledby="blocks-pages-2-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-2-0-title">profile-header <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 54 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-2-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ahmed-shafiek" target="_blank" rel="noopener">Ahmed Shafiek</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/angad-chaturvedi" target="_blank" rel="noopener">Angad Chaturvedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/emma-milne" target="_blank" rel="noopener">Emma Milne</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gareth-dray" target="_blank" rel="noopener">Gareth Dray</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ilaria-ribis" target="_blank" rel="noopener">Ilaria Ribis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/james-dadford" target="_blank" rel="noopener">James Dadford</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/massimiliano-valli" target="_blank" rel="noopener">Massimiliano Valli</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nader-koudsi" target="_blank" rel="noopener">Nader Koudsi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/oonagh-mccullagh" target="_blank" rel="noopener">Oonagh McCullagh</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/paul-langley" target="_blank" rel="noopener">Paul Langley</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/prachi-trivedi" target="_blank" rel="noopener">Prachi Trivedi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/rachael-petersen" target="_blank" rel="noopener">Rachael Petersen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sima-al-baterni" target="_blank" rel="noopener">Sima Al Baterni</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/suzanne-dand" target="_blank" rel="noopener">Suzanne Dand</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/vany-attarian" target="_blank" rel="noopener">Vany Attarian</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gibbs-johnson" target="_blank" rel="noopener">Gibbs Johnson</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicholas-chan" target="_blank" rel="noopener">Nicholas Chan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/noor-alkooheji" target="_blank" rel="noopener">Noor AlKooheji</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/kimberly-ng" target="_blank" rel="noopener">Kimberly Ng</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tosin-murana" target="_blank" rel="noopener">Tosin Murana</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gavin-goodwin" target="_blank" rel="noopener">Gavin Goodwin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adrian-low" target="_blank" rel="noopener">Adrian Low</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tom-lloyd" target="_blank" rel="noopener">Tom Lloyd</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sher-khan" target="_blank" rel="noopener">Sher Khan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/greg-jehle" target="_blank" rel="noopener">Greg Jehle</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/callum-gribbin" target="_blank" rel="noopener">Callum Gribbin</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/inaamul-laher" target="_blank" rel="noopener">Inaamul Laher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stephen-chance" target="_blank" rel="noopener">Stephen Chance</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/damon-dae-il-kim" target="_blank" rel="noopener">Damon Dae-Il Kim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/jonathan-roux" target="_blank" rel="noopener">Jonathan Roux</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/mhairi-cruickshank" target="_blank" rel="noopener">Mhairi Cruickshank</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/josh-morrison" target="_blank" rel="noopener">Josh Morrison</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/aishah-bashir" target="_blank" rel="noopener">Aishah Bashir</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tanvi-pahwa" target="_blank" rel="noopener">Tanvi Pahwa</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sami-rahim" target="_blank" rel="noopener">Sami Rahim</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stavros-paterakis" target="_blank" rel="noopener">Stavros Paterakis</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sophie-larsen" target="_blank" rel="noopener">Sophie Larsen</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/victoria-st-amour" target="_blank" rel="noopener">Victoria St-Amour</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicole-buncher" target="_blank" rel="noopener">Nicole Buncher</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marya-manna" target="_blank" rel="noopener">Marya Manna</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/saby-mahmud" target="_blank" rel="noopener">Saby Mahmud</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marius-fritz" target="_blank" rel="noopener">Marius Fritz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/cheuk-yin-cheung" target="_blank" rel="noopener">Cheuk yin Cheung</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/belinda-brady" target="_blank" rel="noopener">Belinda Brady</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/terrence-moloney" target="_blank" rel="noopener">Terrence Moloney</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/serena-chang" target="_blank" rel="noopener">Serena Chang</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/maya-al-qazaz" target="_blank" rel="noopener">Maya Al Qazaz</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nabeela-afifi" target="_blank" rel="noopener">Nabeela Afifi</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/pearl-mahaga" target="_blank" rel="noopener">Pearl Mahaga</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/alekhya-prakash" target="_blank" rel="noopener">Alekhya Prakash</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adil-tirmizey" target="_blank" rel="noopener">Adil Tirmizey</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ibrahim-hassan" target="_blank" rel="noopener">Ibrahim Hassan</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/daniel-corban" target="_blank" rel="noopener">Daniel Corban</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/matthew-judkins" target="_blank" rel="noopener">Matthew Judkins</a></li>
+        </ul>
+      </div>
+      <div popover id="blocks-pages-3-0" class="blocks-popover" aria-labelledby="blocks-pages-3-0-title">
+        <div class="popover-head">
+          <div>
+            <h3 id="blocks-pages-3-0-title">people-finder <span class="variant-inline">default</span></h3>
+            <p class="blocks-count">Used on 45 pages</p>
+          </div>
+          <button class="spectrum-button spectrum-button--quiet" popovertarget="blocks-pages-3-0" popovertargetaction="hide">Close</button>
+        </div>
+        <ul class="popover-pages">
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/au" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/be" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/br" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cn" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cz" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/de" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/es" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/fr" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/gb" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/it" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/jp" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/lu" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ma" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/nl" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/pl" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ro" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ru" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sa" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sg" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/tr" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/us" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ae" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/au" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/be" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/br" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cn" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cz" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/de" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/es" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/fr" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/gb" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/it" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/jp" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/lu" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ma" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/nl" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/pl" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ro" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ru" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/sg" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/tr" target="_blank" rel="noopener">People</a></li>
+          <li><a href="https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/us" target="_blank" rel="noopener">People</a></li>
+        </ul>
+      </div>
+    </div>
+  </details>
+
+  <details class="spectrum-panel" open>
+    <summary class="spectrum-panel-header"><h2>Analytics and tags</h2><span class="spectrum-badge">Switched off</span></summary>
+    <div class="panel-body">
+      <p>We carried over 2 tags and OneTrust, <strong>switched off</strong>: nothing loads on the new site until you turn it on.</p>
+      <table>
+        <thead><tr><th>Found on www.cliffordchance.com</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>Adobe Launch</td><td><code>launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js</code></td></tr>
+          <tr><td>Google Tag Manager</td><td><code>GTM-5XF9ZL</code></td></tr>
+          <tr><td>Consent manager</td><td>OneTrust, 0 cookie categories</td></tr>
+          <tr><td>Data layers</td><td><code>dataLayer</code>, <code>digitalData</code></td></tr>
+          <tr><td>Adobe Target</td><td>at.js from your tag setup</td></tr>
+          <tr><td>Loaded by your tags</td><td>Google Analytics / Ads, survey / VoC badge, ad / retargeting pixel</td></tr>
+        </tbody>
+      </table>
+      <p>We read the Adobe Launch library (0 data-layer fields used) and Google Tag Manager container (0 rules, 0 data elements).</p>
+      <h3>Before you switch them on</h3>
+      <ol class="todo">
+        <li><strong>Check 3 rules that target the old page structure</strong> (CSS selectors or URLs), for example <code>Download Link</code>, <code>LinkClicks_ContactUs or Subscribe</code>, <code>Contact Form Submissions</code>.</li>
+        <li><strong>Switch on OneTrust together with the tags.</strong></li>
+        <li><strong>Move your Adobe Target activities to the Web SDK.</strong> at.js loads late on the new site, so activities apply late or flicker; only Web SDK personalization can be switched on.</li>
+      </ol>
+      <p class="meta">Full details for your developers: <code>stardust/martech-handoff.md</code> in the repository.</p>
+    </div>
+  </details>
+
+  <details class="spectrum-panel">
+    <summary class="spectrum-panel-header"><h2>Journey</h2></summary>
+    <div class="panel-body">
+      <ol class="steps">
+        <li>Analyzing your site<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Capturing brand and design<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Rebuilding page templates<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Publishing your pages<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Checking every page against the original<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+        <li>Final checks<span class="spectrum-badge spectrum-badge--positive">Done</span></li>
+      </ol>
+    </div>
+  </details>
+</main>
+</body>
+</html>

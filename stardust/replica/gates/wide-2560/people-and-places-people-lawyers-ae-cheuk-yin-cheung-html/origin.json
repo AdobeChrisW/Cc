@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+    "capturedAt": "2026-12-07T19:16:57.373Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T19:17:26.799Z"
+}

@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cliffordchance.com/people_and_places/people/lawyers.html
+  shell     1300px  max-width #section_main  (tier 0, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 1300px #section_tkosp > div.page_container
+  modules  2 sections: capped 685 ×1, 390 ×1 · full-bleed ×0
+  contentMaxWidth 1300px (shell) · shellMaxWidth 1300px · root #section_main
+build  http://localhost:8792/people-and-places-people-lawyers-html-proposed.html
+  shell     1300px  max-width #section_main  (tier 0, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 1300px body > section.login-strip > div.page_container
+  modules  2 sections: capped 685 ×1, 390 ×1 · full-bleed ×0
+  contentMaxWidth 1300px (shell) · shellMaxWidth 1300px · root #section_main
+rows
+  ✓ wrapper cap: live 1300px = build 1300px (±20)
+  ✓ module 1/2: 390px = 390px
+  ✓ module 2/2: 685px = 685px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/people-and-places-people-lawyers-html-2560/cap-iter.json)

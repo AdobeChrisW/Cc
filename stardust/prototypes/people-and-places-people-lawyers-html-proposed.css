@@ -1,0 +1,317 @@
+/* Clifford Chance replica — listing archetype (people directory: people_and_places/people.html).
+   Modules: section marquee, find-a-person aside, tabbed result lists with pager.
+   Values lifted from /etc/designs/cc2014/css/desktop.css (aside#aside_main, section#section_results)
+   and /etc/designs/cc/css/style.css (header#header_marquee, select), checked against the
+   source-spec at 1440 / 360. Shared tokens/chrome come from shared/base.css + shared/chrome.css. */
+
+:root {
+  --pd-grey-bg: #ebebeb;
+  --pd-rule: #999999;
+  --pd-cyan: #41a5db;        /* .pageColour_text / .pageColour_bg */
+  --pd-profile-bg: #e5e5e5;
+}
+
+/* Page-scoped chrome state: the current section's top-nav item (live: blue at rest). */
+.nav-primary > ul > li > a.is-current { color: var(--c-blue1); }
+
+/* ───────────────────────── Section marquee ───────────────────────── */
+.marquee { position: relative; display: block; min-height: 340px; }
+.marquee > .page_container { background-color: #000; overflow: visible; }
+.marquee__media { position: relative; display: block; width: 100%; height: 340px; overflow: hidden; }
+.marquee__media img {
+  position: absolute; left: 0; top: 0; z-index: 1;
+  display: block; width: 1300px; height: 340px; object-fit: cover;
+}
+.marquee__title {
+  position: absolute; z-index: 2;
+  left: 72px; top: 39px;
+  width: calc(100% - 590px); height: 105px;
+  padding-top: 25px;
+}
+.marquee__title h2 {
+  position: relative; display: block;
+  min-height: 35px;
+  margin-bottom: 8px;
+  color: var(--c-white);
+  font-size: var(--fs-h1);
+  line-height: var(--lh-s);
+  font-weight: var(--fw-normal);
+}
+@media only screen and (min-width: 1001px) and (max-width: 1279px) {
+  .marquee__media img { left: 53%; margin-left: -650px; }
+}
+@media only screen and (max-width: 1100px) { .marquee__title h2 { font-size: 35px; line-height: 37px; } }
+@media only screen and (max-width: 1000px) {
+  .marquee__title { left: 20px; top: 0; width: 90%; }
+}
+@media only screen and (min-width: 451px) and (max-width: 1000px) {
+  .marquee__media img { left: 53%; margin-left: -650px; }
+}
+@media only screen and (max-width: 450px) {
+  .marquee__media img { left: 58%; margin-left: -650px; }
+}
+@media only screen and (max-width: 960px) { .marquee__title h2 { font-size: 30px; line-height: 32px; } }
+@media only screen and (min-width: 414px) and (max-width: 960px) { .marquee__title h2 { line-height: 38px; } }
+@media only screen and (min-width: 400px) and (max-width: 413px) { .marquee__title h2 { line-height: 29px; } }
+@media only screen and (min-width: 353px) and (max-width: 405px) { .marquee__title h2 { line-height: 28px; } }
+@media only screen and (max-width: 352px) { .marquee__title h2 { font-size: 26px; line-height: 28px; } }
+
+/* ───────────────────────── Directory shell ───────────────────────── */
+.people {
+  display: flow-root;
+  position: relative;
+  z-index: 2;
+  background-color: var(--c-white);
+}
+.people__lead { height: 0; }
+.people-dir { position: static; margin-top: 50px; }
+@media only screen and (max-width: 1000px) {
+  .people-dir { margin-top: 5px; padding: 0 10px; }
+}
+
+/* ───────────────────────── Find-a-person aside ───────────────────────── */
+.finder {
+  position: absolute;
+  left: 830px;
+  display: block;
+  min-height: 200px;
+  padding: 100px 0 20px;
+  overflow: hidden;
+}
+.finder__title {
+  height: 40px;
+  font-size: 24px;
+  line-height: 40px;
+  font-weight: var(--fw-light);
+}
+.finder form { padding: 0 10px; }
+.finder label {
+  display: block;
+  width: 280px;
+  overflow: hidden;
+  margin: 10px 0;
+  color: #000;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+}
+.finder input[type=text] {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  position: relative;
+  width: 360px;
+  height: 30px;
+  padding-left: 10px;
+  border: 0;
+  background-color: var(--pd-grey-bg);
+}
+.finder input[type=text]:focus { outline: none; box-shadow: #999999 0 0 10px; }
+.finder select {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  width: 370px;
+  height: 25px;
+  padding-left: 10px;
+  background: #fff url('assets/img/hub_nav_arrow_down.png') no-repeat right 5px center;
+  font-family: var(--font-brand);
+  font-size: 13.3333px;
+  color: #000;
+}
+.finder__submit {
+  display: block;
+  position: relative;
+  width: 150px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.atoz { display: block; }
+.atoz p { width: 280px; font-size: 16px; line-height: 16px; }
+.atoz ul { display: block; position: relative; width: 280px; overflow: hidden; }
+.atoz li {
+  display: block; position: relative; float: left; overflow: hidden;
+  width: 30px; height: 30px;
+  margin: 1px 1px 0 0;
+}
+.atoz a {
+  display: block; position: relative; overflow: hidden;
+  line-height: 30px;
+  text-align: center;
+  background-color: var(--pd-grey-bg);
+  color: #999999;
+  font-size: 14px;
+  font-weight: var(--fw-light);
+}
+.atoz a:hover, .atoz a:focus { background-color: #999999; color: #fff; }
+@media only screen and (max-width: 1230px) {
+  .finder { left: 730px; }
+  .finder input[type=text] { width: 270px; }
+  .finder select { width: 280px; }
+}
+@media only screen and (max-width: 1000px) {
+  .finder { position: relative; left: 0; width: auto; min-width: 320px; }
+  .finder input[type=text] { width: 100%; }
+  .finder select { width: 100%; }
+}
+
+/* ───────────────────────── Results: tabs ───────────────────────── */
+.results {
+  position: relative;
+  display: block;
+  z-index: 1;
+  width: 685px;
+  margin-left: 80px;
+  padding-top: 45px;
+}
+.results__tabs {
+  display: block; position: relative; overflow: hidden;
+  width: 1140px;
+  margin-bottom: 20px;
+}
+.results__tabs li { display: block; position: relative; overflow: hidden; float: left; margin-right: 1px; }
+.results__tab {
+  display: block; position: relative; overflow: hidden;
+  padding: 10px 0;
+  text-align: center;
+  background-color: var(--pd-grey-bg);
+  color: #000;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+}
+.results__tab span { color: var(--pd-cyan); font-weight: var(--fw-normal); font-size: 16px; }
+.results__tab:hover { background-color: #999999; color: #fff; }
+.results__tab:hover span { color: #fff; }
+/* Active tab: the source state classes (observed class mutation on tab click: a.pageColour_bg.utils_white, span.utils_white). */
+.results__tab.pageColour_bg { background-color: var(--pd-cyan); }
+.results__tab.utils_white, .results__tab .utils_white { color: #fff; }
+.results__tab--1 { width: 120px; }
+.results__tab--2 { width: 310px; }
+.results__tab--3 { width: 270px; }
+.results__tab--4 { width: 220px; }
+
+/* ───────────────────────── Results: list head ───────────────────────── */
+.results__head {
+  display: block; position: relative; overflow: hidden;
+  width: 685px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--pd-rule);
+}
+.results__head p { display: block; overflow: hidden; float: left; color: #000; font-size: 16px; }
+.results__head p span { color: var(--pd-cyan); }
+.results__size-label { position: absolute; opacity: 0; }
+.results__head select {
+  -webkit-appearance: none;
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  position: absolute; right: 0; top: 0;
+  padding: 5px 25px 5px 5px;
+  background: #fff url('assets/img/hub_nav_arrow_down.png') no-repeat right 5px center;
+  font-family: var(--font-brand);
+  font-size: 13.3333px;
+  color: #000;
+}
+
+/* ───────────────────────── Results: person rows ───────────────────────── */
+.person {
+  display: block; position: relative; overflow: hidden;
+  width: 685px;
+  min-height: 100px;
+  background-color: #fff;
+  border-bottom: 1px solid var(--pd-rule);
+}
+.person__photo {
+  position: relative; float: left; overflow: hidden;
+  width: 120px; height: 120px;
+  margin: 15px 15px 15px 0;
+  background: url('assets/img/blurred_bg_7.jpg') 0 0 / 300px 300px;
+  font-size: 12px;
+  text-align: center;
+}
+.person__photo img { display: block; position: absolute; bottom: -28px; left: -28px; }
+.person__name a {
+  display: block; position: relative;
+  padding-top: 10px;
+  color: #000;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: var(--fw-light);
+}
+.person__name span { color: var(--pd-cyan); font-weight: var(--fw-normal); }
+.person p { color: #999999; font-size: 14px; line-height: 22px; }
+.person p a { color: #000; text-decoration: underline; }
+.person .person__label { color: var(--pd-cyan); }
+.person .person__detail { display: none; }
+.person .person__profile {
+  position: absolute; bottom: 0; right: 0;
+  display: block; width: 140px; height: 30px;
+}
+.person .person__profile a {
+  display: block;
+  height: 30px;
+  padding-left: 10px;
+  line-height: 30px;
+  color: #666666;
+  font-weight: var(--fw-light);
+  text-shadow: 1px 1px #fff;
+  background-color: var(--pd-profile-bg);
+}
+
+/* ───────────────────────── Results: pager ─────────────────────────
+   Hover rules for the profile button, pager circles and Next exist in the source CSS but never
+   fired at runtime (motion-observe, stardust/replica/motion/people-and-places-people-lawyers-html-live.json) — not ported. */
+.pager {
+  display: block; position: relative; overflow: hidden;
+  width: 440px;
+  padding: 10px;
+  background-color: #fff;
+}
+.pager li {
+  display: block; float: left;
+  height: 30px;
+  margin-right: 5px;
+  color: #000;
+  font-size: 11px;
+  line-height: 30px;
+  font-weight: var(--fw-light);
+  text-transform: uppercase;
+}
+.pager a {
+  display: block;
+  width: 30px;
+  line-height: 30px;
+  text-align: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: var(--fw-light);
+  text-transform: uppercase;
+  background: #cccccc url('assets/img/article_circle.png') no-repeat 0 0 / 30px 30px;
+}
+.pager li.is-active a { background-color: var(--c-blue-std); }
+.pager a.pager__step { width: auto; background: #fff none; color: #000; text-transform: capitalize; }
+
+@media only screen and (max-width: 1230px) {
+  .results { margin-left: 0; }
+}
+@media only screen and (max-width: 1000px) {
+  .results { width: auto; margin-left: 0; overflow: hidden; }
+  .results__tabs { width: auto; }
+  .results__tabs li { margin-bottom: 10px; }
+  .person { width: 100%; padding-bottom: 30px; }
+  .pager { width: auto; }
+  .pager a.pager__step { display: none; }
+}
+@media only screen and (max-width: 500px) {
+  .results__head select { right: 300px; }
+}
+@media only screen and (min-width: 500px) and (max-width: 600px) { .results__head select { right: 200px; } }
+@media only screen and (min-width: 601px) and (max-width: 650px) { .results__head select { right: 60px; } }
+@media only screen and (min-width: 651px) and (max-width: 800px) { .results__head select { right: 30px; } }
+
+/* Hidden directory intro (live: article#article_main, display:none) — kept for content parity. */
+.people-dir__intro h2 { color: #000; font-size: var(--fs-h2); font-weight: var(--fw-light); }
+.people-dir__intro h3 { color: #000; font-size: var(--fs-h3); font-weight: var(--fw-light); }

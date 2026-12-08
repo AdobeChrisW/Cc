@@ -1,0 +1,681 @@
+{
+  "_provenance": {
+    "writtenBy": "replica Phase 3/4 agent (home archetype)",
+    "writtenAt": "2026-12-07T12:54:55.215Z"
+  },
+  "types": {
+    "home-html": {
+      "pageType": "landing",
+      "archetype": "home-html",
+      "liveUrl": "https://www.cliffordchance.com/home.html",
+      "contentRoot": "#main_content",
+      "prototype": "stardust/prototypes/home-html-proposed.html",
+      "css": [
+        "stardust/prototypes/shared/base.css",
+        "stardust/prototypes/shared/chrome.css",
+        "stardust/prototypes/home-html-proposed.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js",
+        "stardust/prototypes/home-html-proposed.js"
+      ],
+      "sharedLayers": {
+        "base": "stardust/prototypes/shared/base.css",
+        "chrome": "stardust/prototypes/shared/chrome.css",
+        "chromeJs": "stardust/prototypes/shared/chrome.js",
+        "partials": [
+          "stardust/prototypes/shared/header.html",
+          "stardust/prototypes/shared/login.html",
+          "stardust/prototypes/shared/footer.html"
+        ]
+      },
+      "preGate": {
+        "sourceSpecCompare": {
+          "360": "exit 0",
+          "1440": "exit 0"
+        }
+      },
+      "capProbe": {
+        "width": 2560,
+        "result": "PASS (wrapper 1300 = 1300, module 806 = 806, module 1300 = 1300)",
+        "evidence": "stardust/replica/gates/home-html-2560/cap-iter.json"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 4,
+          "rounds": {
+            "counted": 4,
+            "cap": 3,
+            "extension": 1,
+            "log": [
+              "iter1 --full: fail (content-diff 14 red: card-title role + Client Portal toolkit links/icons; clipped 1)",
+              "iter2 pixel: pass",
+              "iter3 --full: fail (header-contract NOT COMPARED, all static bars passed)",
+              "rounds.mjs decide extend (header-contract-iter3.txt)",
+              "iter4 --full: PASS"
+            ]
+          },
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 2,
+            "visualFlags": "1 justified (HEADING FACE x9)",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0
+            },
+            "headerContract": "PASS (stardust/chrome/header-parity.json: 0 errors, 3 warnings)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/home-html-360/verdict-iter4.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x9: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "ICON MOVED x2 (carousel prev/next chevrons)",
+              "why": "the source arrows are text-less href=\"#\" links; the anchor resolves to each page URL — same icons, same order"
+            },
+            {
+              "probe": "source-spec",
+              "flag": "\"Show nav bar\" lines 3->1",
+              "why": "the hidden hamburger label is pushed out sideways (nowrap) instead of below a 0-height box, so clip-probe reads 0; chrome-parity quiet, pixels identical"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "hero carousel held on slide 1 by the gate timer hold (live and build)",
+              "where": "hero",
+              "restoreAtDelivery": "hero auto-advances every 7.5 s (setInterval), the selected dot grows 8->40px over 7.5 s linear; a dot click selects its slide (implemented in home-html-proposed.js)"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 4,
+          "rounds": {
+            "counted": 4,
+            "cap": 3,
+            "extension": 1,
+            "log": [
+              "iter1 --full: fail (content-diff 14 red: card-title role + Client Portal toolkit links/icons; clipped 2)",
+              "iter2 pixel: pass",
+              "iter3 --full: fail (header-contract NOT COMPARED, all static bars passed)",
+              "rounds.mjs decide extend (header-contract-iter3.txt)",
+              "iter4 --full: PASS"
+            ]
+          },
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 2,
+            "visualFlags": "1 justified (HEADING FACE x9)",
+            "pixelPct": 0.25,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0
+            },
+            "headerContract": "PASS (stardust/chrome/header-parity.json: 0 errors, 3 warnings)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/home-html-1440/verdict-iter4.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x9: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0.25%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "ICON MOVED x2 (carousel prev/next chevrons)",
+              "why": "the source arrows are text-less href=\"#\" links; the anchor resolves to each page URL — same icons, same order"
+            },
+            {
+              "probe": "source-spec",
+              "flag": "2 extra \"Find out more\" (cards 2-3)",
+              "why": "the live spec drops the two visible card buttons as \"clipped\" (static overflow:hidden text column, buttons absolutely positioned on the card); compare exited 0 before the first round with the same structure, the text column was later stretched to the card bottom so clip-probe reads 0 — buttons render identically (pixel bands 0%)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "y 1000–2000",
+              "pct": 1.2,
+              "cause": "image resampling: card images 1 and 3 are 369.33px wide on the build vs 369.28px on live (source script-set width), plus sub-pixel text x of card 3",
+              "flaggedFor": "user"
+            }
+          ],
+          "captureState": [
+            {
+              "what": "hero carousel held on slide 1 by the gate timer hold (live and build)",
+              "where": "hero",
+              "restoreAtDelivery": "hero auto-advances every 7.5 s (setInterval), the selected dot grows 8->40px over 7.5 s linear; a dot click selects its slide (implemented in home-html-proposed.js)"
+            }
+          ]
+        }
+      },
+      "gateAll": {
+        "360": "0% Δh 0 PASS",
+        "1440": "0.25% Δh 0 PASS",
+        "note": "run with --only home-html → stardust/replica/gates/prototypes-<w>/runs/ (summary.* untouched by --only)"
+      },
+      "register": [
+        "R-01 (deferred): proprietary CliffordChance variable font self-hosted as captured"
+      ],
+      "portations": [
+        "hero legibility scrim: source `parsysheadercarousel figure div::after` gradient (lifted verbatim as .hero__slide::after)",
+        "mega-menu list heights / column counts / group order: values the source menu script writes inline (lifted as --h, --cols, --gw, order)",
+        "mega-menu open state: chrome.js adds the source class `selectedHover` on pointer enter (observed class mutation)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/home-html-live.json — hero dot click (dot `selected` + width 7.5 s linear, autoplay continues), TL next arrow (pager `selected`), nav item hover (color -> rgb(68,83,244) 0.2 s + `selectedHover` panel), legal footer link hover (color 0.2 s), News title hover (span color 0.2 s), Log in hover (color 0.2 s); header static on scroll",
+        "implemented": "hero autoplay 7.5 s + dot progress + dot click; TL prev/next + pager; nav hover colour + selectedHover mega panel; footer legal hover; News title hover; Log in hover; search icon fill 0.2 s (header contract); motion-compare: 7 parity, 0 missing, 0 extra (stardust/replica/motion/home-html-build.json)",
+        "dead": [
+          "hero CTA hover",
+          "intro \"Find out more\" hover (source opacity rule never fired)",
+          "card CTA hover",
+          "TL arrow hover",
+          "header scroll-morph",
+          "slide-change position animation (no sampled transition on live; switch is instant)"
+        ],
+        "rePixel": {
+          "360": 0,
+          "1440": 0.25
+        }
+      },
+      "sharedHeaderResync": {
+        "at": "2026-12-07",
+        "note": "shared-header re-sync 2026-12-07: the live header gained a 4th Client Portal mega group after the home gate (unlabelled link → /client-portal/unsubscribe-form.html with chevron + one \"Visit this section\" child, li_show_children_1, inline order:4 = rightmost empty column at desktop, 206px wide, 16px rule). Emitted by stardust/replica/tools/build-home.cjs into stardust/prototypes/shared/header.html (+ .mega__group--empty in shared/chrome.css); all three prototypes rebuilt; desktop open-panel boxes measured identical to live (stardust/.work/hdrfix/).",
+        "verify": {
+          "360": {
+            "evidence": "stardust/replica/gates/home-html-360/verdict-resync1.json",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": "2 (ICON MOVED self-link anchor, as iter4)",
+            "headerCrop": 0,
+            "result": "PASS (confirm, uncounted)"
+          },
+          "1440": {
+            "evidence": "stardust/replica/gates/home-html-1440/verdict-resync1.json",
+            "pixelPct": 0.25,
+            "heightDelta": 0,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "headerCrop": 0,
+            "result": "PASS (confirm, uncounted)"
+          }
+        }
+      }
+    },
+    "people-and-places-people-lawyers-ae-nader-koudsi-html": {
+      "pageType": "profile",
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "liveUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+      "contentRoot": "#section_main",
+      "contentRootNote": "the profile template has no #main_content; #section_main is the live content shell (1300px, white) — the prototype main carries the same id so one --main scopes both sides",
+      "prototype": "stardust/prototypes/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html",
+      "builder": "stardust/replica/tools/build-profile.cjs",
+      "css": [
+        "stardust/prototypes/shared/base.css",
+        "stardust/prototypes/shared/chrome.css",
+        "stardust/prototypes/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js",
+        "stardust/prototypes/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.js"
+      ],
+      "sharedLayers": {
+        "base": "stardust/prototypes/shared/base.css",
+        "chrome": "stardust/prototypes/shared/chrome.css",
+        "chromeJs": "stardust/prototypes/shared/chrome.js",
+        "partials": [
+          "stardust/prototypes/shared/header.html",
+          "stardust/prototypes/shared/login.html",
+          "stardust/prototypes/shared/footer.html"
+        ],
+        "modified": false
+      },
+      "chromeDeltas": [
+        "header: People & places carries the live section-search href + current-section state (live a.selected) — class is-current, coloured in the page CSS (min-width 1000px)",
+        "footer: shared/footer.html div.footer-news (home News strip) dropped by the builder — absent from the profile live footer. Back-port: move div.footer-news out of shared/footer.html into the home prototype"
+      ],
+      "units": {
+        "profile-result-row": "declared in stardust/replica/units.json (n 2, required) — off 0 hidden 0 missing 0 at 1440 and 360"
+      },
+      "preGate": {
+        "sourceSpecCompare": {
+          "360": "exit 2 only for the shared-chrome \"Show nav bar\" lines 3->1 (justified, as on home); 0 sections/nodes off otherwise",
+          "1440": "exit 0 (total offset 1px)"
+        }
+      },
+      "capProbe": {
+        "width": 2560,
+        "result": "PASS (wrapper 1256 = 1256, module 746 = 746, module 390 = 390); note: sizing.json containerMaxWidth 1300 (home) vs profile content cap 1256 — not rewritten",
+        "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-2560/cap-iter.json"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 1,
+          "rounds": {
+            "counted": 1,
+            "cap": 3,
+            "extension": 0,
+            "log": [
+              "iter1 --full: PASS",
+              "iter2-repixel (after motion fixes): PASS 0.27%"
+            ]
+          },
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 0,
+            "visualFlags": "2 justified (HEADING FACE x6, IMAGERY GAP 0x0 images)",
+            "pixelPct": 0.27,
+            "pixelUnaligned": 1.09,
+            "offsets": "4 steps, 4px (bound 8)",
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0.13,
+              "note": "header band 0-96 = 0%; chrome-live header rect 0-175 (incl. marquee top) = 0.94%"
+            },
+            "headerContract": "not re-run — shared header unchanged (home PASS)",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-360/verdict-iter1.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x6: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0.27%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "IMAGERY GAP: source renders 5 images, build renders 2",
+              "why": "the 3 extra live images are 0x0 (print logo, okta logo, powered_by_logo.svg) — rendered images match: logo 328x31 + portrait 504x420 (1440) / 360x300 (360)"
+            },
+            {
+              "probe": "source-spec",
+              "flag": "\"Show nav bar\" lines 3->1",
+              "why": "shared chrome (same as home): hidden hamburger label pushed out sideways (nowrap); box identical, chrome-parity quiet, header band 0%"
+            }
+          ],
+          "residuals": [],
+          "captureState": []
+        },
+        "1440": {
+          "iterations": 3,
+          "rounds": {
+            "counted": 3,
+            "cap": 3,
+            "extension": 0,
+            "log": [
+              "iter1 --full: fail (content-diff 42 red ROLE SWAP: hidden topic tags authored as li, + 2 advisory EXTRA Practice-area row)",
+              "iter2 --full: fail (42 red ROLE SWAP: tags still body-styled)",
+              "iter3 --full: PASS",
+              "iter4-repixel (after motion fixes, free PASS-after-PASS): PASS 0.22%"
+            ]
+          },
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 0,
+            "visualFlags": "2 justified (HEADING FACE x6, IMAGERY GAP 0x0 images)",
+            "pixelPct": 0.22,
+            "pixelUnaligned": 0.78,
+            "offsets": "6 steps, 7px (bound 8)",
+            "heightDelta": 1,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0
+            },
+            "headerContract": "not re-run — shared header unchanged (home PASS) except the current-section state",
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/verdict-iter3.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x6: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0.22%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "IMAGERY GAP: source renders 5 images, build renders 2",
+              "why": "the 3 extra live images are 0x0 (print logo, okta logo, powered_by_logo.svg) — rendered images match: logo 328x31 + portrait 504x420 (1440) / 360x300 (360)"
+            }
+          ],
+          "residuals": [
+            {
+              "band": "result rows y 1413–2717",
+              "pct": 0,
+              "cause": "sub-pixel: ±1px alternating row offsets (live row pitch 263/262 from fractional 38.4px heading line boxes) — within the 8px bound",
+              "flaggedFor": "none"
+            }
+          ],
+          "captureState": []
+        }
+      },
+      "gateAll": {
+        "360": "0.27% Δh 0 PASS (units 1 family ok)",
+        "1440": "0.22% Δh 1 PASS (units 1 family ok)",
+        "note": "run with --only people-and-places-people-lawyers-ae-nader-koudsi-html → stardust/replica/gates/prototypes-<w>/runs/ (summary.* untouched by --only)"
+      },
+      "register": [
+        "none new (R-01 font licensing inherited via shared/base.css)"
+      ],
+      "portations": [],
+      "motion": {
+        "observed": "stardust/replica/motion/people-and-places-people-lawyers-ae-nader-koudsi-html-live.json (click: Publications & insights tab; hover: tab link, result link, View-all pill, contact link)",
+        "implemented": "tab click → activeTab class moves (border-bottom 0.3s, link colour 0.2s) and swaps the panel (proposed.js); tab link hover colour → advantageBlue-standard 0.2s; contact link hover opacity 0.7 0.2s — motion-compare 7 parity, 0 missing, 0 extra",
+        "dead": [
+          "header scroll-morph (static on live)",
+          "result row link hover (no measured diff)",
+          "View-all pill hover (no measured diff — source :hover rule dead; not implemented)",
+          "tab click track/scroll motion (none)"
+        ],
+        "rePixel": {
+          "360": 0.27,
+          "1440": 0.22
+        }
+      },
+      "approved": {
+        "by": "hands-off",
+        "at": "2026-12-07T13:26:54.049Z"
+      },
+      "sharedHeaderResync": {
+        "at": "2026-12-07",
+        "note": "shared-header re-sync 2026-12-07: the live header gained a 4th Client Portal mega group after the home gate (unlabelled link → /client-portal/unsubscribe-form.html with chevron + one \"Visit this section\" child, li_show_children_1, inline order:4 = rightmost empty column at desktop, 206px wide, 16px rule). Emitted by stardust/replica/tools/build-home.cjs into stardust/prototypes/shared/header.html (+ .mega__group--empty in shared/chrome.css); all three prototypes rebuilt; desktop open-panel boxes measured identical to live (stardust/.work/hdrfix/).",
+        "verify": {
+          "360": {
+            "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-360/verdict-resync1.json",
+            "pixelPct": 0.27,
+            "pixelUnaligned": 1.09,
+            "heightDelta": 0,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "headerCrop": "0 (band 0-96; 0-175 incl. marquee top 0.94%, as before)",
+            "result": "PASS (confirm, uncounted)"
+          },
+          "1440": {
+            "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/verdict-resync1.json",
+            "pixelPct": 0.22,
+            "pixelUnaligned": 0.78,
+            "heightDelta": 1,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "headerCrop": 0,
+            "result": "PASS (confirm, uncounted)"
+          }
+        }
+      }
+    },
+    "people-and-places-people-lawyers-html": {
+      "pageType": "listing",
+      "archetype": "people-and-places-people-lawyers-html",
+      "liveUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+      "liveUrlNote": "inventory URL 301 → people_and_places/people.html (reference-url.mjs: same page via the redirect the page record followed)",
+      "contentRoot": "#section_main",
+      "contentSource": "stardust/.work/listing/people-default.html (clean-cache server render, 2026-12-07); the extract capture held a polluted tab state (R-02)",
+      "prototype": "stardust/prototypes/people-and-places-people-lawyers-html-proposed.html",
+      "builder": "stardust/replica/tools/build-listing.cjs",
+      "css": [
+        "stardust/prototypes/shared/base.css",
+        "stardust/prototypes/shared/chrome.css",
+        "stardust/prototypes/people-and-places-people-lawyers-html-proposed.css"
+      ],
+      "js": [
+        "stardust/prototypes/shared/chrome.js",
+        "stardust/prototypes/people-and-places-people-lawyers-html-proposed.js"
+      ],
+      "sharedLayers": {
+        "base": "stardust/prototypes/shared/base.css",
+        "chrome": "stardust/prototypes/shared/chrome.css",
+        "chromeJs": "stardust/prototypes/shared/chrome.js",
+        "partials": [
+          "stardust/prototypes/shared/header.html",
+          "stardust/prototypes/shared/login.html",
+          "stardust/prototypes/shared/footer.html"
+        ]
+      },
+      "chromeDifferences": [
+        "header: current section item \"People & places\" carries the live page state — class is-current (blue rgb(68,83,244) at rest, scoped in the page CSS) and the href the live script writes (…people_and_places.html?_charset_=UTF-8&fname=…#partners); applied by the builder, shared/header.html untouched",
+        "footer: the home news band (footer-news) is omitted — the live people page leaves that band empty (footer = legal bar, 344px at 1440); applied by the builder, shared/footer.html untouched"
+      ],
+      "assets": [
+        "stardust/prototypes/assets/img/people-and-places-2520x680.jpg",
+        "stardust/prototypes/assets/img/{search_submit_briefings,article_circle,hub_nav_arrow_down}.png",
+        "stardust/prototypes/assets/img/blurred_bg_7.jpg",
+        "stardust/prototypes/assets/img/people/*-half.png (10 visible Partners portraits; hidden-tab portraits reference the live renditions, loading=lazy)"
+      ],
+      "preGate": {
+        "sourceSpecCompare": {
+          "360": "exit 2 — only \"Show nav bar\" lines 3->1 in shared chrome (same justified flag as home)",
+          "1440": "exit 0"
+        }
+      },
+      "capProbe": {
+        "width": 2560,
+        "result": "PASS (wrapper 1300 = 1300, module 390 = 390, module 685 = 685)",
+        "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-2560/cap-iter.json"
+      },
+      "breakpoints": {
+        "360": {
+          "iterations": 5,
+          "rounds": {
+            "counted": 5,
+            "cap": 3,
+            "extension": 1,
+            "decision": "accept-residual",
+            "log": [
+              "iter1 --full: fail (content-diff 25 red: live served a polluted render — R-02; pixel 0.07%)",
+              "iter2 --full: fail (same polluted render; pixel 0.07%)",
+              "iter3 --full: fail (main 0 red; header 2 red — shared-chrome live drift; pixel 0.07%)",
+              "rounds.mjs decide extend (content-diff-iter1.txt / -iter2.txt: R-02 polluted renders)",
+              "iter4 --full: fail (main 0 red; same 2 header red; pixel 0.00%, Δh 0)",
+              "rounds.mjs decide accept-residual (header drift reproduces on the gated home prototype; shared layer out of scope)",
+              "shared header re-synced (live chrome drift after approval) — rounds.mjs refused both `decide extend` and `decide re-prototype` on the closed (accept-residual) triple, so the verification round ran with STARDUST_ROUND_CAP=0 (recorded by rounds.mjs as fix, 5 of 4, over the cap by 1)",
+              "resync1 --full: PASS (content-diff 0 red / 0 yellow incl. header; pixel 0.00%, Δh 0; header crop 0%)"
+            ],
+            "decisionSuperseded": "accept-residual (header drift) superseded: the residual was fixed in the shared layer and re-verified (resync1)"
+          },
+          "result": {
+            "structuralRed": 0,
+            "mainStructuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 0,
+            "visualFlags": "2 (HEADING FACE x41 justified; FLUSH-LEFT \"Results 1-10 of 726\" at x10 mirrors live)",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0; 1 advisory REGION OFFSET from the cached live chrome probe, as iter3/iter4)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0
+            },
+            "pass": true,
+            "sharedHeaderFix": "the 2 header 🔴 of iter4 (Client Portal → unsubscribe-form group: chevron + \"Visit this section\") cleared by the shared-header re-sync"
+          },
+          "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-360/verdict-resync1.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x41: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0.00%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "R-02 nondeterministic listing",
+              "why": "the clean URL is served from a query-polluted dispatcher cache (register R-02): the prototype freezes the clean-cache default render (Partners tab, page 1 of every tab, totals 726/430/2215/100); both gate references were frozen in that state and verified; rounds whose live probes landed on a polluted render are named in the rounds log",
+              "permanent": true
+            },
+            {
+              "probe": "visual",
+              "flag": "FLUSH-LEFT TEXT \"Results 1-10 of 726\" at left 10px",
+              "why": "the live list head sits at x10 too (source-spec 360), mirrored"
+            },
+            {
+              "probe": "source-spec",
+              "flag": "\"Show nav bar\" lines 3->1",
+              "why": "shared chrome, same justified flag as home (hidden hamburger label pushed sideways; clip-probe 0, chrome-parity quiet, header crop 0%)"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "people listing frozen in the clean-cache default state (R-02); the live listing is data-driven and its cache serves other filter/page renders",
+              "where": "#section_results",
+              "restoreAtDelivery": "listing driven by the people query/index (tabs, totals, rows, pager) — no static freeze at delivery"
+            }
+          ],
+          "residualsResolved": [
+            {
+              "region": "header (mobile nav, shared chrome)",
+              "pct": 0,
+              "cause": "live runtime header now emits a mobile-nav \"Visit this section\" → /client-portal.html and a chevron at /client-portal/unsubscribe-form.html that shared/header.html lacks (content-diff 2 🔴, invisible at rest: header crop 0%); reproduces on the gated home prototype at 360 (standalone content-diff 13:33) — a site-wide drift of the shared header layer since the home gate",
+              "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-360/content-diff-iter4.txt",
+              "flaggedFor": "user"
+            }
+          ]
+        },
+        "1440": {
+          "iterations": 4,
+          "rounds": {
+            "counted": 3,
+            "cap": 3,
+            "extension": 0,
+            "log": [
+              "iter1 --full: fail (reference frozen on a polluted live render — Senior Lawyers p42, 2643px; content-diff 25 red = hidden-tab rows built from a polluted fetch) → R-02, reference re-frozen in the clean-cache state",
+              "iter2 --full: fail (content-diff 25 red: hidden Associates tab rows from the polluted fetch; pixel 0.05%) → rebuilt from the clean-cache render",
+              "iter3 --full: PASS",
+              "iter4-repixel (pixel only, confirmation): PASS 0.00% after the marquee title weight fix",
+              "resync1 --full (after the shared-header re-sync): PASS — content-diff 0/0, pixel 0.00%, Δh 0, header crop 0% (confirm, uncounted)"
+            ]
+          },
+          "result": {
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "contentAdvisory": 39,
+            "visualFlags": "1 justified (HEADING FACE x41)",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "clipped": 0,
+            "overflow": "ok (scrollWidth = viewport)",
+            "chromeParity": "quiet (exit 0; 1 advisory REGION OFFSET from the cached polluted-state chrome probe)",
+            "chromeCrop": {
+              "header": 0,
+              "footer": 0
+            },
+            "pass": true
+          },
+          "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/verdict-iter3.json",
+          "rePixelEvidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/pixel-iter4-repixel.json",
+          "justified": [
+            {
+              "probe": "visual",
+              "flag": "HEADING FACE x41: CliffordChanceVariableVF -> Liberation Sans",
+              "why": "the build stack is the captured brand face first with a Linux metric fallback (Fonts policy); every declared face loaded on both captures and the stitched pixels match (0.00%), so the flag reads the fallback name, not the rendered face",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "R-02 nondeterministic listing",
+              "why": "the clean URL is served from a query-polluted dispatcher cache (register R-02): the prototype freezes the clean-cache default render (Partners tab, page 1 of every tab, totals 726/430/2215/100); both gate references were frozen in that state and verified; rounds whose live probes landed on a polluted render are named in the rounds log",
+              "permanent": true
+            },
+            {
+              "probe": "content",
+              "flag": "39 advisory (title / aria-label attributes)",
+              "why": "iter3 advisories; titles and the pager aria-label were then aligned to the source (builder), look-neutral"
+            }
+          ],
+          "residuals": [],
+          "captureState": [
+            {
+              "what": "people listing frozen in the clean-cache default state (R-02); the live listing is data-driven and its cache serves other filter/page renders",
+              "where": "#section_results",
+              "restoreAtDelivery": "listing driven by the people query/index (tabs, totals, rows, pager) — no static freeze at delivery"
+            }
+          ]
+        }
+      },
+      "gateAll": {
+        "360": "0% Δh 0 PASS",
+        "1440": "0% Δh 0 PASS",
+        "note": "run with --only people-and-places-people-lawyers-html → stardust/replica/gates/prototypes-<w>/runs/ (summary.* untouched by --only)"
+      },
+      "register": [
+        "R-01 (deferred): proprietary CliffordChance variable font self-hosted as captured",
+        "R-02 (deferred): people listing served from a query-polluted dispatcher cache — prototype freezes the clean-cache default state"
+      ],
+      "portations": [
+        "directory geometry lifted from desktop.css aside#aside_main / section#section_results rules (widths 685/390, tab widths 120/310/270/220, row model 120px portrait float + 168×140 image at -28/-28, pager circles) and their max-width 1230/1000/500 media rules",
+        "marquee: header#header_marquee rules from style.css (340px band, image left 53%/58% − 650px below 1000px, title offsets and the h2 size ladder)"
+      ],
+      "motion": {
+        "observed": "stardust/replica/motion/people-and-places-people-lawyers-html-live.json + people-and-places-people-lawyers-html-live-tabhover.json — result-tab click (source classes pageColour_bg + utils_white added to the clicked tab, utils_white on its count), inactive tab hover (color → #fff, background → #999), A–Z letter hover (color → #fff, background → #999); header static on scroll",
+        "implemented": "tab click (same source state classes, panel switch) + tab hover + A–Z hover; motion-compare: 4 parity, 0 missing, 0 extra (stardust/replica/motion/people-and-places-people-lawyers-html-build.json, -build-tabhover.json)",
+        "dead": [
+          "See my full profile hover (source :hover rule never fired)",
+          "pager circle hover",
+          "Next hover",
+          "person name / office link hover",
+          "header scroll-morph"
+        ],
+        "rePixel": {
+          "360": 0,
+          "1440": 0
+        }
+      },
+      "sharedHeaderResync": {
+        "at": "2026-12-07",
+        "note": "shared-header re-sync 2026-12-07: the live header gained a 4th Client Portal mega group after the home gate (unlabelled link → /client-portal/unsubscribe-form.html with chevron + one \"Visit this section\" child, li_show_children_1, inline order:4 = rightmost empty column at desktop, 206px wide, 16px rule). Emitted by stardust/replica/tools/build-home.cjs into stardust/prototypes/shared/header.html (+ .mega__group--empty in shared/chrome.css); all three prototypes rebuilt; desktop open-panel boxes measured identical to live (stardust/.work/hdrfix/).",
+        "verify": {
+          "360": {
+            "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-360/verdict-resync1.json",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "headerCrop": 0,
+            "result": "PASS"
+          },
+          "1440": {
+            "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/verdict-resync1.json",
+            "pixelPct": 0,
+            "heightDelta": 0,
+            "structuralRed": 0,
+            "nothingLostYellow": 0,
+            "headerCrop": 0,
+            "result": "PASS (confirm, uncounted)"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,240 @@
+/* hero-carousel — home header carousel (lifted from home-html-proposed.css § Hero carousel) */
+
+/* the section is the source's .hero > .page_container */
+main .section.hero-carousel-container {
+  position: relative;
+  min-height: 420px;
+  height: auto;
+  background-color: #000;
+}
+
+.hero-carousel-viewport {
+  position: relative;
+  height: 647px;
+  overflow: hidden;
+}
+
+.hero-carousel-track {
+  display: flex;
+  position: relative;
+  left: 0;
+  height: 647px;
+  z-index: 9998;
+}
+
+.hero-carousel-slide {
+  flex: 0 0 100%;
+  position: relative;
+  height: 647px;
+  overflow: hidden;
+  background-color: var(--c-white);
+  z-index: 2;
+}
+
+.hero-carousel-media img {
+  display: block;
+  position: absolute;
+  left: 50%;
+  top: 0;
+  width: 1300px;
+  max-width: none; /* the foundation's img { max-width: 100% } would squeeze the 1300px photo */
+  height: 647px;
+  margin-left: -650px;
+  object-fit: cover;
+}
+
+/* legibility scrim over the photo (source: parsysheadercarousel figure div::after) */
+.hero-carousel-slide::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 80%;
+  height: 100%;
+  opacity: 0.5;
+  background: linear-gradient(to right, rgb(0 0 0 / 100%), rgb(0 0 0 / 0%));
+  z-index: 1;
+}
+
+.hero-carousel-text {
+  position: absolute;
+  left: 0;
+  bottom: 64px;
+  width: calc(100% - 20px);
+  height: calc(100% - 64px);
+  z-index: 3;
+}
+
+.hero-carousel-headline {
+  position: relative;
+  width: 95%;
+  min-height: 30px;
+  padding: 20px 20px 0;
+  margin-bottom: 24px;
+  font-size: var(--fs-h1);
+  line-height: var(--lh-s);
+  font-weight: var(--fw-normal);
+  color: var(--c-white);
+}
+
+.hero-carousel-headline :is(h1, h2, h3) {
+  margin: 0;
+  font: inherit;
+  color: inherit;
+}
+
+.hero-carousel-lede {
+  position: relative;
+  width: 95%;
+  padding: 0 20px;
+  font-size: 16px;
+  line-height: var(--lh-l);
+  color: var(--c-white);
+}
+
+.hero-carousel-lede p {
+  margin: 0;
+}
+
+.hero-carousel-actions p {
+  margin: 0;
+}
+
+.hero-carousel-actions a:any-link {
+  position: absolute;
+  left: 20px;
+  bottom: 0;
+  width: calc(92% - 40px);
+  margin: 32px 30px 0 0;
+  padding: 12px 24px;
+  line-height: var(--lh-l);
+}
+
+.hero-carousel-dots {
+  position: absolute;
+  left: 36%;
+  bottom: 24px;
+  z-index: 9998;
+  height: 18px;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 5px 8px;
+  border-radius: 50px;
+  background-color: rgb(34 34 34 / 70%);
+  backdrop-filter: blur(60px);
+  text-align: center;
+  overflow: hidden;
+  line-height: 16px;
+  list-style: none;
+}
+
+.hero-carousel-dots li {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 12px 5px 0;
+  border-radius: 15px;
+  vertical-align: top;
+}
+
+.hero-carousel-dots li:last-child {
+  margin-right: 0;
+}
+
+.hero-carousel-dots li.selected {
+  width: 40px;
+  background-color: var(--c-white);
+}
+
+.hero-carousel-dots button {
+  display: block;
+  position: relative;
+  width: 8px;
+  height: 8px;
+  padding: 0;
+  border: 0;
+  border-radius: 15px;
+  font-size: 0;
+  background-color: var(--c-white);
+  cursor: pointer;
+}
+
+.hero-carousel-dots button.selected {
+  width: 40px;
+  background-color: var(--c-blue-std);
+  transition: width linear 7.5s;
+}
+
+.hero-carousel-arrow {
+  display: none;
+}
+
+/* overlay title: default content after the block (source .hero__title) */
+.hero-carousel-container .default-content-wrapper {
+  position: absolute;
+  left: 20px;
+  top: 0;
+  width: 90%;
+  height: 105px;
+  padding-top: 25px;
+  z-index: 2;
+}
+
+.hero-carousel-container .default-content-wrapper :is(h1, h2) {
+  min-height: 35px;
+  margin: 0 0 8px;
+  font-size: 30px;
+  line-height: 28px;
+  color: #000;
+}
+
+@media (width > 600px) {
+  .hero-carousel-text {
+    height: auto;
+    padding-bottom: 3px; /* the source's inline-block CTA line leaves 3px under the button */
+  }
+
+  .hero-carousel-actions a:any-link {
+    position: relative;
+    bottom: auto;
+    width: auto;
+  }
+}
+
+@media (width > 960px) {
+  .hero-carousel-text {
+    left: 64px;
+    width: auto;
+  }
+
+  .hero-carousel-headline {
+    width: 375px;
+    padding: 20px 0 0;
+  }
+
+  .hero-carousel-lede {
+    width: 567px;
+    padding: 0;
+  }
+
+  .hero-carousel-actions a:any-link {
+    left: auto;
+  }
+
+  .hero-carousel-dots {
+    left: 46.5%;
+  }
+}
+
+@media (width > 1000px) {
+  .hero-carousel-container .default-content-wrapper {
+    left: 72px;
+    top: 39px;
+    width: calc(100% - 590px);
+  }
+
+  .hero-carousel-container .default-content-wrapper :is(h1, h2) {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-s);
+  }
+}

@@ -1,0 +1,4712 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T13:57:10.325Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-07T20:39:50.228Z",
+  "pages": [
+    {
+      "slug": "home-html",
+      "path": "/home",
+      "title": "Clifford Chance | Global Law Firm",
+      "templateId": "home-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/home.html",
+        "metaJson": "stardust/migrated/home._meta.json",
+        "sourceHash": "sha256:9da6ca93ee84da74cba64a8729cb283a39c67fc20637e360d5f17d7fdde52c8f",
+        "sourceUrl": "https://www.cliffordchance.com/home.html"
+      },
+      "blocks": [
+        "hero-carousel",
+        "intro-statement",
+        "insight-cards",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/home",
+        "deployedAt": "2026-12-07T14:39:25.311Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.88,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 1,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 17,
+            "variable": []
+          },
+          "reasons": [
+            "content MISSING 1 / HIDDEN 0"
+          ],
+          "override": "live-drift",
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+      "path": "/people-and-places/people/lawyers/ae/adil-tirmizey",
+      "title": "Adil Tirmizey",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:595b6e4fc830df5f92795c2daeae866296bde67f3b0fc6e4d16cd9d0fb355c46",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-adil-tirmizey-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adil-tirmizey",
+        "deployedAt": "2026-12-07T15:47:32.204Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.17,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+      "path": "/people-and-places/people/lawyers/ae/adrian-low",
+      "title": "Adrian Low",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:33c69a4982b86743697bf6398e4824df15f1e78d556ab5198ba4ba7bf7777a9d",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-adrian-low-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adrian-low.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/adrian-low",
+        "deployedAt": "2026-12-07T15:47:29.272Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+      "path": "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+      "title": "Ahmed Shafiek",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:81432ca6bae4abc7f968d9ce9cbcc831ae37f67bf5169686441f78d2e8d5fef9",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ahmed-shafiek-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ahmed-shafiek",
+        "deployedAt": "2026-12-07T15:47:26.537Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+      "path": "/people-and-places/people/lawyers/ae/aishah-bashir",
+      "title": "Aishah Bashir",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ea9adcbe07b1e98286f1ed78e7183599380c20b724bf6fe6fd977449fbfa388a",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-aishah-bashir-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/aishah-bashir",
+        "deployedAt": "2026-12-07T15:47:30.267Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.25,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+      "path": "/people-and-places/people/lawyers/ae/alekhya-prakash",
+      "title": "Alekhya Prakash",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:2f421eaa38d05bbb1a63b5f75f14ac3df203bde6b6f4f90a459d9019ae9e2f71",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-alekhya-prakash-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/alekhya-prakash",
+        "deployedAt": "2026-12-07T15:47:32.130Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+      "path": "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+      "title": "Angad Chaturvedi",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:11fbc6e39443f2216e9b193483eed1e8aca7bede643fb82b7277fb63bce4c6f7",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-angad-chaturvedi-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/angad-chaturvedi.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/angad-chaturvedi",
+        "deployedAt": "2026-12-07T15:47:26.693Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 21,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+      "path": "/people-and-places/people/lawyers/ae/belinda-brady",
+      "title": "Belinda Brady",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a32b5d1840f5bb129d7138dded56fb9d7fd943b4665712ceac4137579ad2ac3a",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-belinda-brady-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/belinda-brady",
+        "deployedAt": "2026-12-07T15:47:31.494Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.93,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": null,
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+      "path": "/people-and-places/people/lawyers/ae/callum-gribbin",
+      "title": "Callum Gribbin",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ca0c464ecb4ece7d951d9e83fcd386080637f9ed17e695fb9c8c0e4870a6269e",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-callum-gribbin-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/callum-gribbin",
+        "deployedAt": "2026-12-07T15:47:29.631Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+      "path": "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+      "title": "Cheuk yin Cheung",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ed049743fd08f487cd2f62fe98d8158d5e0f8ee5e5ecb09398caba23de17160b",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+        "deployedAt": "2026-12-07T15:47:31.390Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.2,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+      "path": "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+      "title": "Damon Dae-Il Kim",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0bba5904c1b253b4dfddb5d88f70b7064387f722c9c3f64a2a9f62fbedb7687f",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-damon-dae-il-kim-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+        "deployedAt": "2026-12-07T15:47:29.886Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 2.04,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 26,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+      "path": "/people-and-places/people/lawyers/ae/daniel-corban",
+      "title": "Daniel Corban",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8045f6aaf08f5164bc9b2bd821092bbf658f6a110f44d341e44996067db820cb",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-daniel-corban-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/daniel-corban",
+        "deployedAt": "2026-12-07T15:47:32.384Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+      "path": "/people-and-places/people/lawyers/ae/emma-milne",
+      "title": "Emma Milne",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ad4ceec517cb15526753e1661a8400fca69a8322ca249fca1c5ccaa3293c0c9e",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-emma-milne-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/emma_milne.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/emma-milne",
+        "deployedAt": "2026-12-07T15:47:26.808Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+      "path": "/people-and-places/people/lawyers/ae/gareth-dray",
+      "title": "Gareth Dray",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d4b115637bb053044bea6eddeba1b80590c0c8a7c5a6d692b17b4228cdab5de0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gareth-dray-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gareth-dray",
+        "deployedAt": "2026-12-07T15:47:26.946Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.17,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+      "path": "/people-and-places/people/lawyers/ae/gavin-goodwin",
+      "title": "Gavin Goodwin",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cf1f967137cb53e936497df95690602a55462d1cdfe2fa8a0cbca81fcfd8aeb6",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gavin-goodwin-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gavin_goodwin.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gavin-goodwin",
+        "deployedAt": "2026-12-07T15:47:29.174Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.39,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+      "path": "/people-and-places/people/lawyers/ae/gibbs-johnson",
+      "title": "Gibbs Johnson",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d7d548d0b2f844d0bddafa034877d337c61ca7245de2c6b79970911be108ff0a",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gibbs-johnson-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/gibbs-johnson",
+        "deployedAt": "2026-12-07T15:47:28.489Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.93,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+      "path": "/people-and-places/people/lawyers/ae/greg-jehle",
+      "title": "Greg Jehle",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a567609f835b5e60a30dc692db11aeb92c609736b13f9f479b18da59dafd28ea",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-greg-jehle-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/greg-jehle",
+        "deployedAt": "2026-12-07T15:47:29.546Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.3,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 18,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-html",
+      "path": "/people-and-places/people/lawyers/ae",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9b1abe234d22c2953eaaf5038e9fab1c0d52790b4754b2deaac3355e44c513fb",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae",
+        "deployedAt": "2026-12-07T16:08:14.021Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+      "path": "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+      "title": "Ibrahim Hassan",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:91fce7296c5c2c094acfe15f672047c2a17bf315d7200e72701413480356b026",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ibrahim-hassan-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ibrahim-hassan",
+        "deployedAt": "2026-12-07T15:47:32.294Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.18,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+      "path": "/people-and-places/people/lawyers/ae/ilaria-ribis",
+      "title": "Ilaria Ribis",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d62304589141538d037196b83c1c6c33d5de659b27b18792e6894d8d5c46fcb6",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ilaria-ribis-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ilaria-ribis.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/ilaria-ribis",
+        "deployedAt": "2026-12-07T15:47:27.230Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.08,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 4,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+      "path": "/people-and-places/people/lawyers/ae/inaamul-laher",
+      "title": "Inaamul Laher",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ff059be92ef234ff1b9389d397e248888539475959df56cb13ef7a46b48715b1",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-inaamul-laher-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/inaamul-laher",
+        "deployedAt": "2026-12-07T15:47:29.726Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 30,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+      "path": "/people-and-places/people/lawyers/ae/james-dadford",
+      "title": "James Dadford",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dc04b63b439dfedf323722c34dc1376e1b1b8181eba6f809bf0df2842330fb1f",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-james-dadford-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/james-dadford.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/james-dadford",
+        "deployedAt": "2026-12-07T15:47:27.350Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+      "path": "/people-and-places/people/lawyers/ae/jonathan-roux",
+      "title": "Jonathan Roux",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dc51620596ca973132094bb091d4356ae4b62e17ce0db44f4e52d83c6d5e3774",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-jonathan-roux-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/jonathan-roux",
+        "deployedAt": "2026-12-07T15:47:29.964Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.33,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 9,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+      "path": "/people-and-places/people/lawyers/ae/josh-morrison",
+      "title": "Josh Morrison",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:32325624e0093fdef3f70ec32e3c7a0cfb968a491885f942ee37ae6d5d13d5e5",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-josh-morrison-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/josh-morrison",
+        "deployedAt": "2026-12-07T15:47:30.158Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.33,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+      "path": "/people-and-places/people/lawyers/ae/kimberly-ng",
+      "title": "Kimberly Ng",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e253001525c2e01fe5b1cb8088f3da02ee05fd5be8001bf6c6a64fb1a91d58ca",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-kimberly-ng-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/kimberly-ng",
+        "deployedAt": "2026-12-07T15:47:28.984Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.17,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+      "path": "/people-and-places/people/lawyers/ae/marius-fritz",
+      "title": "Marius Fritz",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa852dcdf21a0d0b475dfa93773269d5b54eb7e5f832d00693e9cbb83de1975d",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-marius-fritz-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marius-fritz",
+        "deployedAt": "2026-12-07T15:47:31.283Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.98,
+          "heightDelta": 108,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+      "path": "/people-and-places/people/lawyers/ae/marya-manna",
+      "title": "Marya Manna",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fccba9e574a12f931a89d787891c8c0e40ccaea3d80cb8a0715c73ab37986a29",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-marya-manna-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/marya-manna",
+        "deployedAt": "2026-12-07T15:47:30.998Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+      "path": "/people-and-places/people/lawyers/ae/massimiliano-valli",
+      "title": "Massimiliano Valli",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:234fcabff47addac957c73eb922649bbdc4a3d7ba412b4f274ee0825935f1e50",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-massimiliano-valli-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/massimiliano-valli",
+        "deployedAt": "2026-12-07T15:47:27.473Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.25,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+      "path": "/people-and-places/people/lawyers/ae/matthew-judkins",
+      "title": "Matthew Judkins",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a953ae7b072002977861a215b364bbe8baad72936b16d6109680c84ca7f3385f",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-matthew-judkins-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/matthew-judkins",
+        "deployedAt": "2026-12-07T15:47:32.491Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 19,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+      "path": "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+      "title": "Maya Al Qazaz",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:f8fdf31a03f94e148563516dc0edef1d437febac7688b3d752867f4fa6513795",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-maya-al-qazaz-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/maya-al-qazaz",
+        "deployedAt": "2026-12-07T15:47:31.801Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.3,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+      "path": "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+      "title": "Mhairi Cruickshank",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dfd37d567de33196f1e440d21cee27af014c185e5fabbe19df46f76f7bee9fba",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-mhairi-cruickshank-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+        "deployedAt": "2026-12-07T15:47:30.076Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+      "path": "/people-and-places/people/lawyers/ae/nabeela-afifi",
+      "title": "Nabeela Afifi",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:7f4cfe4041447d6aa025511bb28b218fb6a1e2413dad8b04a545815afc6085ca",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nabeela-afifi-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nabeela-afifi",
+        "deployedAt": "2026-12-07T15:47:31.908Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.16,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "path": "/people-and-places/people/lawyers/ae/nader-koudsi",
+      "title": "Nader Koudsi",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "metaJson": "stardust/migrated/people_and_places/people/lawyers/ae/nader-koudsi._meta.json",
+        "sourceHash": "sha256:375e8a2794d6fd749797b1652cae07456ab1d3026df8789487b6b6fbee9e4951",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nader-koudsi",
+        "deployedAt": "2026-12-07T14:34:22.066Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.78,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 16,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+      "path": "/people-and-places/people/lawyers/ae/nicholas-chan",
+      "title": "Nicholas Chan",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a0b8a8040ae0aeaff4203bd237e5e6b5feba7849c764f0534fa005e4f16bad3f",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nicholas-chan-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicholas-chan.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicholas-chan",
+        "deployedAt": "2026-12-07T15:47:28.671Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.17,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+      "path": "/people-and-places/people/lawyers/ae/nicole-buncher",
+      "title": "Nicole Buncher",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:dbf9d61887840d0b89c20de2104d8774d6711e5c37da03db1d750a304493150c",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nicole-buncher-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/nicole-buncher",
+        "deployedAt": "2026-12-07T15:47:30.879Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.36,
+          "heightDelta": 2,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+      "path": "/people-and-places/people/lawyers/ae/noor-alkooheji",
+      "title": "Noor AlKooheji",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:25e3747f62cf9acebe85c88043a5548a20907604e9e88221cfe89e32a92942ca",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-noor-alkooheji-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/noor-alkooheji.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/noor-alkooheji",
+        "deployedAt": "2026-12-07T15:47:28.832Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+      "path": "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+      "title": "Oonagh McCullagh",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:25727120db29b5c19cc26785cdc5cef31b0a5ae8ec85e2b1126e8100ece50edf",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-oonagh-mccullagh-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/oonagh-mccullagh.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+        "deployedAt": "2026-12-07T15:47:27.550Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.13,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 5,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+      "path": "/people-and-places/people/lawyers/ae/paul-langley",
+      "title": "Paul Langley",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aeb94f4d5006d9553b9d1e60c13d94befb19fb6df88f012a9f0938ebbc2540fb",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-paul-langley-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/paul-langley.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/paul-langley",
+        "deployedAt": "2026-12-07T15:47:27.640Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.11,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+      "path": "/people-and-places/people/lawyers/ae/pearl-mahaga",
+      "title": "Pearl Mahaga",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:457a289b70c66698180624254f43d239243bff5111e56badcec7002c6b952cca",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-pearl-mahaga-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/pearl-mahaga",
+        "deployedAt": "2026-12-07T15:47:32.057Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+      "path": "/people-and-places/people/lawyers/ae/prachi-trivedi",
+      "title": "Prachi Trivedi",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:94c43b03556b2ee0e865a9a954f479bd3ef75bfcbc6edbf98880c501d831c9f7",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-prachi-trivedi-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/prachi-trivedi",
+        "deployedAt": "2026-12-07T15:47:27.749Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.07,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 24,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+      "path": "/people-and-places/people/lawyers/ae/rachael-petersen",
+      "title": "Rachael Petersen",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:76ae0d400b876e7d81a10eef36f869de737de533d27180e311cdadd4d295c615",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-rachael-petersen-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/rachael-petersen.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/rachael-petersen",
+        "deployedAt": "2026-12-07T15:47:27.863Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 6.63,
+          "heightDelta": 48,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 6,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+      "path": "/people-and-places/people/lawyers/ae/saby-mahmud",
+      "title": "Saby Mahmud",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:fff181226224e91823eaf89c62c8d2dd538cdfbe7366a47e6073bd1fc857d383",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-saby-mahmud-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/saby-mahmud",
+        "deployedAt": "2026-12-07T15:47:31.131Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+      "path": "/people-and-places/people/lawyers/ae/sami-rahim",
+      "title": "Sami Rahim",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3a52ee3ec996c94b9d0c0687db862861aa69fe7f8577f7c22fe3928aa241e0f0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sami-rahim-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sami-rahim",
+        "deployedAt": "2026-12-07T15:47:30.502Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+      "path": "/people-and-places/people/lawyers/ae/serena-chang",
+      "title": "Serena Chang",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:55157e9d1150c1bc40fd209b4ac1004a869562fd91c005d251c593f189cf9061",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-serena-chang-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/serena-chang",
+        "deployedAt": "2026-12-07T15:47:31.653Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.13,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+      "path": "/people-and-places/people/lawyers/ae/sher-khan",
+      "title": "Sher Khan",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3e75a767e08245d51112d71e71c7a3bcf32006066559458b0edeebaae8f1eee7",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sher-khan-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sher-khan.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sher-khan",
+        "deployedAt": "2026-12-07T15:47:29.469Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.22,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+      "path": "/people-and-places/people/lawyers/ae/sima-al-baterni",
+      "title": "Sima Al Baterni",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3986e443acc91905fca0299156407c4a97c40a5c69c6b59dc9e9877b4cc4305e",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sima-al-baterni-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sima-al-baterni.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sima-al-baterni",
+        "deployedAt": "2026-12-07T15:47:28.054Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.18,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+      "path": "/people-and-places/people/lawyers/ae/sophie-larsen",
+      "title": "Sophie Larsen",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:21904911a3bcbfba140fffd8d949cb896f794ac672a0194248d59341c2ec66ba",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sophie-larsen-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/sophie-larsen",
+        "deployedAt": "2026-12-07T15:47:30.691Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.17,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+      "path": "/people-and-places/people/lawyers/ae/stavros-paterakis",
+      "title": "Stavros Paterakis",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:32b672cbec86c5aeaad232afbb84207f61885c7e81f59d0eab6509c0c2987430",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-stavros-paterakis-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stavros-paterakis",
+        "deployedAt": "2026-12-07T15:47:30.617Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.11,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+      "path": "/people-and-places/people/lawyers/ae/stephen-chance",
+      "title": "Stephen Chance",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8c9813b48f5ee3cef3e64fcfe4bac955f9fbdd40aecf9d12cea6bb47631e08ca",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-stephen-chance-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/stephen-chance",
+        "deployedAt": "2026-12-07T15:47:29.804Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.88,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+      "path": "/people-and-places/people/lawyers/ae/suzanne-dand",
+      "title": "Suzanne Dand",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4800481b8647dfa87663739c147a054c13afba23d616e590c8b6e9963af41a9d",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-suzanne-dand-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/suzanne-dand.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/suzanne-dand",
+        "deployedAt": "2026-12-07T15:47:28.196Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.19,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 11,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+      "path": "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+      "title": "Tanvi Pahwa",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c7f19183b660dd6755fe6b710461e8f6f1b6904ba773703189405eea3d1ba5e0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tanvi-pahwa-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tanvi-pahwa",
+        "deployedAt": "2026-12-07T15:47:30.429Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.01,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 12,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+      "path": "/people-and-places/people/lawyers/ae/terrence-moloney",
+      "title": "Terrence Moloney",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:835f4cd17e9c155648a240667de9d417110fe4acfb9873f623c9980e2fef9d75",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-terrence-moloney-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/terrence-moloney",
+        "deployedAt": "2026-12-07T15:47:31.572Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.17,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+      "path": "/people-and-places/people/lawyers/ae/tom-lloyd",
+      "title": "Tom Lloyd",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:79ada2d75370e57e15f0370c2be00c66cb184ee37f4a6db99ca97bdac87d393c",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tom-lloyd-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tom-lloyd.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tom-lloyd",
+        "deployedAt": "2026-12-07T15:47:29.374Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.17,
+          "heightDelta": 1,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 15,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+      "path": "/people-and-places/people/lawyers/ae/tosin-murana",
+      "title": "Tosin Murana",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:b72156355103f17268e019474bf4566ff0d6b9ae34e6c7694b061287a95304e5",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tosin-murana-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tosin-murana.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/tosin-murana",
+        "deployedAt": "2026-12-07T15:47:29.087Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.03,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 10,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+      "path": "/people-and-places/people/lawyers/ae/vany-attarian",
+      "title": "Vany Attarian",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:252c317502c93145b313d18441a18ff954916e2126f19efc6244d057a1a753c9",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-vany-attarian-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/vany-attarian.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/vany-attarian",
+        "deployedAt": "2026-12-07T15:47:28.354Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.03,
+          "heightDelta": -19,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 13,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+      "path": "/people-and-places/people/lawyers/ae/victoria-st-amour",
+      "title": "Victoria St-Amour",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:69b0852e3ea8a4bb8b473297e3dd392b4966b52807a458cc86b2053f26271387",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-victoria-st-amour-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html"
+      },
+      "blocks": [
+        "profile-header",
+        "news-cards",
+        "contact-details",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ae/victoria-st-amour",
+        "deployedAt": "2026-12-07T15:47:30.762Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 1.52,
+          "heightDelta": -14,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 14,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-au-html",
+      "path": "/people-and-places/people/lawyers/au",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:86dcfc877497db6d63db2590bdd402d8b70e5b315bb91ef61f642593f040766a",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-au-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/au.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/au",
+        "deployedAt": "2026-12-07T16:08:14.107Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-be-html",
+      "path": "/people-and-places/people/lawyers/be",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3ac5d08274c0c5ad04f5ea57cbb0ef11f9b42003e7adaee41cc07aa6c248df10",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-be-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/be.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/be",
+        "deployedAt": "2026-12-07T16:08:14.233Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-br-html",
+      "path": "/people-and-places/people/lawyers/br",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8391b76eb55ea0b6c3bc6aa6e991d2e786663a4cb33035284a8448141687a3b0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-br-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/br.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/br",
+        "deployedAt": "2026-12-07T16:08:14.369Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cn-html",
+      "path": "/people-and-places/people/lawyers/cn",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:8d448cfca31cdbeab1083bff1587ed73313ea695f8e9feca416d7f060e566b9c",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-cn-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/cn.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cn",
+        "deployedAt": "2026-12-07T16:08:14.492Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cz-html",
+      "path": "/people-and-places/people/lawyers/cz",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0aaf391804205a2376ddd1c35e20e2b17736c22d7d288394bbd34ddec37c033d",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-cz-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/cz.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/cz",
+        "deployedAt": "2026-12-07T16:08:14.586Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-de-html",
+      "path": "/people-and-places/people/lawyers/de",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c1538498c76938418a5ea35142f746f1c27a610f9b9cf83ac995c154cb34e0b0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-de-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/de.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/de",
+        "deployedAt": "2026-12-07T16:08:14.703Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-es-html",
+      "path": "/people-and-places/people/lawyers/es",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:aa2ad98177be9ab757e399bfaa9c1030ccdd73ab97e8667a6f508cdc7dddebef",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-es-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/es.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/es",
+        "deployedAt": "2026-12-07T16:08:14.908Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-fr-html",
+      "path": "/people-and-places/people/lawyers/fr",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:4742c4fa862718808daa37e82a163ee4c9f2b00d743a988a73c119579b9999ce",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-fr-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/fr.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/fr",
+        "deployedAt": "2026-12-07T16:08:15.064Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-gb-html",
+      "path": "/people-and-places/people/lawyers/gb",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:0e1912b7798b92f4e9c2724aea6f34f60107d755e4790eb6154841d15b582fec",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-gb-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/gb.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/gb",
+        "deployedAt": "2026-12-07T16:08:15.157Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-html",
+      "path": "/people-and-places/people/lawyers",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": "stardust/migrated/people_and_places/people/lawyers.html",
+        "metaJson": "stardust/migrated/people_and_places/people/lawyers._meta.json",
+        "sourceHash": "sha256:5911068f96ff9bf79fc77afe87ed383372332797cf51d36f920bda9a96e29c7c",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers",
+        "deployedAt": "2026-12-07T14:34:29.922Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-it-html",
+      "path": "/people-and-places/people/lawyers/it",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5f27bb84527d12b25f4d59641dbddd132148a37419b0647d93d9a1906106694c",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-it-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/it.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/it",
+        "deployedAt": "2026-12-07T16:08:15.404Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-jp-html",
+      "path": "/people-and-places/people/lawyers/jp",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e96cd72bec7272899b597a2f8fd411444726774827136958704ca66b8eec819e",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-jp-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/jp.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/jp",
+        "deployedAt": "2026-12-07T16:08:15.554Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-lu-html",
+      "path": "/people-and-places/people/lawyers/lu",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:a1aa6f22b8bd0301ba34ae18ba64a9660df794e775fdbf861c2fbaa67d8829aa",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-lu-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/lu.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/lu",
+        "deployedAt": "2026-12-07T16:08:15.641Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ma-html",
+      "path": "/people-and-places/people/lawyers/ma",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:da52bf16d39a09838e02ea91fb01ac7f5ed339c6fa2e053eeae7426e06ae9938",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ma-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ma.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ma",
+        "deployedAt": "2026-12-07T16:08:15.749Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-nl-html",
+      "path": "/people-and-places/people/lawyers/nl",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d70d69e0f184159c8ecc01fe5137fd149075f78fa2ed2a160e2848cf308d11e4",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-nl-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/nl",
+        "deployedAt": "2026-12-07T16:08:15.859Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-pl-html",
+      "path": "/people-and-places/people/lawyers/pl",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ce57f6deb521ed4b86b1f84bedf1cc7948200e9e77e822a65cf72604eec8f597",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-pl-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/pl.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/pl",
+        "deployedAt": "2026-12-07T16:08:15.999Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ro-html",
+      "path": "/people-and-places/people/lawyers/ro",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ee36a7a7c185e5e80e99b3ac6a63dade6fb86500817fd5fae0389797b01acae0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ro-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ro.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ro",
+        "deployedAt": "2026-12-07T16:08:16.115Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ru-html",
+      "path": "/people-and-places/people/lawyers/ru",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1d95b3e7996d76db383e22a177d512e6ff0751249439175f08838250b53f7863",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ru-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/ru.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/ru",
+        "deployedAt": "2026-12-07T16:08:16.223Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sa-html",
+      "path": "/people-and-places/people/lawyers/sa",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ab49b8263af247f5ef42cc93d8b30e12bf21f254a2e2d5e35524f4b474e9ceb0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-sa-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/sa.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sa",
+        "deployedAt": "2026-12-07T16:08:16.342Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sg-html",
+      "path": "/people-and-places/people/lawyers/sg",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e4ebccdfecab6af26fc68c5115d26952014339048d5183493ed34bef21182ed0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-sg-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/sg.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/sg",
+        "deployedAt": "2026-12-07T16:08:16.484Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-tr-html",
+      "path": "/people-and-places/people/lawyers/tr",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:840bd7ee262323c14ff09becd2817adc6590b9ce0203e05f4d7afcd12504d2ee",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-tr-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/tr.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/tr",
+        "deployedAt": "2026-12-07T16:08:16.575Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-lawyers-us-html",
+      "path": "/people-and-places/people/lawyers/us",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1e1b05ef7be3bc1ebcf17d765b7613a48a490c2a86819b99ed0e15c5d2ca5287",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-us-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/lawyers/us.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/lawyers/us",
+        "deployedAt": "2026-12-07T16:08:16.669Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-ae-html",
+      "path": "/people-and-places/people/partners/ae",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:9245d494d59b1862c4baeb7b9595de0fbf68a95f1eab7b339b434870d48dfd57",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ae-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/ae.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ae",
+        "deployedAt": "2026-12-07T16:08:16.794Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-au-html",
+      "path": "/people-and-places/people/partners/au",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c8da99fdce5fb278c8d50d58c01e7be1ad2361b85a13c814a2bf93930f510067",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-au-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/au.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/au",
+        "deployedAt": "2026-12-07T16:08:16.871Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-be-html",
+      "path": "/people-and-places/people/partners/be",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:937ead285ac6ce2becbe375629da23297e615de8ff4f1ab7a87c1a3f11d71c5c",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-be-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/be.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/be",
+        "deployedAt": "2026-12-07T16:08:16.954Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-br-html",
+      "path": "/people-and-places/people/partners/br",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:848d5af4c7d9e74554133089e6d788327a29f2b0f6597c004a9e95c2fe983e02",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-br-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/br.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/br",
+        "deployedAt": "2026-12-07T16:08:17.102Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-cn-html",
+      "path": "/people-and-places/people/partners/cn",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:82ac6604cb2574293a7f43f74cfd10300fa879a1d38e6f4570c1e3867b494392",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-cn-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/cn.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cn",
+        "deployedAt": "2026-12-07T16:08:17.314Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-cz-html",
+      "path": "/people-and-places/people/partners/cz",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:838b76f83f802cd55c1204cd716461b6f659f7dd1bbe7727974503f23941f2c2",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-cz-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/cz.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/cz",
+        "deployedAt": "2026-12-07T16:08:17.511Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-de-html",
+      "path": "/people-and-places/people/partners/de",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:ec66640ac4219dab77f9492e7b3164a3447579317274a6af977aa892b8e590e8",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-de-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/de.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/de",
+        "deployedAt": "2026-12-07T16:08:17.644Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-es-html",
+      "path": "/people-and-places/people/partners/es",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:afd00f018a3187b21ecc211947a3f65bcfa9e07733d95fadea57fb5418d92c7f",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-es-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/es.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/es",
+        "deployedAt": "2026-12-07T16:08:17.737Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-fr-html",
+      "path": "/people-and-places/people/partners/fr",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:cbbea88017f8cb75883030f9ec10c7a04119b5a420a6bf935940016dfd9d8a3b",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-fr-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/fr.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/fr",
+        "deployedAt": "2026-12-07T16:08:17.957Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-gb-html",
+      "path": "/people-and-places/people/partners/gb",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:94f69599c63de3afa1fe653bfd87d8da6e26ea4594eb4dd43f3507fa936373f4",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-gb-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/gb.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/gb",
+        "deployedAt": "2026-12-07T16:08:18.226Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-html",
+      "path": "/people-and-places/people/partners",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:1967a3a5d5e7d8be9e7486810e4c09aed2bef91b47e2de9a797d7e4546222840",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners",
+        "deployedAt": "2026-12-07T16:08:13.923Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.04,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-it-html",
+      "path": "/people-and-places/people/partners/it",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:27821d37ee7e88c9ced9f1d7d2d78e6aa8ec3df33a341f7edf02c0119de635da",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-it-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/it.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/it",
+        "deployedAt": "2026-12-07T16:08:18.369Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-jp-html",
+      "path": "/people-and-places/people/partners/jp",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:24dbb9a2e3b6a08cb25671176bf46a9d9dd5aa67e220ceecf1f31b5351f41cb0",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-jp-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/jp.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/jp",
+        "deployedAt": "2026-12-07T16:08:18.493Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-lu-html",
+      "path": "/people-and-places/people/partners/lu",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d3adf5db444ab2eed950a75401e34168245605c286a7d51a8f42d3f7cc445b13",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-lu-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/lu.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/lu",
+        "deployedAt": "2026-12-07T16:08:18.640Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-ma-html",
+      "path": "/people-and-places/people/partners/ma",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:71efe078d974ac85588946a4f7acddffed08fd6c8cc71f3a9b7a92410f9b2d31",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ma-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/ma.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ma",
+        "deployedAt": "2026-12-07T16:08:18.749Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-nl-html",
+      "path": "/people-and-places/people/partners/nl",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:c910f5747eace1aabf7ff9af5979f8e9ba2b7d2dfd3b32be0c87b3404ff4afa1",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-nl-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/nl.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/nl",
+        "deployedAt": "2026-12-07T16:08:18.935Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-pl-html",
+      "path": "/people-and-places/people/partners/pl",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:327cbe5329eddf84bce55f81646365842fe37fe75a05b5997baf76349f1e51ec",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-pl-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/pl.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/pl",
+        "deployedAt": "2026-12-07T16:08:19.123Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-ro-html",
+      "path": "/people-and-places/people/partners/ro",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:5adfa727f3f16c35d74a3324da4e90a63c0579cd70244666eb0fcf4b6915b128",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ro-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/ro.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ro",
+        "deployedAt": "2026-12-07T16:08:19.277Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-ru-html",
+      "path": "/people-and-places/people/partners/ru",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:e0fb882ab1262993206f0bbb020f62e48ddb40aae19d0c740cd396e9551834e2",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ru-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/ru.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/ru",
+        "deployedAt": "2026-12-07T16:08:19.416Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-sg-html",
+      "path": "/people-and-places/people/partners/sg",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:d51c5c2ac4035f854178722b8a329847d22a1b3d0f7904e061118b452b8ab7ba",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-sg-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/sg.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/sg",
+        "deployedAt": "2026-12-07T16:08:19.562Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-tr-html",
+      "path": "/people-and-places/people/partners/tr",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:3deea412d870f0918768ab6d73bece491f7c96d857a0264736286939c310ef80",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-tr-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/tr.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/tr",
+        "deployedAt": "2026-12-07T16:08:19.712Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    },
+    {
+      "slug": "people-and-places-people-partners-us-html",
+      "path": "/people-and-places/people/partners/us",
+      "title": "People",
+      "templateId": "people-and-places-people-lawyers-html",
+      "representative": "people-and-places-people-lawyers-html",
+      "source": {
+        "migratedHtml": null,
+        "metaJson": null,
+        "sourceHash": "sha256:39cefa7eb49875340642d9f6063d7c72ed4cbbf0d44ff5b67dbecbe96dcb0432",
+        "currentStatePath": "stardust/current/pages/people-and-places-people-partners-us-html.json",
+        "sourceUrl": "https://www.cliffordchance.com/people_and_places/people/partners/us.html"
+      },
+      "blocks": [
+        "people-finder",
+        "header",
+        "footer"
+      ],
+      "widgets": [],
+      "delivery": {
+        "status": "verified",
+        "deployedUrl": "https://main--1b59072c--aemcoder.aem.page/people-and-places/people/partners/us",
+        "deployedAt": "2026-12-07T16:08:19.942Z",
+        "verifiedAt": "2026-12-07T20:39:50.228Z",
+        "error": null,
+        "gate": {
+          "pass": true,
+          "pct": 0.05,
+          "heightDelta": 0,
+          "clipped": 0,
+          "content": {
+            "missing": 0,
+            "hidden": 0,
+            "controlState": 0,
+            "missingButtons": 0,
+            "hiddenButtons": 0,
+            "findings": 91,
+            "variable": []
+          },
+          "reasons": [],
+          "override": null,
+          "table": "stardust/replica/gates/all-1440/summary.json",
+          "at": "2026-12-07T20:27:32.104Z"
+        }
+      }
+    }
+  ]
+}

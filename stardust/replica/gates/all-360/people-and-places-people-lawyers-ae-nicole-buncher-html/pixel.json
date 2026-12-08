@@ -1,0 +1,135 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicole-buncher-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicole-buncher-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3281,
+    "mode": "overlap"
+  },
+  "heightDelta": 2,
+  "differingPixels": 13954,
+  "pct": 1.18,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicole-buncher-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 4.46,
+  "textBoxes": 85,
+  "textPixels": 281838,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.2
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2
+    },
+    {
+      "y0": 3000,
+      "y1": 3281,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.36,
+    "differingPixels": 4215,
+    "compared": {
+      "width": 360,
+      "height": 3283,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2174,
+        "shift": -2,
+        "cumulative": -2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 2,
+    "insertedRows": 0,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.4,
+        "unaligned": 0.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 1.4,
+        "unaligned": 4.2
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2
+      },
+      {
+        "y0": 3000,
+        "y1": 3283,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicole-buncher-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 33,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/nicole-buncher"
+  }
+}

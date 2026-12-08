@@ -1,0 +1,370 @@
+{
+ "_provenance": {
+  "writtenBy": "unit-geometry.mjs",
+  "at": "2026-12-07T13:24:33.308Z",
+  "tol": 4,
+  "n": 2,
+  "width": 1440,
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+  "at": "2026-12-07T13:24:21.156Z",
+  "docH": 3173
+ },
+ "eds": {
+  "url": "http://localhost:8793/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html",
+  "at": "2026-12-07T13:24:33.244Z",
+  "docH": 3172
+ },
+ "results": [
+  {
+   "sel": "#div_profile_news .ul_searchlist > li=#div_profile_news .results > .result",
+   "family": null,
+   "required": true,
+   "originMatches": 5,
+   "edsMatches": 5,
+   "units": [
+    {
+     "index": 0,
+     "origin": {
+      "path": "div#div_profile_news > ul.ul_searchlist > li"
+     },
+     "eds": {
+      "path": "div#div_profile_news > ul.results > li.result"
+     },
+     "rows": [
+      {
+       "key": "link:clifford chance advises the joint lead m",
+       "role": "link",
+       "text": "clifford chance advises the joint lead managers on the repub",
+       "edsText": "clifford chance advises the joint lead managers on the repub",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 168
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 168,
+        "sel": "a.result__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:clifford chance advises the joint lead m",
+       "role": "heading",
+       "text": "clifford chance advises the joint lead managers on the repub",
+       "edsText": "clifford chance advises the joint lead managers on the repub",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 120
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 120,
+        "sel": "h5.result__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "text:the success of the issuance was evidence",
+       "role": "text",
+       "text": "the success of the issuance was evidenced by the strong resp",
+       "edsText": "the success of the issuance was evidenced by the strong resp",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 120,
+        "w": 716,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 120,
+        "w": 716,
+        "h": 48,
+        "sel": "p.result__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:9 july 2026",
+       "role": "text",
+       "text": "9 july 2026",
+       "edsText": "9 july 2026",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 195,
+        "w": 72,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 195,
+        "w": 72,
+        "h": 20,
+        "sel": "time.result__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 152,
+       "y": 1407,
+       "w": 716,
+       "h": 239
+      },
+      "eds": {
+       "x": 152,
+       "y": 1408,
+       "w": 716,
+       "h": 239
+      },
+      "dx": 0,
+      "dy": 1,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    },
+    {
+     "index": 1,
+     "origin": {
+      "path": "div#div_profile_news > ul.ul_searchlist > li"
+     },
+     "eds": {
+      "path": "div#div_profile_news > ul.results > li.result"
+     },
+     "rows": [
+      {
+       "key": "link:clifford chance advises emirates nbd ban",
+       "role": "link",
+       "text": "clifford chance advises emirates nbd bank pjsc on first-of-a",
+       "edsText": "clifford chance advises emirates nbd bank pjsc on first-of-a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 132
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 132,
+        "sel": "a.result__link",
+        "role": "link"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "heading:clifford chance advises emirates nbd ban",
+       "role": "heading",
+       "text": "clifford chance advises emirates nbd bank pjsc on first-of-a",
+       "edsText": "clifford chance advises emirates nbd bank pjsc on first-of-a",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 84
+       },
+       "eds": {
+        "x": 0,
+        "y": 0,
+        "w": 716,
+        "h": 84,
+        "sel": "h5.result__title",
+        "role": "heading"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      },
+      {
+       "key": "text:enbd intends to allocate an amount equal",
+       "role": "text",
+       "text": "enbd intends to allocate an amount equal to the net proceeds",
+       "edsText": "enbd intends to allocate an amount equal to the net proceeds",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 84,
+        "w": 716,
+        "h": 48
+       },
+       "eds": {
+        "x": 0,
+        "y": 84,
+        "w": 716,
+        "h": 48,
+        "sel": "p.result__desc",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "16/24/400",
+        "eds": "16/24/400"
+       }
+      },
+      {
+       "key": "text:27 november 2024",
+       "role": "text",
+       "text": "27 november 2024",
+       "edsText": "27 november 2024",
+       "byPosition": false,
+       "origin": {
+        "x": 0,
+        "y": 159,
+        "w": 104,
+        "h": 20
+       },
+       "eds": {
+        "x": 0,
+        "y": 159,
+        "w": 104,
+        "h": 20,
+        "sel": "time.result__date",
+        "role": "text"
+       },
+       "dx": 0,
+       "dy": 0,
+       "dw": 0,
+       "dh": 0,
+       "off": false,
+       "hidden": false,
+       "type": {
+        "origin": "13/20/400",
+        "eds": "13/20/400"
+       }
+      }
+     ],
+     "missing": [],
+     "extra": [],
+     "unit": {
+      "origin": {
+       "x": 152,
+       "y": 1670,
+       "w": 716,
+       "h": 203
+      },
+      "eds": {
+       "x": 152,
+       "y": 1670,
+       "w": 716,
+       "h": 203
+      },
+      "dx": 0,
+      "dy": 0,
+      "dw": 0,
+      "dh": 0
+     },
+     "summary": {
+      "elements": 4,
+      "within": 4,
+      "off": 0,
+      "displaced": 0,
+      "hidden": 0,
+      "missing": 0,
+      "extra": 0,
+      "unitOff": false
+     }
+    }
+   ]
+  }
+ ],
+ "verdict": {
+  "units": 2,
+  "within": 8,
+  "off": 0,
+  "hidden": 0,
+  "missing": 0,
+  "errors": 0,
+  "requiredOff": 0
+ }
+}

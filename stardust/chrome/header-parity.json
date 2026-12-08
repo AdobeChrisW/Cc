@@ -1,0 +1,84 @@
+{
+ "tool": "chrome-compare",
+ "at": "2026-12-07T22:19:56.662Z",
+ "source": "https://www.cliffordchance.com/home.html",
+ "build": "https://main--1b59072c--aemcoder.aem.live/home",
+ "profile": "replica",
+ "bar": 0.02,
+ "widths": [
+  390,
+  1440
+ ],
+ "stage": "published",
+ "round": {
+  "label": "compare-3",
+  "kind": "fix"
+ },
+ "counts": {
+  "error": 0,
+  "warn": 7,
+  "decided": 0,
+  "classed": 0
+ },
+ "findings": [
+  {
+   "key": "link-missing@390 Site header logo",
+   "width": 390,
+   "path": "Site header logo",
+   "id": "link-missing",
+   "severity": "warn",
+   "detail": "top-level link / not in the build header"
+  },
+  {
+   "key": "at-rest-watch@390 (page)",
+   "width": 390,
+   "path": "(page)",
+   "id": "at-rest-watch",
+   "severity": "warn",
+   "detail": "source at-rest watch: 8.4 s, 1 self-changing region(s) excluded: #div_header_carousel>div [-390,96,10000,647] | build at-rest watch: 8.2 s, 0 self-changing region(s) excluded"
+  },
+  {
+   "key": "link-missing@1440 Site header logo",
+   "width": 1440,
+   "path": "Site header logo",
+   "id": "link-missing",
+   "severity": "warn",
+   "detail": "top-level link / not in the build header"
+  },
+  {
+   "key": "motion@1440 Careers [hover]",
+   "width": 1440,
+   "path": "Careers",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "motion@1440 Client Portal [hover]",
+   "width": 1440,
+   "path": "Client Portal",
+   "action": "hover",
+   "id": "motion",
+   "severity": "warn",
+   "detail": "the source animates background-color; the build does not"
+  },
+  {
+   "key": "at-rest-watch@1440 (page)",
+   "width": 1440,
+   "path": "(page)",
+   "id": "at-rest-watch",
+   "severity": "warn",
+   "detail": "source at-rest watch: 8.2 s, 1 self-changing region(s) excluded: #div_header_carousel>div [-1230,175,10000,647] | build at-rest watch: 8.2 s, 0 self-changing region(s) excluded"
+  },
+  {
+   "key": "state-missing@1440 search [submit]",
+   "width": 1440,
+   "path": "search",
+   "id": "state-missing",
+   "action": "submit",
+   "severity": "warn",
+   "detail": "Enter submits to /people_and_places/people?contenttype=All&query={q}&_charset_=UTF-8 on the source; nothing on the build — not observed: the build input was skipped past --max-typeahead"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-maya-al-qazaz-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-maya-al-qazaz-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2941,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 19488,
+  "pct": 1.84,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-maya-al-qazaz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.76,
+  "textBoxes": 58,
+  "textPixels": 188383,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.1
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 7.4
+    },
+    {
+      "y0": 2500,
+      "y1": 2941,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.83,
+    "differingPixels": 8816,
+    "compared": {
+      "width": 360,
+      "height": 2960,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1791,
+        "shift": 19,
+        "cumulative": 19
+      },
+      {
+        "y": 2011,
+        "shift": -1,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 20,
+    "insertedRows": 19,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 1.1
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.6,
+        "unaligned": 7.4
+      },
+      {
+        "y0": 2500,
+        "y1": 2941,
+        "pct": 0,
+        "unaligned": 2.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-maya-al-qazaz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 29,
+    "totalShift": 20,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/maya-al-qazaz"
+  }
+}

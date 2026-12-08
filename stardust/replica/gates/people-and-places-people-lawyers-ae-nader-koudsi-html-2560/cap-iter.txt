@@ -1,0 +1,19 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html
+  shell     1300px  max-width #section_main  (tier 0, holds 100% of the text)
+  content   1256px  fixed     div.body_container > div.parCenter.parsys > div.profile.section > article.article_2colconverter  (tier 4, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 1300px #section_tkosp > div.page_container
+  modules  2 sections: capped 746 ×1, 390 ×1 · full-bleed ×0
+  contentMaxWidth 1256px (content) · shellMaxWidth 1300px · root #section_main
+build  http://localhost:8793/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html
+  shell     1300px  max-width #section_main  (tier 0, holds 100% of the text)
+  content   1256px  fixed     #section_main > div.profile__container > div.profile__section.section > article.profile__body  (tier 3, holds 100% of the text)
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1300px body > section.profile-hero > div.page_container.profile-hero__inner
+  modules  2 sections: capped 746 ×1, 390 ×1 · full-bleed ×0
+  contentMaxWidth 1256px (content) · shellMaxWidth 1300px · root #section_main
+rows
+  ✓ wrapper cap: live 1256px = build 1256px (±20)
+  ⚠ outer shell: live 1300px (#section_main) encloses the 1256px wrapper cap — informational, no content bound of its own
+  ✓ module 1/2: 746px = 746px
+  ✓ module 2/2: 390px = 390px
+cap-probe: PASS at 2560 — 0 of 4 rows failed (evidence stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-2560/cap-iter.json)

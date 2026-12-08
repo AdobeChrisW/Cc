@@ -1,0 +1,20 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "design-system-font",
+        "value": "cliffordchancevariablevfitalic",
+        "createdAt": "2026-12-07T11:53:03.288Z",
+        "reason": "replica: source's own captured italic face (style.css @font-face), self-hosted per replica Fonts policy, register R-01"
+      },
+      {
+        "rule": "design-system-font",
+        "value": "cliffordchance-fallback",
+        "createdAt": "2026-12-07T14:13:50.109Z",
+        "reason": "stardust deploy Step 4 requires a metric-matched -fallback face for the brand font (C0 foundation subagent)"
+      }
+    ]
+  }
+}

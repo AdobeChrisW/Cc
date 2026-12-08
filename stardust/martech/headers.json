@@ -1,0 +1,13 @@
+{
+ "cache-control": "no-Cache,no-Store",
+ "content-security-policy": "default-src 'self'; object-src 'self'; script-src  'self' 'unsafe-eval' 'unsafe-inline' https://rum.hlx.page https://global.oktacdn.com https://www.gstatic.com https://www.google.com https://www.youtube.com https://snap.licdn.com https://ok1static.oktacdn.com https://www.googletagmanager.com https://siteimproveanalytics.com https://www.google-analytics.com https://cdn-ukwest.onetrust.com assets.adobedtm.com; connect-src  'self' *.google.com https://smetrics.cliffordchance.com https://global.oktacdn.com https://cliffordchance-privacy.my.onetrust.com https://cliffordchance-dev.oktapreview.com https://cliffordchance.okta-emea.com https://api.ipstack.com https://px.ads.linkedin.com https://www.google-analytics.com https://stats.g.doubleclick.net https://cdn-ukwest.onetrust.com *.omtrdc.net *.demdex.net; img-src  'self' https://smetrics.cliffordchance.com https://www.googletagmanager.com https://10168.global.siteimproveanalytics.io https://www.google.co.in https://www.linkedin.com https://dev.day.com https://px.ads.linkedin.com http://partnerprimer.cliffordchance.com http://financialmarketstoolkit.cliffordchance.com http://www.cliffordchance.com https://www.cliffordchance.com https://cdn-ukwest.onetrust.com  *.everesttech.net *.demdex.net *.omtrdc.net data:; style-src  'self' https://cdn.fonts.net 'unsafe-inline'; font-src 'self' https://cdn.fonts.net data:; frame-src 'self' https://cdn.yoshki.com https://cliffordchance.eu.qualtrics.com/ https://www.youtube.com https://www.google.com https://www.youtube-nocookie.com https://td.doubleclick.net *.demdex.net",
+ "server": "Apache",
+ "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+ "via": "1.1 42d6669d57da2de3a7f8b1123d510158.cloudfront.net (CloudFront)",
+ "x-amz-cf-pop": "SFO53-P3",
+ "x-cache": "Miss from cloudfront",
+ "x-content-type-options": "nosniff",
+ "x-dispatcher": "dispatcher1euwest1-b86",
+ "x-frame-options": "SAMEORIGIN",
+ "x-vhost": "cliffordchance"
+}

@@ -1,0 +1,1066 @@
+{
+  "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+  "type": "profile",
+  "renderBranch": "A'",
+  "template": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+  "modules": [
+    "profile-header",
+    "news-cards",
+    "contact-details",
+    "header",
+    "footer"
+  ],
+  "widgets": [],
+  "slotsFilled": [
+    "profile__start",
+    "profile__container"
+  ],
+  "canonShas": {
+    "header": "ab8cee81997e",
+    "footer": "d3c13a4e57ee",
+    "css": "838e47ac8d24"
+  },
+  "deviations": [],
+  "migrationDecisions": [],
+  "metadata": {
+    "title": "Greg Jehle",
+    "description": "Greg Jehle is in the Energy and Infrastructure Group. His practice focuses on project finance and other cross-border development finance transactions.",
+    "canonical": null,
+    "lang": "en"
+  },
+  "jsonLd": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Greg Jehle",
+    "description": "Greg Jehle is in the Energy and Infrastructure Group. His practice focuses on project finance and other cross-border development finance transactions.",
+    "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html"
+  },
+  "migratedAt": "2026-12-07T15:26:17Z",
+  "designSha": "35413b1e43e8",
+  "migrationJsonSha": "68aaf86c9af1",
+  "directionJsonSha": null,
+  "sourceCurrentSha": "ef70c237c13a",
+  "sourceProposedSha": "c8dab5057289",
+  "fidelityTier": "sibling",
+  "archetypeSource": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+  "archetypeSha": "f877ec940dc9",
+  "variants": [],
+  "gatesPassed": [],
+  "gateEvidence": {},
+  "contentDeviations": [
+    {
+      "kind": "heading-level",
+      "source": "aside section <h1> (Career & qualifications / Awards and citations / Professional bodies)",
+      "target": "contact-details card <h2>",
+      "reason": "one <h1> per page (the name); aside cards authored as h2 like the contact card heading; look unchanged"
+    }
+  ],
+  "assetsBundled": 7,
+  "missingAssets": [],
+  "brokenInternalLinks": [
+    {
+      "href": "https://www.cliffordchance.com",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places.html?_charset_=UTF-8&fname=&lname=&tags=all&tags=all&office=all&query=&x=0&y=0#partners",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/africa.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/americas.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/asia_pacific.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/europe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/middle_east.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/abu_dhabi.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/amsterdam.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/barcelona.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/beijing.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/brussels.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/bucharest.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/casablanca.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/dubai.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/dusseldorf.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/frankfurt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/hong_kong.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/houston.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/istanbul.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/london.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/luxembourg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/madrid.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/milan.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/munich.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/newcastle.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/new_york.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/paris.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/perth.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/prague.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/riyadh.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/rome.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/sao_paulo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/shanghai.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/singapore.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/sydney.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/tokyo.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/warsaw.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices/washington.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/offices.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/banks.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/consumer_goods_and_retail.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/energy_and_resources.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/entertainment-and-sports.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/financial-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/transport-and-logistics.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/infrastructure.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/insurance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/private_equity.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/real_estate.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/telecommunications_media_and_technology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors/healthcare-and-life-sciences.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/sectors.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/antitrust.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/capital-markets.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/corporate.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/data-centres.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/energy-transition.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/finance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/funds-and-asset-management.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/intellectual-property.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/litigation_dispute_resolution.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/real-estate.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/esg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/tax_pensions_employment_and_employee_benefits.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services/tech-group.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise/services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/expertise.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/blogs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/briefings.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/events.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/podcast-library.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/premium-services.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/antitrust-fdi-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/arbitration-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/construction-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/sustainability-esg-and-human-rights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/group-litigation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/healthcare-and-life-sciences-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/insurance-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/ip-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/regtalk-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/regulatory-investigations-financial-crime-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/responsible-business-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs/talking-tech.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/blogs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/trends.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/across-the-board.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/ai-and-tech.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/cop.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/seminars-training-and-events.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/geopolitical-risk-and-trade.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/thought_leadership.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/briefings.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/blog-articles.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/case-study.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-value-pathways.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-2025.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/podcast.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/apps.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/document-automation-ccdraft.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/litigation-and-dispute-resolutions-toolkit.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/transaction-toolkit.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/continuous-improvement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/data-science.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/delivery-centres.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-project-management.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-technology.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/media_centre.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/media_centre/awards.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/media_centre/news.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/media_centre/global_media_contacts.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/media_centre.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/disability.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/ethnic-diversity.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/faith.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/gender.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/lgbt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/social-mobility.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business/professional-standards-ethics-risk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business/people-development-inclusion-wellbeing.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business/community-and-pro-bono.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business/environment.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business/reports-data-and-insights.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/responsible-business.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/delivering-value-to-clients.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-code.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-story.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/stakeholder-engagement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/risk-and-governance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/policies.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/about_us.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/australia.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/belgium.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/brazil.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/china.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/czech-republic.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/france.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/germany.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/hong-kong-sar.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/italy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/japan.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/london-graduates.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/luxembourg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/morocco.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/netherlands.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/poland.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/romania.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/saudi-arabia.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/singapore.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/spain.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/turkey.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/uae.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/uk.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations/usa.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/our-locations.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance/how-we-support-you.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance/our-work.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/careers.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/blogs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/unsubscribe-form.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/unsubscribe-form.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/perspectives-series.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/APAC-perspectives-series.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/on-demand.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/cbg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/cbg/cbfg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/cbg/debt-restructurings-guide.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/cbg.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/alerters.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-finance.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-energy.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-c-m.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal/alerters.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/news/news/2024/07/clifford-chance-advises-ifc-on-two-sustainable-finance-projects-.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/news/news/2024/07/clifford-chance-advises-ifc-on-two-sustainable-finance-projects-",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/news/news/2024/06/clifford-chance-advises-alafco-aviation-lease-and-finance-kscpt.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/news/news/2024/06/clifford-chance-advises-alafco-aviation-lease-and-finance-kscpt",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/news/news/2024/05/clifford-chance-advises-engie--gic--kyuden-and-sio-on-us-1-20-bi.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/news/news/2024/05/clifford-chance-advises-engie--gic--kyuden-and-sio-on-us-1-20-bi",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/news/news/2024/01/clifford-chance-advises-lenders-to-500mw-manah-solar-ipp-in-oman.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/news/news/2024/01/clifford-chance-advises-lenders-to-500mw-manah-solar-ipp-in-oman",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/news/news/2023/08/clifford-chance-advises-tawal-on--1-42-billion-shari-ah-complian.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/news/news/2023/08/clifford-chance-advises-tawal-on--1-42-billion-shari-ah-complian",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/news/news&query=/content/cliffordchance/people_and_places/people/lawyers/ae/greg-jehle&sort=Date&date=10y&_charset_=UTF-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/dam/cliffordchance/PDFDocuments/bnamericas-clifford-chance-lawyers-talk-chile-distributed-generation-green-hydrogen.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/briefings/2023/12/funding-the-energy-transition--mobilizing-private-finance-for-ne.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/dam/cliffordchance/briefings/2023/12/funding-the-energy-transition-mobilizing-private-finance-for-net-zero-1.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/briefings/2023/12/funding-the-energy-transition--mobilizing-private-finance-for-ne",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/briefings/2022/11/cop27---what-can-we-expect-.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/dam/cliffordchance/briefings/2022/11/cop27-what-can-we-expect.pdf",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "/content/cliffordchance/briefings/2022/11/cop27---what-can-we-expect-",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/briefings&query=Greg%20Jehle&sort=Date&date=5y&_charset_=UTF-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/insights/resources/blogs&query=Greg%20Jehle&sort=Date&date=5y&_charset_=UTF-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/insights/resources/podcast-library&query=Greg%20Jehle&sort=Date&date=5y&_charset_=UTF-8",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/people/offices/abu_dhabi.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/client-portal.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/insights/resources/blogs.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/sitemap.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/accessibility.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/alumni_network.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/attorney-advertising.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/complaints.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/contact.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/privacy_statement.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/Legal_statements/subscribe.html",
+      "reason": "not-in-inventory"
+    },
+    {
+      "href": "https://www.cliffordchance.com/people_and_places/places/asia_pacific/china/hong-kong-sar/wechat.html",
+      "reason": "not-in-inventory"
+    }
+  ],
+  "outputPath": "people_and_places/people/lawyers/ae/greg-jehle.html",
+  "outputPathDefault": null,
+  "sidecar": "people_and_places/people/lawyers/ae/greg-jehle._meta.json",
+  "driverVersion": "1"
+}

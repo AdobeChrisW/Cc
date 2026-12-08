@@ -1,0 +1,109 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "news-cards",
+  "title": "News cards",
+  "anatomy": [
+    {
+      "part": "tabs",
+      "selector": ".profile-tabs",
+      "description": "Tab strip, one item per authored row; first tab open at rest"
+    },
+    {
+      "part": "tab",
+      "selector": ".profile-tabs li",
+      "repeats": true
+    },
+    {
+      "part": "panel",
+      "selector": ".profile-panel",
+      "repeats": true,
+      "description": "One panel per tab; inactive panels hidden"
+    },
+    {
+      "part": "richtext",
+      "selector": ".profile-panel-richtext",
+      "description": "Panel copy before the first list heading: paragraphs and dot-bullet lists, 660px"
+    },
+    {
+      "part": "list-heading",
+      "selector": ".profile-panel-heading",
+      "repeats": true
+    },
+    {
+      "part": "result",
+      "selector": ".result",
+      "repeats": true,
+      "description": "Title link (underlined 24px), teaser, mono date"
+    },
+    {
+      "part": "more",
+      "selector": ".profile-panel-more",
+      "description": "Blue 'View all' pill"
+    },
+    {
+      "part": "layout",
+      "selector": "main .section.news-cards-container",
+      "description": "Profile body section: 746px column (summary + block) beside the 390px contact aside above 1000px"
+    },
+    {
+      "part": "summary",
+      "selector": "main .section.news-cards-container > .default-content-wrapper p",
+      "description": "Summary paragraphs after the lead h3 (16/24, 660px)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "tab-label",
+      "type": "link",
+      "required": true,
+      "part": "tab",
+      "description": "Row cell 1: paragraph with a '#anchor' link"
+    },
+    {
+      "name": "list-heading",
+      "type": "text",
+      "part": "list-heading",
+      "description": "Row cell 2: h3 opening each list"
+    },
+    {
+      "name": "results",
+      "type": "list",
+      "part": "result",
+      "description": "Row cell 2: per result an h5 wrapping the link, a teaser paragraph, a date paragraph ('9 July 2026')",
+      "of": [
+        {
+          "name": "title",
+          "type": "link",
+          "required": true,
+          "description": "h5 wrapping the result link"
+        },
+        {
+          "name": "teaser",
+          "type": "text"
+        },
+        {
+          "name": "date",
+          "type": "text",
+          "description": "'9 July 2026'"
+        }
+      ]
+    },
+    {
+      "name": "view-all",
+      "type": "link",
+      "part": "more",
+      "description": "Row cell 2: paragraph with a link after the results"
+    },
+    {
+      "name": "richtext",
+      "type": "richtext",
+      "part": "richtext",
+      "description": "Row cell 2: paragraphs / lists ahead of the panel's first heading"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

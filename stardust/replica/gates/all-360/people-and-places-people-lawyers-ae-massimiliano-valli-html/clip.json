@@ -1,0 +1,67 @@
+{
+ "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/massimiliano-valli",
+ "at": "2026-12-07T18:48:48.139Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 1,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 1,
+  "textNodes": 63,
+  "controls": 33,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT COLLAPSED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.nav-show-search",
+   "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+   "text": "show search bar",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.nav-show-menu",
+   "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+   "text": "show nav bar",
+   "cutMin": 93,
+   "cutMax": 93
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.contact-details-section-list.contact-details-slides",
+   "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+   "text": "\"massimiliano valli – a very strong senior associate within ",
+   "cutMin": 271,
+   "cutMax": 271
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 59,
+   "controls": 32,
+   "total": 2
+  }
+ }
+}

@@ -1,0 +1,113 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nabeela-afifi-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nabeela-afifi-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2017,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 33672,
+  "pct": 1.16,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nabeela-afifi-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.14,
+  "textBoxes": 58,
+  "textPixels": 263946,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.2
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2017,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.99,
+    "differingPixels": 28892,
+    "compared": {
+      "width": 1440,
+      "height": 2036,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1673,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2017,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nabeela-afifi-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 20,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/nabeela-afifi"
+  }
+}

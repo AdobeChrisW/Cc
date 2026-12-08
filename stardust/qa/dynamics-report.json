@@ -1,0 +1,131 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics check",
+  "writtenAt": "2026-12-07T20:32:40.314Z",
+  "origin": "https://main--1b59072c--aemcoder.aem.live",
+  "parity": "stardust/dynamics/parity.json",
+  "contract": "stardust/martech-contract.json"
+ },
+ "results": [
+  {
+   "feature": "header mega menus, mobile menu, filter popup",
+   "id": "chrome-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "7 × header ul.mega (min 7)",
+   "thirdParty": "",
+   "ms": 2390,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menus, mobile menu, filter popup",
+   "id": "chrome-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "7 × header ul.mega (min 7)",
+   "thirdParty": "",
+   "ms": 1974,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header mega menus, mobile menu, filter popup",
+   "id": "chrome-menu",
+   "class": "M",
+   "status": "done",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "7 × header ul.mega (min 7)",
+   "thirdParty": "",
+   "ms": 2000,
+   "environmentLimit": null
+  },
+  {
+   "feature": "header site search",
+   "id": "chrome-search",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header form.site-search[action=\"https://www.cliffordchance.com/search.html\"] input[name=query] (min 1)",
+   "thirdParty": "",
+   "ms": 1909,
+   "environmentLimit": null
+  },
+  {
+   "feature": "source search results API (search-2019)",
+   "id": "search-results-api",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header form[action=\"https://www.cliffordchance.com/search-2019.html\"] (min 1)",
+   "thirdParty": "",
+   "ms": 1965,
+   "environmentLimit": null
+  },
+  {
+   "feature": "people search (nav Search people, directory Find a person)",
+   "id": "people-search",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × main form#peoplesearchform[action=\"https://www.cliffordchance.com/people_and_places/people.html\"] (min 1)",
+   "thirdParty": "",
+   "ms": 2029,
+   "environmentLimit": null
+  },
+  {
+   "feature": "people search (nav Search people, directory Find a person)",
+   "id": "people-search",
+   "class": "S",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × header form[action=\"https://www.cliffordchance.com/people_and_places/people.html\"] (min 1)",
+   "thirdParty": "",
+   "ms": 1982,
+   "environmentLimit": null
+  },
+  {
+   "feature": "Okta client sign-in (Log in)",
+   "id": "client-sign-in",
+   "class": "F",
+   "status": "interim",
+   "type": "dom-count",
+   "pass": true,
+   "detail": "1 × footer form[action=\"https://www.cliffordchance.com/client-portal.html\"] (min 1)",
+   "thirdParty": "",
+   "ms": 1930,
+   "environmentLimit": null
+  },
+  {
+   "feature": "EDS RUM",
+   "id": "rum",
+   "class": "T",
+   "status": "done",
+   "type": "no-page-errors",
+   "pass": true,
+   "detail": "none on 3 page(s)",
+   "thirdParty": "",
+   "ms": 6020,
+   "environmentLimit": null
+  },
+  {
+   "feature": "martech: consent + tag routing",
+   "id": "martech",
+   "class": "T",
+   "status": "scaffolded-off",
+   "type": "martech",
+   "pass": true,
+   "detail": "no tag host requested (3 gated · 0 cross-site host(s) blocked)",
+   "thirdParty": "",
+   "ms": 6376,
+   "environmentLimit": null
+  }
+ ]
+}

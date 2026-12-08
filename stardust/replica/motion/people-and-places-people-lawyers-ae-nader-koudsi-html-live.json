@@ -1,0 +1,382 @@
+{
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 1173,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 2273,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 1200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 800,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 500,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 300,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 150,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 120,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 90,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 60,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 30,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 2
+    }
+  ],
+  "widgetSamples": [
+    {
+      "sel": "a.section_publicationsandinsights",
+      "frames": [
+        {
+          "t": 16572.80000001192,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 16780.90000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 16987.09999999404,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        },
+        {
+          "t": 17193.40000000596,
+          "trackTransform": null,
+          "trackTransition": null,
+          "boxScrollLeft": 0,
+          "boxTransform": "none",
+          "dots": []
+        }
+      ]
+    }
+  ],
+  "hoverSamples": [
+    {
+      "sel": "a.section_relevantexperince",
+      "changed": [
+        "self.color",
+        "self.transition"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(64, 83, 252)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "0.2s"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".ul_searchlist li > a",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(64, 83, 252)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(64, 83, 252)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": "#a_morenews",
+      "changed": [],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(64, 83, 252)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(64, 83, 252)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    },
+    {
+      "sel": ".section_contactandpersonal li a",
+      "changed": [
+        "self.opacity",
+        "self.transition"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(64, 83, 252)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(64, 83, 252)",
+          "background": "rgba(0, 0, 0, 0)",
+          "boxShadow": "none",
+          "opacity": "0.7",
+          "transition": "0.2s"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [
+      {
+        "prop": "color",
+        "el": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > ul.ul_article_greytabs_generic > li.activeTab > a.section_publicationsandinsights",
+        "y": 760,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "border-bottom-width",
+        "el": "article.article_2colconverter > div.parsyscol1 > section.section_language_tab.section_language_tab_base > ul.ul_article_greytabs_generic > li.activeTab",
+        "y": 760,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "border-bottom-color",
+        "el": "article.article_2colconverter > div.parsyscol1 > section.section_language_tab.section_language_tab_base > ul.ul_article_greytabs_generic > li.activeTab",
+        "y": 760,
+        "dur": "0.3s"
+      },
+      {
+        "prop": "color",
+        "el": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > ul.ul_article_greytabs_generic > li > a.section_relevantexperince",
+        "y": 760,
+        "dur": "0.2s"
+      },
+      {
+        "prop": "opacity",
+        "el": "div.parsyscol2.div_profile_template > section.section_contactandpersonal > ul > li > a",
+        "y": 222,
+        "dur": "0.2s"
+      }
+    ],
+    "classMutations": [
+      {
+        "added": [
+          "activeTab"
+        ],
+        "el": "article.article_2colconverter > div.parsyscol1 > section.section_language_tab.section_language_tab_base > ul.ul_article_greytabs_generic > li.activeTab",
+        "y": 760
+      }
+    ]
+  }
+}

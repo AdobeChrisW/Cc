@@ -1,0 +1,36 @@
+/* Generated from design/tokens by design-tokens.mjs — edit design/tokens/tokens.json, never this file. */
+
+:root {
+  --font-brand: 'CliffordChanceVariableVF', cliffordchance-fallback, 'Liberation Sans', arimo, sans-serif;
+  --font-brand-italic: 'CliffordChanceVariableVFItalic', cliffordchance-fallback, 'Liberation Sans', arimo, sans-serif;
+  --fs-h1: 2.75rem;
+  --fs-h2: 2rem;
+  --fs-h3: 1.5rem;
+  --fs-b1: 1rem;
+  --fs-b2: 0.8125rem;
+  --fw-normal: 400;
+  --fw-light: 500;
+  --lh-l: 1.5;
+  --lh-m: 1.3;
+  --lh-s: 1.2;
+  --c-black: rgb(4 1 0);
+  --c-white: rgb(255 255 255);
+  --c-grey1: rgb(4 1 0 / 70%);
+  --c-gray2: rgb(102 102 102);
+  --c-gray3: rgb(4 1 0 / 10%);
+  --c-gray4: rgb(4 1 0 / 5%);
+  --c-body: #807f83;
+  --c-canvas: #dcdcdc;
+  --c-blue1: rgb(68 83 244);
+  --c-blue-std: rgb(64 83 252);
+  --shell: 1300px;
+  --header-h: 175px;
+  --header-h-mobile: 96px;
+  --nav-height: 96px;
+}
+
+@media (width > 1000px) {
+  :root {
+    --nav-height: 175px;
+  }
+}

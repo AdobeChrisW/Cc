@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html",
+    "capturedAt": "2026-12-07T16:28:42.784Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T18:26:08.514Z"
+}

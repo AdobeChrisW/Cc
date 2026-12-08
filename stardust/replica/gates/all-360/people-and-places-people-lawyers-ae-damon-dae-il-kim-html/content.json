@@ -1,0 +1,5060 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:44:54.384Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+  "at": "2026-12-07T18:44:54.312Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6418,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "damon dae-il kim",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "damon dae-il kim"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > h3",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 346,
+    "level": 3,
+    "text": "damon specialises in the procurement, construction and related aspects of complex energy, infrastructure and real estate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > h3 > b",
+    "x": 20,
+    "y": 531,
+    "w": 311,
+    "h": 344,
+    "text": "Damon specialises in the procurement, construction and related aspects of comple"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 941,
+    "w": 320,
+    "h": 384,
+    "text": "He advises sponsors, developers, government entities, investors and lenders on t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 1389,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1496,
+    "w": 320,
+    "h": 96,
+    "text": "AMEA Power on Abydos I 500MW solar PV IPP and Abydos II 1,000MW solar PV and 600"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1597,
+    "w": 320,
+    "h": 96,
+    "text": "The procuring entity on the innovative collaborative contracting arrangements fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1698,
+    "w": 320,
+    "h": 48,
+    "text": "TAQA on its acquisition of a controlling stake in Masdar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1751,
+    "w": 320,
+    "h": 72,
+    "text": "Borouge on the fourth phase expansion of the B4 Petrochemicals Project in Ruwais"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1828,
+    "w": 320,
+    "h": 96,
+    "text": "Qiddiya Investment Company on all aspects of the development and construction of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1929,
+    "w": 320,
+    "h": 72,
+    "text": "A national oil company on the EPC and licensing arrangements for two major offsh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2006,
+    "w": 320,
+    "h": 72,
+    "text": "A national oil company on the EPC and O&M arrangement (which included ECA financ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2083,
+    "w": 320,
+    "h": 96,
+    "text": "A government-owned renewable energy company in relation to a 200MW Solar PV proj"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2184,
+    "w": 320,
+    "h": 120,
+    "text": "The sponsors on the procurement, development and construction of a greenfield in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2309,
+    "w": 320,
+    "h": 72,
+    "text": "The owner of a solar PV project in the UAE in relation to PV module supply and i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2386,
+    "w": 320,
+    "h": 72,
+    "text": "The procuring entity on the development and construction of entertainment venues"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2463,
+    "w": 320,
+    "h": 120,
+    "text": "The sponsors and project company on the EPC, O&M and LTSA contracts for two inde"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2588,
+    "w": 320,
+    "h": 72,
+    "text": "A leading global steel manufacturer on the construction of a storage yard expans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2665,
+    "w": 320,
+    "h": 144,
+    "text": "The sponsors to a bidding consortium on the concession and EPC and FM arrangemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2814,
+    "w": 320,
+    "h": 72,
+    "text": "The sponsors in relation to the expansion and upgrade of an international airpor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 2891,
+    "w": 320,
+    "h": 96,
+    "text": "A multi-national real estate developer in relation to the development and constr"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 20,
+    "y": 3032,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 3156,
+    "w": 320,
+    "h": 312,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery sto",
+    "href": "/news/news/2026/04/clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 3156,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery storage project in egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 3495,
+    "w": 85,
+    "h": 20,
+    "text": "15 April 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 3563,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises on rumah 2 and nairyah 2 ipp projects the projects invol",
+    "href": "/news/news/2025/09/clifford-chance-advises-on-rumah-2-and-nairyah-2-ipp-projects.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 3563,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises on rumah 2 and nairyah 2 ipp projects"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 3806,
+    "w": 111,
+    "h": 20,
+    "text": "10 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 3873,
+    "w": 320,
+    "h": 324,
+    "text": "clifford chance advises tav airports and fraport on eur 1.255bn bridge financing",
+    "href": "/news/news/2022/04/clifford-chance-advises-tav-airports-and-fraport-on-eur-1-255bn-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 3873,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "clifford chance advises tav airports and fraport on eur 1.255bn bridge financing for antalya airport in turkey's largest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 4224,
+    "w": 85,
+    "h": 20,
+    "text": "31 March 2022"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 4292,
+    "w": 320,
+    "h": 288,
+    "text": "as&h in co-operation with clifford chance advises qiddiya investment company in ",
+    "href": "/news/news/2021/12/as-h-in-co-operation-with-clifford-chance-advises-qiddiya-invest.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 4292,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "as&h in co-operation with clifford chance advises qiddiya investment company in relation to six flags qiddiya"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 4607,
+    "w": 104,
+    "h": 20,
+    "text": "16 December 2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 4675,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 4724,
+    "w": 158,
+    "h": 16,
+    "text": "clifford chance, abu dhabi",
+    "href": "/people_and_places/people/offices/abu_dhabi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 4759,
+    "w": 282,
+    "h": 36,
+    "text": "+97126132432"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 4795,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "damon.kim@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.li_sharing_linkedin > a",
+    "x": 74,
+    "y": 4831,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/authwall"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.utils_black",
+    "x": 74,
+    "y": 4866,
+    "w": 37,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.pageColour_text",
+    "x": 74,
+    "y": 4866,
+    "w": 237,
+    "h": 114,
+    "text": ", , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 113,
+    "y": 4866,
+    "w": 112,
+    "h": 16,
+    "text": "asset management",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 4866,
+    "w": 228,
+    "h": 36,
+    "text": "chemicals & materials",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 132,
+    "y": 4886,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 4886,
+    "w": 227,
+    "h": 36,
+    "text": "financial services",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 126,
+    "y": 4905,
+    "w": 183,
+    "h": 16,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 4925,
+    "w": 79,
+    "h": 16,
+    "text": "infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 4925,
+    "w": 154,
+    "h": 36,
+    "text": "networks & interconnectors",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 171,
+    "y": 4944,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 4944,
+    "w": 236,
+    "h": 36,
+    "text": "renewables & storage",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 122,
+    "y": 4964,
+    "w": 168,
+    "h": 16,
+    "text": "transportation infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_careersandqualifications.section_language_tab > h1",
+    "x": 40,
+    "y": 5038,
+    "w": 282,
+    "h": 21,
+    "level": 1,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5091,
+    "w": 278,
+    "h": 63,
+    "text": "University College London (BSc Psychology) 2006"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5154,
+    "w": 278,
+    "h": 63,
+    "text": "BPP Law School (Graduate Diploma in Law) 2015"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5217,
+    "w": 278,
+    "h": 44,
+    "text": "BPP Law School (Legal Practice Course) 2017"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5261,
+    "w": 278,
+    "h": 44,
+    "text": "Trainee Solicitor, Trowers & Hamlins 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5304,
+    "w": 278,
+    "h": 63,
+    "text": "Admitted as solicitor in England & Wales 2020"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 5367,
+    "w": 278,
+    "h": 20,
+    "text": "Joined Clifford Chance 2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_awardsandcitations.section_language_tab > h1",
+    "x": 40,
+    "y": 5451,
+    "w": 282,
+    "h": 22,
+    "level": 1,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 40,
+    "y": 5504,
+    "w": 302,
+    "h": 82,
+    "text": "\"Damon Dae-Il Kim deserves special recognition for his excellent service deliver"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 5736,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 5777,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 5818,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 5859,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 5900,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 5941,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 6006,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 6047,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 6088,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 6129,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 6170,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 6234,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 90,
+    "controls": 38,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+  "at": "2026-12-07T18:44:53.406Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 6435,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/damon-dae-il-kim"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/damon-dae-il-kim"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "damon dae-il kim",
+    "file": "media_15027a5e3fdaadf164b45428f1a9d11ad0"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#damon-dae-il-kim",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "damon dae-il kim"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#senior-associate",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > h3#damon-specialises-in-the-procurement-construction-and-related-aspects-of-complex-energy-infrastructure-and-real-estate-projects-across-the-middle-east-and-beyond",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 346,
+    "level": 3,
+    "text": "damon specialises in the procurement, construction and related aspects of complex energy, infrastructure and real estate"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > h3#damon-specialises-in-the-procurement-construction-and-related-aspects-of-complex-energy-infrastructure-and-real-estate-projects-across-the-middle-east-and-beyond > strong",
+    "x": 20,
+    "y": 531,
+    "w": 311,
+    "h": 344,
+    "text": "Damon specialises in the procurement, construction and related aspects of comple"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 941,
+    "w": 320,
+    "h": 384,
+    "text": "He advises sponsors, developers, government entities, investors and lenders on t"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 1389,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/damon-dae-il-kim"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1496,
+    "w": 320,
+    "h": 96,
+    "text": "AMEA Power on Abydos I 500MW solar PV IPP and Abydos II 1,000MW solar PV and 600"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1597,
+    "w": 320,
+    "h": 96,
+    "text": "The procuring entity on the innovative collaborative contracting arrangements fo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1698,
+    "w": 320,
+    "h": 48,
+    "text": "TAQA on its acquisition of a controlling stake in Masdar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1751,
+    "w": 320,
+    "h": 72,
+    "text": "Borouge on the fourth phase expansion of the B4 Petrochemicals Project in Ruwais"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1828,
+    "w": 320,
+    "h": 96,
+    "text": "Qiddiya Investment Company on all aspects of the development and construction of"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1929,
+    "w": 320,
+    "h": 72,
+    "text": "A national oil company on the EPC and licensing arrangements for two major offsh"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2006,
+    "w": 320,
+    "h": 72,
+    "text": "A national oil company on the EPC and O&M arrangement (which included ECA financ"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2083,
+    "w": 320,
+    "h": 96,
+    "text": "A government-owned renewable energy company in relation to a 200MW Solar PV proj"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2184,
+    "w": 320,
+    "h": 120,
+    "text": "The sponsors on the procurement, development and construction of a greenfield in"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2309,
+    "w": 320,
+    "h": 72,
+    "text": "The owner of a solar PV project in the UAE in relation to PV module supply and i"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2386,
+    "w": 320,
+    "h": 72,
+    "text": "The procuring entity on the development and construction of entertainment venues"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2463,
+    "w": 320,
+    "h": 120,
+    "text": "The sponsors and project company on the EPC, O&M and LTSA contracts for two inde"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2588,
+    "w": 320,
+    "h": 72,
+    "text": "A leading global steel manufacturer on the construction of a storage yard expans"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2665,
+    "w": 320,
+    "h": 144,
+    "text": "The sponsors to a bidding consortium on the concession and EPC and FM arrangemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2814,
+    "w": 320,
+    "h": 72,
+    "text": "The sponsors in relation to the expansion and upgrade of an international airpor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 2891,
+    "w": 320,
+    "h": 96,
+    "text": "A multi-national real estate developer in relation to the development and constr"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 20,
+    "y": 3032,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 3156,
+    "w": 320,
+    "h": 312,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery sto",
+    "href": "/news/news/2026/04/clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt",
+    "x": 20,
+    "y": 3156,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery storage project in egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 3495,
+    "w": 85,
+    "h": 20,
+    "text": "15 April 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 3563,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises on rumah 2 and nairyah 2 ipp projects the projects invol",
+    "href": "/news/news/2025/09/clifford-chance-advises-on-rumah-2-and-nairyah-2-ipp-projects.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-on-rumah-2-and-nairyah-2-ipp-projects",
+    "x": 20,
+    "y": 3563,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises on rumah 2 and nairyah 2 ipp projects"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 3806,
+    "w": 111,
+    "h": 20,
+    "text": "10 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 3873,
+    "w": 320,
+    "h": 324,
+    "text": "clifford chance advises tav airports and fraport on eur 1.255bn bridge financing",
+    "href": "/news/news/2022/04/clifford-chance-advises-tav-airports-and-fraport-on-eur-1-255bn-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-tav-airports-and-fraport-on-eur-1255bn-bridge-financing-for-antalya-airport-in-turkeys-largest-airport-capacity-expansion",
+    "x": 20,
+    "y": 3873,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "clifford chance advises tav airports and fraport on eur 1.255bn bridge financing for antalya airport in turkey's largest"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 4224,
+    "w": 85,
+    "h": 20,
+    "text": "31 March 2022"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 4292,
+    "w": 320,
+    "h": 288,
+    "text": "as&h in co-operation with clifford chance advises qiddiya investment company in ",
+    "href": "/news/news/2021/12/as-h-in-co-operation-with-clifford-chance-advises-qiddiya-invest.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#ash-in-co-operation-with-clifford-chance-advises-qiddiya-investment-company-in-relation-to-six-flags-qiddiya",
+    "x": 20,
+    "y": 4292,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "as&h in co-operation with clifford chance advises qiddiya investment company in relation to six flags qiddiya"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 4607,
+    "w": 104,
+    "h": 20,
+    "text": "16 December 2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 4694,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 4743,
+    "w": 158,
+    "h": 16,
+    "text": "clifford chance, abu dhabi",
+    "href": "/people_and_places/people/offices/abu_dhabi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 4778,
+    "w": 282,
+    "h": 36,
+    "text": "+97126132432"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 4814,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "damon.kim@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-linkedin > a",
+    "x": 74,
+    "y": 4850,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/authwall"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-label",
+    "x": 74,
+    "y": 4885,
+    "w": 39,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value",
+    "x": 74,
+    "y": 4885,
+    "w": 237,
+    "h": 114,
+    "text": ", , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 113,
+    "y": 4885,
+    "w": 112,
+    "h": 16,
+    "text": "asset management",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 4885,
+    "w": 228,
+    "h": 36,
+    "text": "chemicals & materials",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 132,
+    "y": 4905,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 4905,
+    "w": 227,
+    "h": 36,
+    "text": "financial services",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 126,
+    "y": 4924,
+    "w": 183,
+    "h": 16,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 4944,
+    "w": 79,
+    "h": 16,
+    "text": "infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 4944,
+    "w": 154,
+    "h": 36,
+    "text": "networks & interconnectors",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 171,
+    "y": 4963,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 4963,
+    "w": 236,
+    "h": 36,
+    "text": "renewables & storage",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 122,
+    "y": 4983,
+    "w": 168,
+    "h": 16,
+    "text": "transportation infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-careers > div.contact-details-section-heading > h2#career--qualifications",
+    "x": 70,
+    "y": 5057,
+    "w": 166,
+    "h": 21,
+    "level": 2,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5110,
+    "w": 278,
+    "h": 63,
+    "text": "University College London (BSc Psychology) 2006"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5173,
+    "w": 278,
+    "h": 63,
+    "text": "BPP Law School (Graduate Diploma in Law) 2015"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5236,
+    "w": 278,
+    "h": 44,
+    "text": "BPP Law School (Legal Practice Course) 2017"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5280,
+    "w": 278,
+    "h": 44,
+    "text": "Trainee Solicitor, Trowers & Hamlins 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5323,
+    "w": 278,
+    "h": 63,
+    "text": "Admitted as solicitor in England & Wales 2020"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 5386,
+    "w": 278,
+    "h": 20,
+    "text": "Joined Clifford Chance 2021"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-heading > h2#awards-and-citations",
+    "x": 68,
+    "y": 5469,
+    "w": 154,
+    "h": 21,
+    "level": 2,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 40,
+    "y": 5522,
+    "w": 302,
+    "h": 82,
+    "text": "\"Damon Dae-Il Kim deserves special recognition for his excellent service deliver"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/damon-dae-il-kim"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5753,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5794,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5835,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5876,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5917,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 5958,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 6023,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 6064,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 6105,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 6146,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 6187,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 6251,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 94,
+    "controls": 39,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 18,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 32,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"damon dae-il kim\" (y 121) has no origin heading",
+   "text": "damon dae-il kim"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"senior associate\" (y 157) has no origin heading",
+   "text": "senior associate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"damon specialises in the procurement, construction and related aspects of complex energy, infrastructure and real estate\" (y 531) has no origin heading",
+   "text": "damon specialises in the procurement, construction and related aspects of complex energy, infrastructure and real estate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 3032) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 4694) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"career & qualifications\" (y 5057) has no origin heading",
+   "text": "career & qualifications"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"awards and citations\" (y 5469) has no origin heading",
+   "text": "awards and citations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises amea power on award-winning abydos solar and battery sto\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises amea power on award-winning abydos solar and battery sto"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises on rumah 2 and nairyah 2 ipp projects the projects invol\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises on rumah 2 and nairyah 2 ipp projects the projects invol"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises tav airports and fraport on eur 1.255bn bridge financing\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises tav airports and fraport on eur 1.255bn bridge financing"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"as&h in co-operation with clifford chance advises qiddiya investment company in \" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "as&h in co-operation with clifford chance advises qiddiya investment company in "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, abu dhabi\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, abu dhabi"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"linkedin\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "linkedin"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"asset management\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "asset management"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"chemicals & materials\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "chemicals & materials"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"energy & resources\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "energy & resources"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"financial services\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "financial services"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"industrials, transport & mobility\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "industrials, transport & mobility"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"infrastructure\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "infrastructure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"networks & interconnectors\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "networks & interconnectors"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oil & gas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oil & gas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"renewables & storage\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "renewables & storage"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"transportation infrastructure\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "transportation infrastructure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 32 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 32,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 18,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 26,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 245,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 311,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 259,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 254,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 263,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 241,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 269,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 282,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 264,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 258,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 944,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 968,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1016,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1040,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1064,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1088,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1112,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1136,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1160,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1184,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1208,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1232,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1256,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1280,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1304,
+    "w": 115,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1392,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1416,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1499,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1523,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1547,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1571,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1600,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1624,
+    "w": 280,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1648,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1672,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1701,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1725,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1754,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1778,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1802,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1831,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1855,
+    "w": 230,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1879,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1903,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1932,
+    "w": 280,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1956,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1980,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2009,
+    "w": 280,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2033,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2057,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2086,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2110,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2134,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2158,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2187,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2211,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2235,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2259,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2283,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2312,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2336,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2360,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2389,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2413,
+    "w": 246,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2437,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2466,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2490,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2514,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2538,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2562,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2591,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2615,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2639,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2668,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2692,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2716,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2740,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2764,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2788,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2817,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2841,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2865,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2894,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2918,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2942,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2966,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3032,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 3070,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 3160,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3196,
+    "w": 257,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3232,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3268,
+    "w": 269,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3304,
+    "w": 64,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3351,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3375,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3399,
+    "w": 259,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3423,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3447,
+    "w": 10,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3496,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3567,
+    "w": 285,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3603,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3639,
+    "w": 86,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3686,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3710,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3734,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3758,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3807,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3877,
+    "w": 300,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3913,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3949,
+    "w": 295,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3985,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4021,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4057,
+    "w": 111,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4104,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4128,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4152,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4176,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4225,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4296,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4332,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4368,
+    "w": 213,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4404,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4440,
+    "w": 146,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4487,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4511,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4535,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4559,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4608,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 4674,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 4724,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4760,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4795,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4831,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4866,
+    "w": 37,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 4866,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 225,
+    "y": 4866,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 230,
+    "y": 4866,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4886,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 127,
+    "y": 4886,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 132,
+    "y": 4886,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 244,
+    "y": 4886,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 249,
+    "y": 4886,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4905,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 121,
+    "y": 4905,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 126,
+    "y": 4905,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 309,
+    "y": 4905,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4925,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 153,
+    "y": 4925,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 159,
+    "y": 4925,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4944,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 166,
+    "y": 4944,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 171,
+    "y": 4944,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 222,
+    "y": 4944,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 228,
+    "y": 4944,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4964,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 117,
+    "y": 4964,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 122,
+    "y": 4964,
+    "w": 168,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 5039,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 5092,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5112,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5155,
+    "w": 248,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5175,
+    "w": 27,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5218,
+    "w": 255,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5262,
+    "w": 236,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5305,
+    "w": 233,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5325,
+    "w": 32,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5368,
+    "w": 162,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 5453,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 5504,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5521,
+    "w": 259,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5538,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5568,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5736,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5777,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5818,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5859,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5900,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5941,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6006,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6047,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6088,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6129,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6170,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6235,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 245,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 311,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 259,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 254,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 263,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 241,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 269,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 282,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 264,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 258,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 944,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 968,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1016,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1040,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1064,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1088,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1112,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1136,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1160,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1184,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1208,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1232,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1256,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1280,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1304,
+    "w": 115,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1392,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1416,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1499,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1523,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1547,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1571,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1600,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1624,
+    "w": 280,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1648,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1672,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1701,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1725,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1754,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1778,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1802,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1831,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1855,
+    "w": 230,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1879,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1903,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1932,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1956,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1980,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2009,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2033,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2057,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2086,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2110,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2134,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2158,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2187,
+    "w": 246,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2211,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2235,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2259,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2283,
+    "w": 196,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2312,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2336,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2360,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2389,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2413,
+    "w": 246,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2437,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2466,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2490,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2514,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2538,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2562,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2591,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2615,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2639,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2668,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2692,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2716,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2740,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2764,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2788,
+    "w": 47,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2817,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2841,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2865,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2894,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2918,
+    "w": 231,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2942,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2966,
+    "w": 220,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3032,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 3070,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 3160,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3196,
+    "w": 257,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3232,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3268,
+    "w": 269,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3304,
+    "w": 64,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3351,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3375,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3399,
+    "w": 259,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3423,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3447,
+    "w": 10,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3496,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3567,
+    "w": 285,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3603,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3639,
+    "w": 86,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3686,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3710,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3734,
+    "w": 232,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3758,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3807,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 3877,
+    "w": 300,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3913,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3949,
+    "w": 295,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3985,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4021,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4057,
+    "w": 111,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4104,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4128,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4152,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4176,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4225,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 4296,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4332,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4368,
+    "w": 213,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4404,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4440,
+    "w": 146,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 4487,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4511,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4535,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4559,
+    "w": 242,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 4608,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 4693,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 4743,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4779,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4814,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4850,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4885,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 4885,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 225,
+    "y": 4885,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 230,
+    "y": 4885,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4905,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 127,
+    "y": 4905,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 132,
+    "y": 4905,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 244,
+    "y": 4905,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 249,
+    "y": 4905,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4924,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 121,
+    "y": 4924,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 126,
+    "y": 4924,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 309,
+    "y": 4924,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4944,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 153,
+    "y": 4944,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 159,
+    "y": 4944,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4963,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 166,
+    "y": 4963,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 171,
+    "y": 4963,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 222,
+    "y": 4963,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 228,
+    "y": 4963,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 4983,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 117,
+    "y": 4983,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 122,
+    "y": 4983,
+    "w": 168,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 5058,
+    "w": 166,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 5111,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5131,
+    "w": 33,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5174,
+    "w": 248,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5194,
+    "w": 27,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5237,
+    "w": 255,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5281,
+    "w": 236,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5324,
+    "w": 233,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5344,
+    "w": 32,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 5387,
+    "w": 162,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 5470,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 5522,
+    "w": 213,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5538,
+    "w": 259,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5555,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 5585,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5753,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5794,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5835,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5876,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5917,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 5958,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6023,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6064,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6105,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6146,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6187,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 6252,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

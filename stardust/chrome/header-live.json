@@ -1,0 +1,2019 @@
+{
+ "tool": "chrome-explore",
+ "url": "https://main--1b59072c--aemcoder.aem.live/home",
+ "at": "2026-12-07T22:07:15.520Z",
+ "shots": "stardust/.work/chrome/header-live",
+ "widths": {
+  "390": {
+   "root": "#header_main",
+   "controls": [
+    {
+     "name": "Clifford Chance",
+     "key": "clifford chance",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header_main>div>div>div>a",
+     "href": "https://main--1b59072c--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      20,
+      51,
+      290,
+      20
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Show Search bar",
+     "key": "show search bar",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#header_main>div>div>nav:nth-of-type(2)>a:nth-of-type(1)",
+     "expanded": null,
+     "rect": [
+      298,
+      41,
+      20,
+      32
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "select",
+         "text",
+         "submit"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         96,
+         390,
+         176
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-001-Show-Search-bar-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "select",
+         "text",
+         "submit"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         96,
+         390,
+         176
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-002-Show-Search-bar-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "All People Expertise Publications Alerters News Offices Thought Leadership",
+       "key": "all people expertise publications alerters news offices thought leadership",
+       "role": "input",
+       "kind": "input",
+       "sel": "#tags_sector_form",
+       "expanded": null,
+       "rect": [
+        30,
+        128,
+        330,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      },
+      {
+       "name": "Start typing your keyword search terms",
+       "key": "start typing your keyword search terms",
+       "role": "input",
+       "kind": "search",
+       "sel": "#query_form",
+       "expanded": null,
+       "rect": [
+        30,
+        192,
+        277,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.cliffordchance.com/search-2019.html?contenttype=All&query={q}&_charset_=UTF-8&input_home_4_submit=Search"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#input_home_4_submit_form",
+       "expanded": null,
+       "rect": [
+        307,
+        192,
+        50,
+        48
+       ],
+       "actions": {
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Show nav bar",
+     "key": "show nav bar",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(2)>a:nth-of-type(2)",
+     "expanded": "false",
+     "rect": [
+      346,
+      54,
+      20,
+      19
+     ],
+     "actions": {
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "People & places",
+          "href": "https://www.cliffordchance.com/people_and_places.html"
+         },
+         {
+          "text": "Expertise",
+          "href": "https://www.cliffordchance.com/expertise.html"
+         },
+         {
+          "text": "Insights",
+          "href": "https://www.cliffordchance.com/insights.html"
+         },
+         {
+          "text": "Briefings",
+          "href": "https://www.cliffordchance.com/briefings.html"
+         },
+         {
+          "text": "Innovation",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.cliffordchance.com/about_us.html"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.cliffordchance.com/careers.html"
+         },
+         {
+          "text": "Client Portal",
+          "href": "https://www.cliffordchance.com/client-portal.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         95,
+         390,
+         749
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-003-Show-nav-bar-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "People & places",
+          "href": "https://www.cliffordchance.com/people_and_places.html"
+         },
+         {
+          "text": "Expertise",
+          "href": "https://www.cliffordchance.com/expertise.html"
+         },
+         {
+          "text": "Insights",
+          "href": "https://www.cliffordchance.com/insights.html"
+         },
+         {
+          "text": "Briefings",
+          "href": "https://www.cliffordchance.com/briefings.html"
+         },
+         {
+          "text": "Innovation",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+         },
+         {
+          "text": "About us",
+          "href": "https://www.cliffordchance.com/about_us.html"
+         },
+         {
+          "text": "Careers",
+          "href": "https://www.cliffordchance.com/careers.html"
+         },
+         {
+          "text": "Client Portal",
+          "href": "https://www.cliffordchance.com/client-portal.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         0,
+         95,
+         390,
+         749
+        ]
+       },
+       "expanded": "true",
+       "focus": "trigger",
+       "scrollLock": false,
+       "motion": [],
+       "shot": "390-004-Show-nav-bar-key.png",
+       "tabReachesPanel": false
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": null,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "People & places",
+       "key": "people places",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        96,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/people_and_places.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/people_and_places.html"
+        }
+       }
+      },
+      {
+       "name": "Expertise",
+       "key": "expertise",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        156,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/expertise.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/expertise.html"
+        }
+       }
+      },
+      {
+       "name": "Insights",
+       "key": "insights",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        216,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/insights.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/insights.html"
+        }
+       }
+      },
+      {
+       "name": "Innovation",
+       "key": "innovation",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        336,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+        }
+       }
+      },
+      {
+       "name": "About us",
+       "key": "about us",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(6)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        396,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/about_us.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/about_us.html"
+        }
+       }
+      },
+      {
+       "name": "Careers",
+       "key": "careers",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(7)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        456,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/careers.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/careers.html"
+        }
+       }
+      },
+      {
+       "name": "Client Portal",
+       "key": "client portal",
+       "role": "toggle",
+       "kind": "menu",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(8)>a",
+       "expanded": null,
+       "rect": [
+        0,
+        516,
+        390,
+        60
+       ],
+       "actions": {
+        "click": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/client-portal.html"
+        },
+        "key": {
+         "opened": false,
+         "navigates": "https://www.cliffordchance.com/client-portal.html"
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 175,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 175,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 175,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 175,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 4,
+   "truncated": null,
+   "loads": 1,
+   "requests": 41,
+   "maxRequests": 600,
+   "inputsSkipped": 0,
+   "watch": {
+    "status": "ran",
+    "ms": 8230,
+    "samples": 20,
+    "excluded": 0,
+    "regions": []
+   }
+  },
+  "1440": {
+   "root": "#header_main",
+   "controls": [
+    {
+     "name": "Clifford Chance",
+     "key": "clifford chance",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header_main>div>div>div>a",
+     "href": "https://main--1b59072c--aemcoder.aem.live/",
+     "expanded": null,
+     "rect": [
+      70,
+      57,
+      1220,
+      31
+     ],
+     "actions": {}
+    },
+    {
+     "name": "People & places",
+     "key": "people places",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(1)>a",
+     "expanded": null,
+     "rect": [
+      142,
+      116,
+      113,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Regions",
+          "href": "https://www.cliffordchance.com/people_and_places/places.html"
+         },
+         {
+          "text": "Africa",
+          "href": "https://www.cliffordchance.com/people_and_places/places/africa.html"
+         },
+         {
+          "text": "Americas",
+          "href": "https://www.cliffordchance.com/people_and_places/places/americas.html"
+         },
+         {
+          "text": "Asia Pacific",
+          "href": "https://www.cliffordchance.com/people_and_places/places/asia_pacific.html"
+         },
+         {
+          "text": "Europe",
+          "href": "https://www.cliffordchance.com/people_and_places/places/europe.html"
+         },
+         {
+          "text": "Middle East & Türkiye",
+          "href": "https://www.cliffordchance.com/people_and_places/places/middle_east.html"
+         },
+         {
+          "text": "Offices",
+          "href": "https://www.cliffordchance.com/people_and_places/offices.html"
+         },
+         {
+          "text": "Abu Dhabi",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/abu_dhabi.html"
+         },
+         {
+          "text": "Amsterdam",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/amsterdam.html"
+         },
+         {
+          "text": "Barcelona",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/barcelona.html"
+         },
+         {
+          "text": "Beijing",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/beijing.html"
+         },
+         {
+          "text": "Brussels",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/brussels.html"
+         },
+         {
+          "text": "Bucharest",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/bucharest.html"
+         },
+         {
+          "text": "Casablanca",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/casablanca.html"
+         },
+         {
+          "text": "Dubai",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/dubai.html"
+         },
+         {
+          "text": "Düsseldorf",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/dusseldorf.html"
+         },
+         {
+          "text": "Frankfurt",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/frankfurt.html"
+         },
+         {
+          "text": "Hong Kong",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/hong_kong.html"
+         },
+         {
+          "text": "Houston",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/houston.html"
+         },
+         {
+          "text": "Istanbul",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/istanbul.html"
+         },
+         {
+          "text": "London",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/london.html"
+         },
+         {
+          "text": "Luxembourg",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/luxembourg.html"
+         },
+         {
+          "text": "Madrid",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/madrid.html"
+         },
+         {
+          "text": "Milan",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/milan.html"
+         },
+         {
+          "text": "Munich",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/munich.html"
+         },
+         {
+          "text": "Newcastle",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/newcastle.html"
+         },
+         {
+          "text": "New York",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/new_york.html"
+         },
+         {
+          "text": "Paris",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/paris.html"
+         },
+         {
+          "text": "Perth",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/perth.html"
+         },
+         {
+          "text": "Prague",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/prague.html"
+         },
+         {
+          "text": "Riyadh",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/riyadh.html"
+         },
+         {
+          "text": "Rome",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/rome.html"
+         },
+         {
+          "text": "São Paulo",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/sao_paulo.html"
+         },
+         {
+          "text": "Shanghai",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/shanghai.html"
+         },
+         {
+          "text": "Singapore",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/singapore.html"
+         },
+         {
+          "text": "Sydney",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/sydney.html"
+         },
+         {
+          "text": "Tokyo",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/tokyo.html"
+         },
+         {
+          "text": "Warsaw",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/warsaw.html"
+         },
+         {
+          "text": "Washington",
+          "href": "https://www.cliffordchance.com/people_and_places/offices/washington.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "text",
+         "submit"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         410
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-001-People-places-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/people_and_places.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/people_and_places.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": [
+      {
+       "name": "Search people",
+       "key": "search people",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(1)>ul>li:nth-of-type(1)>form>label:nth-of-type(1)",
+       "expanded": null,
+       "rect": [
+        142,
+        216,
+        260,
+        20
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      },
+      {
+       "name": "Enter name",
+       "key": "enter name",
+       "role": "input",
+       "kind": "input",
+       "sel": "#query_nav",
+       "expanded": null,
+       "rect": [
+        142,
+        262,
+        260,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": "https://www.cliffordchance.com/people_and_places/people.html?query_nav={q}&_charset=UTF-8&isfhp=true&submit_search_nav=Search"
+       }
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#submit_search_nav",
+       "expanded": null,
+       "rect": [
+        346,
+        262,
+        48,
+        48
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    },
+    {
+     "name": "Expertise",
+     "key": "expertise",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(2)>a",
+     "expanded": null,
+     "rect": [
+      287,
+      116,
+      67,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Clients & Sectors",
+          "href": "https://www.cliffordchance.com/expertise/sectors.html"
+         },
+         {
+          "text": "Banks",
+          "href": "https://www.cliffordchance.com/expertise/sectors/banks.html"
+         },
+         {
+          "text": "Consumer Goods & Retail",
+          "href": "https://www.cliffordchance.com/expertise/sectors/consumer_goods_and_retail.html"
+         },
+         {
+          "text": "Energy & Resources",
+          "href": "https://www.cliffordchance.com/expertise/sectors/energy_and_resources.html"
+         },
+         {
+          "text": "Entertainment & Sports",
+          "href": "https://www.cliffordchance.com/expertise/sectors/entertainment-and-sports.html"
+         },
+         {
+          "text": "Financial Services",
+          "href": "https://www.cliffordchance.com/expertise/sectors/financial-services.html"
+         },
+         {
+          "text": "Industrials, Transport and Mobility",
+          "href": "https://www.cliffordchance.com/expertise/sectors/transport-and-logistics.html"
+         },
+         {
+          "text": "Infrastructure",
+          "href": "https://www.cliffordchance.com/expertise/sectors/infrastructure.html"
+         },
+         {
+          "text": "Insurance",
+          "href": "https://www.cliffordchance.com/expertise/sectors/insurance.html"
+         },
+         {
+          "text": "Private Equity",
+          "href": "https://www.cliffordchance.com/expertise/sectors/private_equity.html"
+         },
+         {
+          "text": "Real Estate",
+          "href": "https://www.cliffordchance.com/expertise/sectors/real_estate.html"
+         },
+         {
+          "text": "Technology, Media & Telecommunications",
+          "href": "https://www.cliffordchance.com/expertise/sectors/telecommunications_media_and_technology.html"
+         },
+         {
+          "text": "Healthcare & Life Sciences",
+          "href": "https://www.cliffordchance.com/expertise/sectors/healthcare-and-life-sciences.html"
+         },
+         {
+          "text": "Services",
+          "href": "https://www.cliffordchance.com/expertise/services.html"
+         },
+         {
+          "text": "Antitrust",
+          "href": "https://www.cliffordchance.com/expertise/services/antitrust.html"
+         },
+         {
+          "text": "Capital Markets",
+          "href": "https://www.cliffordchance.com/expertise/services/capital-markets.html"
+         },
+         {
+          "text": "Corporate",
+          "href": "https://www.cliffordchance.com/expertise/services/corporate.html"
+         },
+         {
+          "text": "Data Centres & AI Compute Infrastructure",
+          "href": "https://www.cliffordchance.com/expertise/services/data-centres.html"
+         },
+         {
+          "text": "Energy Transition",
+          "href": "https://www.cliffordchance.com/expertise/services/energy-transition.html"
+         },
+         {
+          "text": "Finance",
+          "href": "https://www.cliffordchance.com/expertise/services/finance.html"
+         },
+         {
+          "text": "Funds & Asset Management",
+          "href": "https://www.cliffordchance.com/expertise/services/funds-and-asset-management.html"
+         },
+         {
+          "text": "Intellectual Property",
+          "href": "https://www.cliffordchance.com/expertise/services/intellectual-property.html"
+         },
+         {
+          "text": "Litigation & Dispute Resolution",
+          "href": "https://www.cliffordchance.com/expertise/services/litigation_dispute_resolution.html"
+         },
+         {
+          "text": "Real Estate",
+          "href": "https://www.cliffordchance.com/expertise/services/real-estate.html"
+         },
+         {
+          "text": "Sustainability & ESG",
+          "href": "https://www.cliffordchance.com/expertise/services/esg.html"
+         },
+         {
+          "text": "Tax, Pensions, Employment & Incentives",
+          "href": "https://www.cliffordchance.com/expertise/services/tax_pensions_employment_and_employee_benefits.html"
+         },
+         {
+          "text": "Tech Group",
+          "href": "https://www.cliffordchance.com/expertise/services/tech-group.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         394
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-002-Expertise-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/expertise.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/expertise.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Insights",
+     "key": "insights",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(3)>a",
+     "expanded": null,
+     "rect": [
+      386,
+      116,
+      55,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Resources",
+          "href": "https://www.cliffordchance.com/insights/resources.html"
+         },
+         {
+          "text": "Apps",
+          "href": "https://www.cliffordchance.com/insights/resources/apps.html"
+         },
+         {
+          "text": "Blogs",
+          "href": "https://www.cliffordchance.com/insights/resources/blogs.html"
+         },
+         {
+          "text": "Briefings",
+          "href": "https://www.cliffordchance.com/insights/resources/briefings.html"
+         },
+         {
+          "text": "Events",
+          "href": "https://www.cliffordchance.com/insights/resources/events.html"
+         },
+         {
+          "text": "Hubs and Toolkits",
+          "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits.html"
+         },
+         {
+          "text": "Podcasts",
+          "href": "https://www.cliffordchance.com/insights/resources/podcast-library.html"
+         },
+         {
+          "text": "Premium Services",
+          "href": "https://www.cliffordchance.com/insights/resources/premium-services.html"
+         },
+         {
+          "text": "Blogs",
+          "href": "https://www.cliffordchance.com/insights/blogs.html"
+         },
+         {
+          "text": "Antitrust/FDI",
+          "href": "https://www.cliffordchance.com/insights/blogs/antitrust-fdi-insights.html"
+         },
+         {
+          "text": "Arbitration Insights",
+          "href": "https://www.cliffordchance.com/insights/blogs/arbitration-insights.html"
+         },
+         {
+          "text": "Construction",
+          "href": "https://www.cliffordchance.com/insights/blogs/construction-insights.html"
+         },
+         {
+          "text": "ESG and B&HR",
+          "href": "https://www.cliffordchance.com/insights/blogs/sustainability-esg-and-human-rights.html"
+         },
+         {
+          "text": "Group Litigation",
+          "href": "https://www.cliffordchance.com/insights/blogs/group-litigation.html"
+         },
+         {
+          "text": "Healthcare & Life Sciences",
+          "href": "https://www.cliffordchance.com/insights/blogs/healthcare-and-life-sciences-insights.html"
+         },
+         {
+          "text": "Insurance",
+          "href": "https://www.cliffordchance.com/insights/blogs/insurance-insights.html"
+         },
+         {
+          "text": "IP Insights",
+          "href": "https://www.cliffordchance.com/insights/blogs/ip-insights.html"
+         },
+         {
+          "text": "RegTalk",
+          "href": "https://www.cliffordchance.com/insights/blogs/regtalk-insights.html"
+         },
+         {
+          "text": "Regulatory Investigations and Financial Crime",
+          "href": "https://www.cliffordchance.com/insights/blogs/regulatory-investigations-financial-crime-insights.html"
+         },
+         {
+          "text": "Responsible Business",
+          "href": "https://www.cliffordchance.com/insights/blogs/responsible-business-insights.html"
+         },
+         {
+          "text": "Talking Tech",
+          "href": "https://www.cliffordchance.com/insights/blogs/talking-tech.html"
+         },
+         {
+          "text": "Thought Leadership",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership.html"
+         },
+         {
+          "text": "2026 Trends",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/trends.html"
+         },
+         {
+          "text": "Across the Board",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/across-the-board.html"
+         },
+         {
+          "text": "AI & Tech",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/ai-and-tech.html"
+         },
+         {
+          "text": "COP31",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/cop.html"
+         },
+         {
+          "text": "Events",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/seminars-training-and-events.html"
+         },
+         {
+          "text": "Geopolitical risk and trade",
+          "href": "https://www.cliffordchance.com/insights/thought_leadership/geopolitical-risk-and-trade.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         426
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-003-Insights-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/insights.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/insights.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Briefings",
+     "key": "briefings",
+     "role": "link",
+     "kind": "link",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(4)>a",
+     "href": "https://www.cliffordchance.com/briefings.html",
+     "expanded": null,
+     "rect": [
+      473,
+      116,
+      62,
+      59
+     ],
+     "actions": {}
+    },
+    {
+     "name": "Innovation",
+     "key": "innovation",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(5)>a",
+     "expanded": null,
+     "rect": [
+      568,
+      116,
+      77,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Innovation Insights",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights.html"
+         },
+         {
+          "text": "Blog articles",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/blog-articles.html"
+         },
+         {
+          "text": "Case studies",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/case-study.html"
+         },
+         {
+          "text": "Active Legal: Value Pathways",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-value-pathways.html"
+         },
+         {
+          "text": "Defining tomorrow's legal function through its relationships",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-2025.html"
+         },
+         {
+          "text": "Podcast episodes",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/podcast.html"
+         },
+         {
+          "text": "Digital Solutions",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions.html"
+         },
+         {
+          "text": "Apps",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/apps.html"
+         },
+         {
+          "text": "CC Dr@ft",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/document-automation-ccdraft.html"
+         },
+         {
+          "text": "Litigation and Dispute Resolution Toolkit",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/litigation-and-dispute-resolutions-toolkit.html"
+         },
+         {
+          "text": "Transaction Toolkit",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/transaction-toolkit.html"
+         },
+         {
+          "text": "Capabilities",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities.html"
+         },
+         {
+          "text": "Continuous Improvement",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/continuous-improvement.html"
+         },
+         {
+          "text": "Data Science",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/data-science.html"
+         },
+         {
+          "text": "Global Delivery Centres",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/delivery-centres.html"
+         },
+         {
+          "text": "Legal Project Management",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-project-management.html"
+         },
+         {
+          "text": "Legal Technology",
+          "href": "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-technology.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         378
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 7500,
+         "delay": 0,
+         "easing": "linear",
+         "target": "button.selected"
+        }
+       ],
+       "shot": "1440-004-Innovation-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "About us",
+     "key": "about us",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(6)>a",
+     "expanded": null,
+     "rect": [
+      677,
+      116,
+      65,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Media centre",
+          "href": "https://www.cliffordchance.com/about_us/media_centre.html"
+         },
+         {
+          "text": "Awards",
+          "href": "https://www.cliffordchance.com/about_us/media_centre/awards.html"
+         },
+         {
+          "text": "News",
+          "href": "https://www.cliffordchance.com/about_us/media_centre/news.html"
+         },
+         {
+          "text": "Global media contacts",
+          "href": "https://www.cliffordchance.com/about_us/media_centre/global_media_contacts.html"
+         },
+         {
+          "text": "Inclusion",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity.html"
+         },
+         {
+          "text": "Disability",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/disability.html"
+         },
+         {
+          "text": "Ethnicity",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/ethnic-diversity.html"
+         },
+         {
+          "text": "Faith",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/faith.html"
+         },
+         {
+          "text": "Gender",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/gender.html"
+         },
+         {
+          "text": "LGBT+",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/lgbt.html"
+         },
+         {
+          "text": "Social mobility",
+          "href": "https://www.cliffordchance.com/about_us/inclusion-and-diversity/social-mobility.html"
+         },
+         {
+          "text": "Responsible Business",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business.html"
+         },
+         {
+          "text": "Doing business",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business/professional-standards-ethics-risk.html"
+         },
+         {
+          "text": "People",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business/people-development-inclusion-wellbeing.html"
+         },
+         {
+          "text": "Community & pro bono",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business/community-and-pro-bono.html"
+         },
+         {
+          "text": "Environment",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business/environment.html"
+         },
+         {
+          "text": "Reporting",
+          "href": "https://www.cliffordchance.com/about_us/responsible-business/reports-data-and-insights.html"
+         },
+         {
+          "text": "Who we are and how we work",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work.html"
+         },
+         {
+          "text": "Delivering value to clients",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/delivering-value-to-clients.html"
+         },
+         {
+          "text": "Our Code",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-code.html"
+         },
+         {
+          "text": "Our story",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-story.html"
+         },
+         {
+          "text": "Stakeholder engagement",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/stakeholder-engagement.html"
+         },
+         {
+          "text": "Governance",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/risk-and-governance.html"
+         },
+         {
+          "text": "Policies",
+          "href": "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/policies.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         374
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-005-About-us-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/about_us.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/about_us.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Careers",
+     "key": "careers",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(7)>a",
+     "expanded": null,
+     "rect": [
+      774,
+      116,
+      54,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Our locations",
+          "href": "https://www.cliffordchance.com/careers/our-locations.html"
+         },
+         {
+          "text": "Australia",
+          "href": "https://www.cliffordchance.com/careers/our-locations/australia.html"
+         },
+         {
+          "text": "Belgium",
+          "href": "https://www.cliffordchance.com/careers/our-locations/belgium.html"
+         },
+         {
+          "text": "Brazil",
+          "href": "https://www.cliffordchance.com/careers/our-locations/brazil.html"
+         },
+         {
+          "text": "China",
+          "href": "https://www.cliffordchance.com/careers/our-locations/china.html"
+         },
+         {
+          "text": "Czech Republic",
+          "href": "https://www.cliffordchance.com/careers/our-locations/czech-republic.html"
+         },
+         {
+          "text": "France",
+          "href": "https://www.cliffordchance.com/careers/our-locations/france.html"
+         },
+         {
+          "text": "Germany",
+          "href": "https://www.cliffordchance.com/careers/our-locations/germany.html"
+         },
+         {
+          "text": "Hong Kong SAR",
+          "href": "https://www.cliffordchance.com/careers/our-locations/hong-kong-sar.html"
+         },
+         {
+          "text": "Italy",
+          "href": "https://www.cliffordchance.com/careers/our-locations/italy.html"
+         },
+         {
+          "text": "Japan",
+          "href": "https://www.cliffordchance.com/careers/our-locations/japan.html"
+         },
+         {
+          "text": "London graduates",
+          "href": "https://www.cliffordchance.com/careers/our-locations/london-graduates.html"
+         },
+         {
+          "text": "Luxembourg",
+          "href": "https://www.cliffordchance.com/careers/our-locations/luxembourg.html"
+         },
+         {
+          "text": "Morocco",
+          "href": "https://www.cliffordchance.com/careers/our-locations/morocco.html"
+         },
+         {
+          "text": "Netherlands",
+          "href": "https://www.cliffordchance.com/careers/our-locations/netherlands.html"
+         },
+         {
+          "text": "Poland",
+          "href": "https://www.cliffordchance.com/careers/our-locations/poland.html"
+         },
+         {
+          "text": "Romania",
+          "href": "https://www.cliffordchance.com/careers/our-locations/romania.html"
+         },
+         {
+          "text": "Saudi Arabia",
+          "href": "https://www.cliffordchance.com/careers/our-locations/saudi-arabia.html"
+         },
+         {
+          "text": "Singapore",
+          "href": "https://www.cliffordchance.com/careers/our-locations/singapore.html"
+         },
+         {
+          "text": "Spain",
+          "href": "https://www.cliffordchance.com/careers/our-locations/spain.html"
+         },
+         {
+          "text": "Türkiye",
+          "href": "https://www.cliffordchance.com/careers/our-locations/turkey.html"
+         },
+         {
+          "text": "U.A.E.",
+          "href": "https://www.cliffordchance.com/careers/our-locations/uae.html"
+         },
+         {
+          "text": "U.K.",
+          "href": "https://www.cliffordchance.com/careers/our-locations/uk.html"
+         },
+         {
+          "text": "U.S.A.",
+          "href": "https://www.cliffordchance.com/careers/our-locations/usa.html"
+         },
+         {
+          "text": "Working at Clifford Chance",
+          "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance.html"
+         },
+         {
+          "text": "Grow with us",
+          "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance/how-we-support-you.html"
+         },
+         {
+          "text": "Our culture",
+          "href": "https://www.cliffordchance.com/careers/working-at-clifford-chance/our-work.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         429
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-006-Careers-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/careers.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/careers.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Client Portal",
+     "key": "client portal",
+     "role": "toggle",
+     "kind": "menu",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(8)>a",
+     "expanded": null,
+     "rect": [
+      861,
+      116,
+      88,
+      59
+     ],
+     "actions": {
+      "hover": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [
+         {
+          "text": "Client Portal",
+          "href": "https://www.cliffordchance.com/client-portal.html"
+         },
+         {
+          "text": "Financial Markets Toolkit",
+          "href": "https://financialmarketstoolkit.cliffordchance.com/"
+         },
+         {
+          "text": "Talking Tech Insights",
+          "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+         },
+         {
+          "text": "Blogs",
+          "href": "https://www.cliffordchance.com/insights/resources/blogs.html"
+         },
+         {
+          "text": "Events and webinars library",
+          "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library.html"
+         },
+         {
+          "text": "Perspectives",
+          "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/perspectives-series.html"
+         },
+         {
+          "text": "APAC Perspectives",
+          "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/APAC-perspectives-series.html"
+         },
+         {
+          "text": "Events and webinars on demand",
+          "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/on-demand.html"
+         },
+         {
+          "text": "Cross Border Guides",
+          "href": "https://www.cliffordchance.com/client-portal/cbg.html"
+         },
+         {
+          "text": "Cross Border Financing Guide",
+          "href": "https://www.cliffordchance.com/client-portal/cbg/cbfg.html"
+         },
+         {
+          "text": "Debt Restructurings Guide",
+          "href": "https://www.cliffordchance.com/client-portal/cbg/debt-restructurings-guide.html"
+         },
+         {
+          "text": "Alerters",
+          "href": "https://www.cliffordchance.com/client-portal/alerters.html"
+         },
+         {
+          "text": "Alerter: Finance Industry",
+          "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-finance.html"
+         },
+         {
+          "text": "Alerter: Energy",
+          "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-energy.html"
+         },
+         {
+          "text": "Alerter: Communications & Media",
+          "href": "https://www.cliffordchance.com/client-portal/alerters/alerter-c-m.html"
+         }
+        ],
+        "headings": [],
+        "images": 0,
+        "inputs": [],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         504
+        ]
+       },
+       "expanded": null,
+       "focus": "body",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "color",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "a.has-panel"
+        }
+       ],
+       "shot": "1440-007-Client-Portal-hover.png"
+      },
+      "click": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/client-portal.html"
+      },
+      "key": {
+       "opened": false,
+       "navigates": "https://www.cliffordchance.com/client-portal.html"
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": true,
+      "leave": true
+     },
+     "children": []
+    },
+    {
+     "name": "Search",
+     "key": "search",
+     "role": "toggle",
+     "kind": "search",
+     "sel": "#header_main>div>div>nav:nth-of-type(1)>ul>li:nth-of-type(9)>a",
+     "expanded": null,
+     "rect": [
+      980,
+      111,
+      20,
+      21
+     ],
+     "actions": {
+      "hover": null,
+      "click": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "select",
+         "text",
+         "submit"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         112
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "fill",
+         "ms": 200,
+         "delay": 0,
+         "easing": "ease",
+         "target": "path"
+        }
+       ],
+       "shot": "1440-008-Search-click.png"
+      },
+      "key": {
+       "opened": true,
+       "hidden": 0,
+       "panel": {
+        "links": [],
+        "headings": [],
+        "images": 0,
+        "inputs": [
+         "select",
+         "text",
+         "submit"
+        ],
+        "buttons": [],
+        "options": 0,
+        "rect": [
+         70,
+         175,
+         1300,
+         112
+        ]
+       },
+       "expanded": null,
+       "focus": "panel",
+       "scrollLock": false,
+       "motion": [
+        {
+         "kind": "transition",
+         "prop": "outline-color",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-offset",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a"
+        },
+        {
+         "kind": "transition",
+         "prop": "outline-width",
+         "ms": null,
+         "delay": null,
+         "easing": null,
+         "target": "a"
+        },
+        {
+         "kind": "transition",
+         "prop": "width",
+         "ms": 7500,
+         "delay": 0,
+         "easing": "linear",
+         "target": "button.selected"
+        }
+       ],
+       "shot": "1440-009-Search-key.png",
+       "tabReachesPanel": true
+      }
+     },
+     "close": {
+      "escape": false,
+      "focusReturn": false,
+      "outside": false,
+      "toggle": true
+     },
+     "children": [
+      {
+       "name": "All People Expertise Publications Alerters News Offices Thought Leadership",
+       "key": "all people expertise publications alerters news offices thought leadership",
+       "role": "input",
+       "kind": "input",
+       "sel": "#tags_sector_form",
+       "expanded": null,
+       "rect": [
+        145,
+        207,
+        270,
+        48
+       ],
+       "actions": {},
+       "search": {
+        "probe": "skip",
+        "typeahead": {
+         "links": 0,
+         "options": 0
+        },
+        "submit": null
+       }
+      },
+      {
+       "name": "Start typing your keyword search terms",
+       "key": "start typing your keyword search terms",
+       "role": "input",
+       "kind": "search",
+       "sel": "#query_form",
+       "expanded": null,
+       "rect": [
+        415,
+        207,
+        830,
+        48
+       ],
+       "actions": {},
+       "search": null,
+       "skipped": "typeahead-cap"
+      },
+      {
+       "name": "Search",
+       "key": "search",
+       "role": "toggle",
+       "kind": "search",
+       "sel": "#input_home_4_submit_form",
+       "expanded": null,
+       "rect": [
+        1245,
+        207,
+        50,
+        48
+       ],
+       "actions": {
+        "hover": null,
+        "click": null,
+        "key": null
+       }
+      }
+     ]
+    }
+   ],
+   "scroll": [
+    {
+     "at": "top",
+     "y": 0,
+     "top": 0,
+     "height": 175,
+     "position": "absolute",
+     "inView": true
+    },
+    {
+     "at": "down",
+     "y": 1000,
+     "top": -1000,
+     "height": 175,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "up",
+     "y": 700,
+     "top": -700,
+     "height": 175,
+     "position": "absolute",
+     "inView": false
+    },
+    {
+     "at": "back",
+     "y": 0,
+     "top": 0,
+     "height": 175,
+     "position": "absolute",
+     "inView": true
+    }
+   ],
+   "states": 9,
+   "truncated": null,
+   "loads": 1,
+   "requests": 38,
+   "maxRequests": 600,
+   "inputsSkipped": 1,
+   "watch": {
+    "status": "ran",
+    "ms": 8181,
+    "samples": 20,
+    "excluded": 0,
+    "regions": []
+   }
+  }
+ },
+ "probe": "skip"
+}

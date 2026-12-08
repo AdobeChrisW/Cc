@@ -1,0 +1,11 @@
+{
+  "/people-and-places/people/lawyers/ae/nader-koudsi": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T14:34:00.798Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

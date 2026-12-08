@@ -1,0 +1,69 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T18:20:23.922Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 7,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 12,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 19,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 70,
+   "controls": 40,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.contact-details-section-list.contact-details-slides",
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+    "text": "\"massimiliano valli – a very strong senior associate within ",
+    "cutMin": 73,
+    "cutMax": 73
+   }
+  ],
+  "origin": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 72,
+   "controls": 43,
+   "total": 1
+  },
+  "source": "content-presence"
+ }
+}

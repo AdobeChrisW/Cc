@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+  "reference": {
+    "dir": "stardust/replica/gates/people-and-places-people-lawyers-html-360",
+    "capturedAt": "2026-12-07T13:24:21.055Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/people-and-places-people-lawyers-html-360/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T18:54:56.984Z"
+}

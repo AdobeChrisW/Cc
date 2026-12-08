@@ -1,0 +1,17 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-intro-statement",
+  "title": "Candidate intro statement",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "text",
+      "type": "text",
+      "required": true
+    }
+  ]
+}

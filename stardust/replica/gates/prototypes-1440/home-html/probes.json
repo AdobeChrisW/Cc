@@ -1,0 +1,44 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T12:53:39.844Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 25,
+   "textNodes": 77,
+   "controls": 52,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "article.hero__slide",
+    "path": "div.hero__track > article.hero__slide > div.hero__text > h2",
+    "text": "gpu infrastructure – financing and contracting for ai comput",
+    "cutMin": 361,
+    "cutMax": 361
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "article.hero__slide",
+    "path": "div.hero__track > article.hero__slide > div.hero__text > a.btn-pill",
+    "text": "find out more",
+    "cutMin": null,
+    "cutMax": null
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

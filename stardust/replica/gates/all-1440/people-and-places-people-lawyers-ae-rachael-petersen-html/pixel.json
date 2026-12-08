@@ -1,0 +1,91 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-rachael-petersen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-rachael-petersen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1255,
+    "mode": "overlap"
+  },
+  "heightDelta": 48,
+  "differingPixels": 119745,
+  "pct": 6.63,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-rachael-petersen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.51,
+  "textBoxes": 43,
+  "textPixels": 177127,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 6.3
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 9.4
+    },
+    {
+      "y0": 1000,
+      "y1": 1255,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 6.32,
+    "differingPixels": 118538,
+    "compared": {
+      "width": 1440,
+      "height": 1303,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 863,
+        "shift": -48,
+        "cumulative": -48
+      }
+    ],
+    "maxOffset": 48,
+    "totalShift": 48,
+    "insertedRows": 0,
+    "deletedRows": 48,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 6.3,
+        "unaligned": 6.3
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 10.2,
+        "unaligned": 9.4
+      },
+      {
+        "y0": 1000,
+        "y1": 1303,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-rachael-petersen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 13,
+    "totalShift": 48,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 48px total — −48px at y=863 (bound 13px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/rachael-petersen"
+  }
+}

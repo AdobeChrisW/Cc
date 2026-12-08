@@ -1,0 +1,237 @@
+{
+  "units": {
+    "foundation": {
+      "status": "done",
+      "kind": "foundation",
+      "templates": [
+        "landing",
+        "listing",
+        "profile"
+      ],
+      "startedAt": "2026-12-07T14:00:11.822Z",
+      "endedAt": "2026-12-07T14:21:49.125Z",
+      "blocks": 2,
+      "verdict": "foundation: deployed, files 31, nav/footer published (noindex), lint ok (js, css, tokens, breakpoints)",
+      "gates": {
+        "crop": "smoke vs profile prototype on 404 shell: header 0.05–0.76%, footer 1440 0% / 360 0.13%",
+        "chrome": "7 mega panels at prototype heights, 0 page errors",
+        "note": "published-origin pixel gate of the shell runs on the first archetype page (archetype-profile unit); header/footer findings there become foundation-requests"
+      },
+      "commits": [
+        "1cff9bbd",
+        "fcc2a770"
+      ]
+    },
+    "archetype-landing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "landing"
+      ],
+      "startedAt": "2026-12-07T14:21:58.887Z",
+      "endedAt": "2026-12-07T14:50:10.394Z",
+      "pages": 1,
+      "blocks": 3,
+      "verdict": "archetype-landing: page live y, blocks 3, gate 1440 0.88% / 360 0.81%, requests 1",
+      "gates": {
+        "360": {
+          "pixel": "0.81%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "1440": {
+          "pixel": "0.88%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "crop": "header 0.02%/0.78%, footer 0%/0%",
+        "chrome": "16 deltas @1440, 2 @360 in frozen header/footer (logo filename, footer bg/position — already requested)"
+      },
+      "encoder": "stardust/.work/rollout/landing/encode-landing.mjs <migrated.html> --out content/<p>.html --scope <p>",
+      "note": "delivered at /index (/ = 200) and /home; hero rotates 7.5 s per restoreAtDelivery"
+    },
+    "archetype-listing": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "listing"
+      ],
+      "startedAt": "2026-12-07T14:21:58.887Z",
+      "endedAt": "2026-12-07T14:42:32.103Z",
+      "pages": 1,
+      "blocks": 1,
+      "verdict": "archetype-listing: page live y, blocks 1, gate 1440 0.04% / 360 0.17%, requests 1",
+      "gates": {
+        "360": {
+          "pixel": "0.17%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "1440": {
+          "pixel": "0.04%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "crop": "header 0.02%/0.78%, footer 0%/0%",
+        "chrome": "3 deltas @1440, 2 @360 (foundation: footer wrapper bg/position, DA logo filename) — requested"
+      },
+      "encoder": "stardust/.work/rollout/listing/encode-listing.mjs <migrated.html> content/<path>.html --source-url <url>",
+      "note": "index-driven people listing (restoreAtDelivery) awaits owner decision D2; default directory state authored as content; search/A–Z/paging submit to source people search"
+    },
+    "archetype-profile": {
+      "status": "done",
+      "kind": "archetype",
+      "templates": [
+        "profile"
+      ],
+      "startedAt": "2026-12-07T14:21:49.125Z",
+      "endedAt": "2026-12-07T14:44:46.676Z",
+      "pages": 1,
+      "blocks": 3,
+      "verdict": "archetype-profile: page live y, blocks 3, gate 1440 1.1% / 360 0.3%, requests 3",
+      "gates": {
+        "360": {
+          "pixel": "0.3% aligned (1.11% raw)",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "1440": {
+          "pixel": "1.1% aligned (1.66% raw)",
+          "dh": 1,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "crop": "header 0.02%/0.78%, footer 0%/0.13% (all < 2%)",
+        "chrome": "5 deltas @1440, 4 @360 (header/footer wrapper position/paint, DA logo filename) — requested"
+      },
+      "encoder": "stardust/.work/rollout/profile/encode-profile.mjs (portrait via da-media-upload --scope people first)",
+      "note": "first published page = foundation-first shell gate: PASS"
+    },
+    "cluster-listing": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "listing"
+      ],
+      "startedAt": "2026-12-07T15:24:22.979Z",
+      "pages": 44,
+      "endedAt": "2026-12-07T17:00:36.495Z",
+      "verdict": "cluster-listing: pages 44/44 live, blocks 1, gate 1440 0.17% / 360 0.19%, requests 0",
+      "blocks": 1,
+      "gates": {
+        "360": {
+          "pixel": "0.19%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "1440": {
+          "pixel": "0.17%",
+          "dh": 0,
+          "clipped": 0,
+          "missingHidden": 0
+        },
+        "crop": "header 0.02%/0.44%, footer 0%/0%",
+        "chrome": "1 delta @1440 (DA logo rename, already requested), 0 @360"
+      }
+    },
+    "cluster-profile": {
+      "status": "done",
+      "kind": "cluster",
+      "templates": [
+        "profile"
+      ],
+      "startedAt": "2026-12-07T15:26:49.466Z",
+      "pages": 53,
+      "endedAt": "2026-12-07T17:58:10.987Z",
+      "blocks": 2,
+      "verdict": "cluster-profile: pages 53/53 live, blocks 2, gate 1440 53/53 pass (worst 6.98%) / 360 53/53 pass (worst 11.81% unaligned, 3.34% aligned; belinda-brady override: source 404, no 360 reference), requests 0",
+      "gates": {
+        "360": {
+          "pass": "53/53",
+          "worst": "11.81% unaligned / 3.34% aligned",
+          "override": [
+            "people-and-places-people-lawyers-ae-belinda-brady-html (source HTTP 404; crawl shot is 1440 only)"
+          ]
+        },
+        "1440": {
+          "pass": "53/53",
+          "worst": "6.98%"
+        },
+        "fixes": [
+          "302b194 news-cards renders nothing when authored empty: 5 pages Δh -40 → 0 @360"
+        ],
+        "residuals": [
+          "rachael-petersen Δh 48 @1440/360: source empty <p> after the intro, dropped by DA; within roster tolerance"
+        ]
+      }
+    },
+    "gate-all-1440": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "profile"
+      ],
+      "startedAt": "2026-12-07T18:13:25.198Z",
+      "endedAt": "2026-12-07T18:40:34.925Z",
+      "verdict": "gate-all-1440 (live host main--1b59072c--aemcoder.aem.live): 100/100 delivered — 99 pass + 1 override (home live-drift content), pixel-only 100/100, worst 6.32% (rachael-petersen residual), clipped 0, fails 0",
+      "gates": {
+        "1440": {
+          "pages": 100,
+          "pass": 99,
+          "overridePass": 1,
+          "worst": "6.32%",
+          "flakeRetaken": [
+            "vany-attarian (fonts not loaded on first capture; re-shot 0 fail)"
+          ]
+        }
+      }
+    },
+    "gate-all-360": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "profile"
+      ],
+      "startedAt": "2026-12-07T18:40:44.187Z",
+      "endedAt": "2026-12-07T19:09:42.012Z",
+      "verdict": "gate-all-360 (live host main--1b59072c--aemcoder.aem.live): 100/100 delivered — 98 pass + 2 override (home live-drift content; belinda-brady source 404, no 360 reference), worst 3.34% aligned (marius-fritz), clipped 0, fails 0",
+      "gates": {
+        "360": {
+          "pages": 100,
+          "pass": 98,
+          "overridePass": 2,
+          "worst": "3.34% aligned"
+        }
+      }
+    },
+    "gate-all-wide": {
+      "status": "done",
+      "kind": "final",
+      "templates": [
+        "landing",
+        "listing",
+        "profile"
+      ],
+      "startedAt": "2026-12-07T19:10:30.780Z",
+      "endedAt": "2026-12-07T20:26:05.151Z",
+      "verdict": "gate-all-wide (report, live host): 96/100 within bounds; wide 2560px: 4 page(s) over 10% or off in height — lawyers-au 12.08% Δh -1023px, lawyers-be 12.08% Δh -1023px, home 12.72% Δh 405px, belinda-brady 44.46% Δh -19px (source 404)",
+      "gates": {
+        "2560": {
+          "pass": 96,
+          "fail": 4,
+          "summary": "stardust/replica/gates/wide-2560/summary.json"
+        }
+      }
+    }
+  }
+}

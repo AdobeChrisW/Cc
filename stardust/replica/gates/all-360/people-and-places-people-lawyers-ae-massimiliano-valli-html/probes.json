@@ -1,0 +1,89 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T18:48:48.178Z",
+ "content": {
+  "totals": {
+   "missingHeadings": 0,
+   "hiddenHeadings": 0,
+   "extraHeadings": 7,
+   "missingLinks": 0,
+   "hiddenLinks": 0,
+   "movedLinks": 0,
+   "extraLinks": 12,
+   "missingButtons": 0,
+   "hiddenButtons": 0,
+   "controlState": 0,
+   "countDeltas": 1,
+   "findings": 19,
+   "structural": 0,
+   "missing": 0,
+   "hidden": 0
+  },
+  "variable": [],
+  "reason": null,
+  "tier": "chrome"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 1,
+   "textNodes": 63,
+   "controls": 33,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT COLLAPSED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show-search",
+    "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "text": "show search bar",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show-menu",
+    "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "text": "show nav bar",
+    "cutMin": 93,
+    "cutMax": 93
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.contact-details-section-list.contact-details-slides",
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+    "text": "\"massimiliano valli – a very strong senior associate within ",
+    "cutMin": 271,
+    "cutMax": 271
+   }
+  ],
+  "origin": {
+   "textClipped": 1,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 59,
+   "controls": 32,
+   "total": 2
+  },
+  "source": "content-presence"
+ }
+}

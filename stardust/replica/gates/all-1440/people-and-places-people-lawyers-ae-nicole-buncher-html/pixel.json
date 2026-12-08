@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nicole-buncher-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nicole-buncher-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1809,
+    "mode": "overlap"
+  },
+  "heightDelta": 2,
+  "differingPixels": 35375,
+  "pct": 1.36,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nicole-buncher-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.84,
+  "textBoxes": 82,
+  "textPixels": 323071,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.2
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 4
+    },
+    {
+      "y0": 1500,
+      "y1": 1809,
+      "pct": 1.2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.84,
+    "differingPixels": 21895,
+    "compared": {
+      "width": 1440,
+      "height": 1811,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1071,
+        "shift": -2,
+        "cumulative": -2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 2,
+    "insertedRows": 0,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 2.8,
+        "unaligned": 4
+      },
+      {
+        "y0": 1500,
+        "y1": 1811,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-nicole-buncher-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 18,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/nicole-buncher"
+  }
+}

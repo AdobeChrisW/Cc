@@ -1,0 +1,3303 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:53:16.311Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/prachi-trivedi.html",
+  "at": "2026-12-07T18:53:16.167Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3469,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "prachi trivedi",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "prachi trivedi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "counsel"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > h3",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 269,
+    "level": 3,
+    "text": "prachi trivedi is an experienced international commercial arbitration and commercial litigation practitioner."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 864,
+    "w": 320,
+    "h": 240,
+    "text": "Prachi advises on a wide range of complex, high-value international commercial d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 1128,
+    "w": 320,
+    "h": 120,
+    "text": "Prachi represents clients across diverse sectors, including banking and finance,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 1272,
+    "w": 320,
+    "h": 48,
+    "text": "She is recognised as a “Rising Star” by Legal 500 (UAE Dispute Resolution)."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 1384,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li > a.section_publicationsandinsights",
+    "x": 172,
+    "y": 1384,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1491,
+    "w": 320,
+    "h": 72,
+    "text": "Advising various financial institutions in defence against breach of contract, t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1587,
+    "w": 320,
+    "h": 120,
+    "text": "Advising a private bank in relation to the court-mandated liquidation of a subsi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1731,
+    "w": 320,
+    "h": 96,
+    "text": "Advising an international defence contractor in relation to potential litigation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1851,
+    "w": 320,
+    "h": 96,
+    "text": "Advising a shipbuilder in an LMAA arbitration arising from a newbuilding contrac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 1972,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 2021,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 2055,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032645"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 2092,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "prachi.trivedi@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.li_sharing_linkedin > a",
+    "x": 74,
+    "y": 2127,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/in/prachi-trivedi-7a16a682/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.utils_black",
+    "x": 74,
+    "y": 2163,
+    "w": 37,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.pageColour_text",
+    "x": 74,
+    "y": 2163,
+    "w": 241,
+    "h": 114,
+    "text": ", , , , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 113,
+    "y": 2163,
+    "w": 123,
+    "h": 16,
+    "text": "aerospace & defence",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 242,
+    "y": 2163,
+    "w": 47,
+    "h": 16,
+    "text": "banking",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 2182,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 191,
+    "y": 2182,
+    "w": 101,
+    "h": 16,
+    "text": "financial services",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 2202,
+    "w": 183,
+    "h": 16,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 2202,
+    "w": 240,
+    "h": 36,
+    "text": "mining & metals",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 118,
+    "y": 2221,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 175,
+    "y": 2221,
+    "w": 63,
+    "h": 16,
+    "text": "real estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 243,
+    "y": 2221,
+    "w": 65,
+    "h": 16,
+    "text": "real_estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 2241,
+    "w": 66,
+    "h": 16,
+    "text": "technology",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 74,
+    "y": 2241,
+    "w": 191,
+    "h": 36,
+    "text": "technology, media & telecommunications",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 197,
+    "y": 2260,
+    "w": 118,
+    "h": 16,
+    "text": "transport & logistics",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_professionalbodies.section_language_tab > h1",
+    "x": 40,
+    "y": 2335,
+    "w": 282,
+    "h": 21,
+    "level": 1,
+    "text": "professional bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 40,
+    "y": 2388,
+    "w": 282,
+    "h": 107,
+    "text": "DIFC Court Rules Drafting Sub-Committee"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_awardsandcitations.section_language_tab > h1",
+    "x": 40,
+    "y": 2550,
+    "w": 282,
+    "h": 22,
+    "level": 1,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 40,
+    "y": 2604,
+    "w": 302,
+    "h": 34,
+    "text": "Recognised as “Rising Star” by Legal 500 (UAE Dispute Resolution 2024)."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/prachi-trivedi.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 2787,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 2828,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 2869,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 2910,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 2951,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 2992,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 3057,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 3098,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 3139,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 3180,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 3221,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 3285,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 68,
+    "controls": 37,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/prachi-trivedi",
+  "at": "2026-12-07T18:53:15.441Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3468,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/prachi-trivedi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/prachi-trivedi"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "prachi trivedi",
+    "file": "media_148c487b07f5519c9948e8b110eee04a5c"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#prachi-trivedi",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "prachi trivedi"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#counsel",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "counsel"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > h3#prachi-trivedi-is-an-experienced-international-commercial-arbitration-and-commercial-litigation-practitioner",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 269,
+    "level": 3,
+    "text": "prachi trivedi is an experienced international commercial arbitration and commercial litigation practitioner."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 864,
+    "w": 320,
+    "h": 240,
+    "text": "Prachi advises on a wide range of complex, high-value international commercial d"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1128,
+    "w": 320,
+    "h": 120,
+    "text": "Prachi represents clients across diverse sectors, including banking and finance,"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1272,
+    "w": 320,
+    "h": 48,
+    "text": "She is recognised as a “Rising Star” by Legal 500 (UAE Dispute Resolution)."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 1384,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/prachi-trivedi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 172,
+    "y": 1384,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people-and-places/people/lawyers/ae/prachi-trivedi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1491,
+    "w": 320,
+    "h": 72,
+    "text": "Advising various financial institutions in defence against breach of contract, t"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1587,
+    "w": 320,
+    "h": 120,
+    "text": "Advising a private bank in relation to the court-mandated liquidation of a subsi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1731,
+    "w": 320,
+    "h": 96,
+    "text": "Advising an international defence contractor in relation to potential litigation"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1851,
+    "w": 320,
+    "h": 96,
+    "text": "Advising a shipbuilder in an LMAA arbitration arising from a newbuilding contrac"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 1972,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 2021,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 2055,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032645"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 2092,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "prachi.trivedi@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-linkedin > a",
+    "x": 74,
+    "y": 2127,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/in/prachi-trivedi-7a16a682/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-label",
+    "x": 74,
+    "y": 2163,
+    "w": 39,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value",
+    "x": 74,
+    "y": 2163,
+    "w": 241,
+    "h": 114,
+    "text": ", , , , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 113,
+    "y": 2163,
+    "w": 123,
+    "h": 16,
+    "text": "aerospace & defence",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 242,
+    "y": 2163,
+    "w": 47,
+    "h": 16,
+    "text": "banking",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 2182,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 191,
+    "y": 2182,
+    "w": 101,
+    "h": 16,
+    "text": "financial services",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 2202,
+    "w": 183,
+    "h": 16,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 2202,
+    "w": 240,
+    "h": 36,
+    "text": "mining & metals",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 118,
+    "y": 2221,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 175,
+    "y": 2221,
+    "w": 63,
+    "h": 16,
+    "text": "real estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 243,
+    "y": 2221,
+    "w": 65,
+    "h": 16,
+    "text": "real_estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 2241,
+    "w": 66,
+    "h": 16,
+    "text": "technology",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 74,
+    "y": 2241,
+    "w": 191,
+    "h": 36,
+    "text": "technology, media & telecommunications",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 197,
+    "y": 2260,
+    "w": 118,
+    "h": 16,
+    "text": "transport & logistics",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-bodies > div.contact-details-section-heading > h2#professional-bodies",
+    "x": 72,
+    "y": 2335,
+    "w": 143,
+    "h": 21,
+    "level": 2,
+    "text": "professional bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > p",
+    "x": 40,
+    "y": 2388,
+    "w": 282,
+    "h": 20,
+    "text": "DIFC Court Rules Drafting Sub-Committee"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > ul > li",
+    "x": 40,
+    "y": 2407,
+    "w": 282,
+    "h": 36,
+    "text": "LCIA Young International Arbitration Group"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > ul > li",
+    "x": 40,
+    "y": 2443,
+    "w": 282,
+    "h": 36,
+    "text": "ArbitralWomen"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-heading > h2#awards-and-citations",
+    "x": 68,
+    "y": 2550,
+    "w": 154,
+    "h": 21,
+    "level": 2,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 40,
+    "y": 2603,
+    "w": 302,
+    "h": 34,
+    "text": "Recognised as “Rising Star” by Legal 500 (UAE Dispute Resolution 2024)."
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/prachi-trivedi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2786,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2827,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2868,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2909,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2950,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 2991,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3056,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3097,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3138,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3179,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3220,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 3284,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 72,
+    "controls": 38,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 17,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 14,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"prachi trivedi\" (y 121) has no origin heading",
+   "text": "prachi trivedi"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"counsel\" (y 157) has no origin heading",
+   "text": "counsel"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"prachi trivedi is an experienced international commercial arbitration and commercial litigation practitioner.\" (y 531) has no origin heading",
+   "text": "prachi trivedi is an experienced international commercial arbitration and commercial litigation practitioner."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 1972) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"professional bodies\" (y 2335) has no origin heading",
+   "text": "professional bodies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"awards and citations\" (y 2550) has no origin heading",
+   "text": "awards and citations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publications & insights\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "publications & insights"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, dubai\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"linkedin\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "linkedin"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"aerospace & defence\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "aerospace & defence"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"banking\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "banking"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"energy & resources\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "energy & resources"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"financial services\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "financial services"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"industrials, transport & mobility\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "industrials, transport & mobility"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"mining & metals\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "mining & metals"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oil & gas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oil & gas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"real estate\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "real estate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"real_estate\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "real_estate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"technology\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "technology"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"technology, media & telecommunications\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "technology, media & telecommunications"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"transport & logistics\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "transport & logistics"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 14 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 14,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 6,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 17,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 24,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 178,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 274,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 184,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 191,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 172,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 224,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 311,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 181,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 867,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 891,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 939,
+    "w": 230,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 963,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 987,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1011,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1035,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1059,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1083,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1131,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1155,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1179,
+    "w": 234,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1203,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1227,
+    "w": 61,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1275,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1299,
+    "w": 217,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1387,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1411,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1387,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1411,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1494,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1518,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1542,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1590,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1614,
+    "w": 228,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1638,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1662,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1686,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1734,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1758,
+    "w": 235,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1782,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1806,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1854,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1878,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1902,
+    "w": 207,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1926,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1971,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2021,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2056,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2092,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2127,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2163,
+    "w": 37,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 2163,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 236,
+    "y": 2163,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 242,
+    "y": 2163,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 289,
+    "y": 2163,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2182,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 185,
+    "y": 2182,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 191,
+    "y": 2182,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 292,
+    "y": 2182,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2202,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 257,
+    "y": 2202,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 262,
+    "y": 2202,
+    "w": 52,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2221,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 118,
+    "y": 2221,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 169,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 175,
+    "y": 2221,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 238,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 243,
+    "y": 2221,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 308,
+    "y": 2221,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2241,
+    "w": 66,
+    "h": 16
+   },
+   {
+    "x": 140,
+    "y": 2241,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 145,
+    "y": 2241,
+    "w": 120,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2260,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 192,
+    "y": 2260,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 197,
+    "y": 2260,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 72,
+    "y": 2336,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2389,
+    "w": 246,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2408,
+    "w": 250,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2444,
+    "w": 90,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 2552,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2604,
+    "w": 276,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2621,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2787,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2828,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2869,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2910,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2951,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2992,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3057,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3098,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3139,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3180,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3221,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3286,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 178,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 58,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 274,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 184,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 191,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 172,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 224,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 311,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 181,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 867,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 891,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 939,
+    "w": 230,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 963,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 987,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1011,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1035,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1059,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1083,
+    "w": 84,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1131,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1155,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1179,
+    "w": 234,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1203,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1227,
+    "w": 61,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1275,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1299,
+    "w": 217,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1387,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1411,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1387,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1411,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1494,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1518,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1542,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1590,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1614,
+    "w": 228,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1638,
+    "w": 263,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1662,
+    "w": 247,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1686,
+    "w": 114,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1734,
+    "w": 239,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1758,
+    "w": 235,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1782,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1806,
+    "w": 237,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1854,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1878,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1902,
+    "w": 207,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1926,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1971,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2021,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2056,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2092,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2127,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2163,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 2163,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 236,
+    "y": 2163,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 242,
+    "y": 2163,
+    "w": 47,
+    "h": 16
+   },
+   {
+    "x": 289,
+    "y": 2163,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2182,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 185,
+    "y": 2182,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 191,
+    "y": 2182,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 292,
+    "y": 2182,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2202,
+    "w": 183,
+    "h": 16
+   },
+   {
+    "x": 257,
+    "y": 2202,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 262,
+    "y": 2202,
+    "w": 52,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2221,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 113,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 118,
+    "y": 2221,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 169,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 175,
+    "y": 2221,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 238,
+    "y": 2221,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 243,
+    "y": 2221,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 308,
+    "y": 2221,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2241,
+    "w": 66,
+    "h": 16
+   },
+   {
+    "x": 140,
+    "y": 2241,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 145,
+    "y": 2241,
+    "w": 120,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2260,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 192,
+    "y": 2260,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 197,
+    "y": 2260,
+    "w": 118,
+    "h": 16
+   },
+   {
+    "x": 72,
+    "y": 2336,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2389,
+    "w": 246,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2408,
+    "w": 250,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2444,
+    "w": 90,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 2551,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2603,
+    "w": 276,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 2620,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2786,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2827,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2868,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2909,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2950,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 2991,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3056,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3097,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3138,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3179,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3220,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3285,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

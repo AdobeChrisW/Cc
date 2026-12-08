@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-news-cards",
+  "title": "Candidate news cards",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "summary",
+      "type": "text"
+    },
+    {
+      "name": "link",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

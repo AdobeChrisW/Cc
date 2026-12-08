@@ -1,0 +1,2621 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:49:54.104Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+  "at": "2026-12-07T18:49:53.985Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3774,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "mhairi cruickshank",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "mhairi cruickshank"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 20,
+    "y": 718,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises luxinva on the voluntary public takeover offer of qiagen",
+    "href": "/news/news/2026/10/clifford-chance-advises-luxinva-on-the-voluntary-public-takeover-offer-of-qiagen-nv.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises luxinva on the voluntary public takeover offer of qiagen nv"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1122,
+    "w": 98,
+    "h": 20,
+    "text": "22 October 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1189,
+    "w": 320,
+    "h": 312,
+    "text": "clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion",
+    "href": "/news/news/2026/07/clifford-chance-advises-blackstone-brookfield-and-kkr-on-their-us-16billion-dollars-infrastructure-partnership-with-kuwait-oil-company.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1189,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion infrastructure partnership with kuwait "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1528,
+    "w": 78,
+    "h": 20,
+    "text": "30 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1596,
+    "w": 320,
+    "h": 276,
+    "text": "clifford chance advises informa on strategic partnership with dwtc’s b2b events ",
+    "href": "/news/news/2026/02/clifford-chance-advises-informa-on-strategic-partnership-with-dwtc-b2b-events-business.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1596,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises informa on strategic partnership with dwtc’s b2b events business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1899,
+    "w": 104,
+    "h": 20,
+    "text": "10 February 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1966,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises adnoc drilling on its partnership with mb petroleum serv",
+    "href": "/news/news/2025/11/clifford-chance-advises-adnoc-drilling-on-its-partnership-with-mb-petroleum.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1966,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises adnoc drilling on its partnership with mb petroleum services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2245,
+    "w": 104,
+    "h": 20,
+    "text": "12 November 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2313,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises permira on a $525 million strategic investment led by th",
+    "href": "/news/news/2025/09/clifford-chance-advises-permira.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2313,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises permira on a $525 million strategic investment led by the permira funds in property finder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2628,
+    "w": 104,
+    "h": 20,
+    "text": "9 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > a#a_morenews",
+    "x": 20,
+    "y": 2696,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring mhairi cruickshank",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 2808,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 2857,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 2892,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032626"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 2928,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "mhairi.cruickshank@cliffordchance.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 3092,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 3133,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 3174,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 3215,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 3256,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 3297,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 3362,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 3403,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 3444,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 3485,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 3526,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 3590,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 45,
+    "controls": 29,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+  "at": "2026-12-07T18:49:52.668Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3773,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/mhairi-cruickshank"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/mhairi-cruickshank"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "mhairi cruickshank",
+    "file": "media_18c759fcc8673fc70251f07ec37fb4698b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#mhairi-cruickshank",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "mhairi cruickshank"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#senior-associate",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/mhairi-cruickshank"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 20,
+    "y": 718,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises luxinva on the voluntary public takeover offer of qiagen",
+    "href": "/news/news/2026/10/clifford-chance-advises-luxinva-on-the-voluntary-public-takeover-offer-of-qiagen-nv.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-luxinva-on-the-voluntary-public-takeover-offer-of-qiagen-nv",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises luxinva on the voluntary public takeover offer of qiagen nv"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1122,
+    "w": 98,
+    "h": 20,
+    "text": "22 October 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1189,
+    "w": 320,
+    "h": 312,
+    "text": "clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion",
+    "href": "/news/news/2026/07/clifford-chance-advises-blackstone-brookfield-and-kkr-on-their-us-16billion-dollars-infrastructure-partnership-with-kuwait-oil-company.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-blackstone-brookfield-and-kkr-on-their-us-160-billion-infrastructure-partnership-with-kuwait-oil-company",
+    "x": 20,
+    "y": 1189,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion infrastructure partnership with kuwait "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1528,
+    "w": 78,
+    "h": 20,
+    "text": "30 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1596,
+    "w": 320,
+    "h": 276,
+    "text": "clifford chance advises informa on strategic partnership with dwtc’s b2b events ",
+    "href": "/news/news/2026/02/clifford-chance-advises-informa-on-strategic-partnership-with-dwtc-b2b-events-business.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-informa-on-strategic-partnership-with-dwtcs-b2b-events-business",
+    "x": 20,
+    "y": 1596,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises informa on strategic partnership with dwtc’s b2b events business"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1899,
+    "w": 104,
+    "h": 20,
+    "text": "10 February 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1966,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises adnoc drilling on its partnership with mb petroleum serv",
+    "href": "/news/news/2025/11/clifford-chance-advises-adnoc-drilling-on-its-partnership-with-mb-petroleum.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-adnoc-drilling-on-its-partnership-with-mb-petroleum-services",
+    "x": 20,
+    "y": 1966,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises adnoc drilling on its partnership with mb petroleum services"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2245,
+    "w": 104,
+    "h": 20,
+    "text": "12 November 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2313,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises permira on a $525 million strategic investment led by th",
+    "href": "/news/news/2025/09/clifford-chance-advises-permira.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-permira-on-a-525-million-strategic-investment-led-by-the-permira-funds-in-property-finder",
+    "x": 20,
+    "y": 2313,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises permira on a $525 million strategic investment led by the permira funds in property finder"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2628,
+    "w": 104,
+    "h": 20,
+    "text": "9 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-more > p > a",
+    "x": 20,
+    "y": 2695,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring mhairi cruickshank",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 2807,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 2856,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 2891,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032626"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 2927,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "mhairi.cruickshank@cliffordchance.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/mhairi-cruickshank"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3091,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3132,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3173,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3214,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3255,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3296,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3361,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3402,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3443,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3484,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3525,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 3589,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 49,
+    "controls": 30,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 9,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"mhairi cruickshank\" (y 121) has no origin heading",
+   "text": "mhairi cruickshank"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"senior associate\" (y 157) has no origin heading",
+   "text": "senior associate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 718) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 2807) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises luxinva on the voluntary public takeover offer of qiagen\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises luxinva on the voluntary public takeover offer of qiagen"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises blackstone, brookfield and kkr on their us$ 16.0 billion"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises informa on strategic partnership with dwtc’s b2b events \" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises informa on strategic partnership with dwtc’s b2b events "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises adnoc drilling on its partnership with mb petroleum serv\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises adnoc drilling on its partnership with mb petroleum serv"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises permira on a $525 million strategic investment led by th\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises permira on a $525 million strategic investment led by th"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"view all news and client work featuring mhairi cruickshank\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "view all news and client work featuring mhairi cruickshank"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, dubai\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 6 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 6,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 4,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 9,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 257,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 574,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 598,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 718,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 756,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 847,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 883,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 919,
+    "w": 247,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 955,
+    "w": 133,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1002,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1026,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1050,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1074,
+    "w": 211,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1123,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1193,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1229,
+    "w": 284,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1265,
+    "w": 301,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1301,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1337,
+    "w": 275,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1384,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1408,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1432,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1456,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1480,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1529,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1600,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1636,
+    "w": 215,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1672,
+    "w": 317,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1708,
+    "w": 171,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1755,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1779,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1803,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1827,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1851,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1900,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1970,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2006,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2042,
+    "w": 221,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2078,
+    "w": 204,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2125,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2149,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2173,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2197,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2246,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2317,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2353,
+    "w": 269,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2389,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2425,
+    "w": 316,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2461,
+    "w": 70,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2508,
+    "w": 317,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2532,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2556,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2580,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2629,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 2709,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 77,
+    "y": 2733,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2807,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2857,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2893,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2928,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3092,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3133,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3174,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3215,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3256,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3297,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3362,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3403,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3444,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3485,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3526,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3591,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 257,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 574,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 598,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 718,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 756,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 847,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 883,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 919,
+    "w": 247,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 955,
+    "w": 133,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1002,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1026,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1050,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1074,
+    "w": 211,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1123,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1193,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1229,
+    "w": 284,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1265,
+    "w": 301,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1301,
+    "w": 277,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1337,
+    "w": 275,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1384,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1408,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1432,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1456,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1480,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1529,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1600,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1636,
+    "w": 215,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1672,
+    "w": 317,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1708,
+    "w": 171,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1755,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1779,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1803,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1827,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1851,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1900,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1970,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2006,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2042,
+    "w": 221,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2078,
+    "w": 204,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2125,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2149,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2173,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2197,
+    "w": 256,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2246,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2317,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2353,
+    "w": 269,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2389,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2425,
+    "w": 316,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2461,
+    "w": 70,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2508,
+    "w": 317,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2532,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2556,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2580,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2629,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 2708,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 77,
+    "y": 2732,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2806,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2856,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2892,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 2927,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3091,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3132,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3173,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3214,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3255,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3296,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3361,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3402,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3443,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3484,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3525,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3590,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

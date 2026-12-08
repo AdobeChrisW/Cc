@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-insight-cards",
+  "title": "Candidate insight cards",
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "summary",
+      "type": "text"
+    },
+    {
+      "name": "cta",
+      "type": "link",
+      "required": true
+    }
+  ]
+}

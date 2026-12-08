@@ -1,0 +1,135 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stavros-paterakis-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stavros-paterakis-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3029,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 15396,
+  "pct": 1.41,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stavros-paterakis-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.6,
+  "textBoxes": 61,
+  "textPixels": 238927,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 5.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.2
+    },
+    {
+      "y0": 3000,
+      "y1": 3029,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.7,
+    "differingPixels": 7728,
+    "compared": {
+      "width": 360,
+      "height": 3048,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2043,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.7,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 2.2
+      },
+      {
+        "y0": 3000,
+        "y1": 3029,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stavros-paterakis-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 30,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/stavros-paterakis"
+  }
+}

@@ -1,0 +1,643 @@
+/* people-finder — People directory (listing template). Values lifted from the gated prototype
+   (stardust/prototypes/people-and-places-people-lawyers-html-proposed.css: section marquee,
+   find-a-person aside, tabbed result lists with pager), scoped under the block class;
+   media queries rewritten mobile-first (same ranges as the prototype). */
+
+/* stylelint-disable no-descending-specificity */
+
+.people-finder {
+  --pd-grey-bg: #ebebeb;
+  --pd-rule: #999;
+  --pd-cyan: #41a5db;
+  --pd-profile-bg: #e5e5e5;
+}
+
+/* ───────────── Section marquee ───────────── */
+.people-finder .marquee {
+  position: relative;
+  display: block;
+  min-height: 340px;
+}
+
+.people-finder .marquee > .page-container {
+  background-color: #000;
+  overflow: visible;
+}
+
+.people-finder .marquee-media {
+  position: relative;
+  display: block;
+  width: 100%;
+  height: 340px;
+  overflow: hidden;
+}
+
+.people-finder .marquee-media img {
+  position: absolute;
+  left: 58%;
+  top: 0;
+  z-index: 1;
+  display: block;
+  width: 1300px;
+  margin-left: -650px;
+  max-width: none;
+  height: 340px;
+  object-fit: cover;
+}
+
+.people-finder .marquee-title {
+  position: absolute;
+  z-index: 2;
+  left: 20px;
+  top: 0;
+  width: 90%;
+  height: 105px;
+  padding-top: 25px;
+}
+
+.people-finder .marquee-title h2 {
+  position: relative;
+  display: block;
+  min-height: 35px;
+  margin-bottom: 8px;
+  color: var(--c-white);
+  font-size: 26px;
+  line-height: 28px;
+  font-weight: var(--fw-normal);
+}
+
+@media (width >= 353px) {
+  .people-finder .marquee-title h2 {
+    font-size: 30px;
+  }
+}
+
+@media (width >= 406px) {
+  .people-finder .marquee-title h2 {
+    line-height: 29px;
+  }
+}
+
+@media (width >= 414px) {
+  .people-finder .marquee-title h2 {
+    line-height: 38px;
+  }
+}
+
+@media (width >= 451px) {
+  .people-finder .marquee-media img {
+    left: 53%;
+  }
+}
+
+@media (width >= 961px) {
+  .people-finder .marquee-title h2 {
+    font-size: 35px;
+    line-height: 37px;
+  }
+}
+
+@media (width >= 1001px) {
+  .people-finder .marquee-title {
+    left: 72px;
+    top: 39px;
+    width: calc(100% - 590px);
+  }
+}
+
+@media (width >= 1101px) {
+  .people-finder .marquee-title h2 {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-s);
+  }
+}
+
+@media (width >= 1280px) {
+  .people-finder .marquee-media img {
+    left: 0;
+    margin-left: 0;
+  }
+}
+
+/* ───────────── Directory shell ───────────── */
+.people-finder .people {
+  display: flow-root;
+  position: relative;
+  z-index: 2;
+  background-color: var(--c-white);
+}
+
+.people-finder .people-lead {
+  height: 0;
+}
+
+.people-finder .people-dir {
+  position: static;
+  margin-top: 5px;
+  padding: 0 10px;
+}
+
+@media (width >= 1001px) {
+  .people-finder .people-dir {
+    margin-top: 50px;
+    padding: 0;
+  }
+}
+
+/* ───────────── Find-a-person aside ───────────── */
+.people-finder .finder {
+  position: relative;
+  left: 0;
+  width: auto;
+  min-width: 320px;
+  display: block;
+  min-height: 200px;
+  padding: 100px 0 20px;
+  overflow: hidden;
+}
+
+.people-finder .finder-title h1 {
+  height: 40px;
+  font-size: 24px;
+  line-height: 40px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .finder form {
+  padding: 0 10px;
+}
+
+.people-finder .finder label {
+  display: block;
+  width: 280px;
+  overflow: hidden;
+  margin: 10px 0;
+  color: #000;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .finder label.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+}
+
+.people-finder .finder input[type='text'] {
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  position: relative;
+  width: 100%;
+  height: 30px;
+  padding-left: 10px;
+  border: 0;
+  background-color: var(--pd-grey-bg);
+}
+
+.people-finder .finder input[type='text']:focus {
+  outline: none;
+  box-shadow: #999 0 0 10px;
+}
+
+.people-finder .finder select {
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  width: 100%;
+  height: 25px;
+  padding-left: 10px;
+  background: #fff url('./hub-nav-arrow-down.png') no-repeat right 5px center;
+  font-family: var(--font-brand);
+  font-size: 13.3333px;
+  color: #000;
+}
+
+.people-finder .finder-submit {
+  display: block;
+  position: relative;
+  width: 150px;
+  height: 30px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.people-finder .atoz {
+  display: block;
+}
+
+.people-finder .atoz p {
+  width: 280px;
+  font-size: 16px;
+  line-height: 16px;
+}
+
+.people-finder .atoz ul {
+  display: block;
+  position: relative;
+  width: 280px;
+  overflow: hidden;
+}
+
+.people-finder .atoz li {
+  display: block;
+  position: relative;
+  float: left;
+  overflow: hidden;
+  width: 30px;
+  height: 30px;
+  margin: 1px 1px 0 0;
+}
+
+.people-finder .atoz a {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  line-height: 30px;
+  text-align: center;
+  background-color: var(--pd-grey-bg);
+  color: #999;
+  font-size: 14px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .atoz a:hover,
+.people-finder .atoz a:focus {
+  background-color: #999;
+  color: #fff;
+}
+
+@media (width >= 1001px) {
+  .people-finder .finder {
+    position: absolute;
+    left: 730px;
+    min-width: 0;
+  }
+
+  .people-finder .finder input[type='text'] {
+    width: 270px;
+  }
+
+  .people-finder .finder select {
+    width: 280px;
+  }
+}
+
+@media (width >= 1231px) {
+  .people-finder .finder {
+    left: 830px;
+  }
+
+  .people-finder .finder input[type='text'] {
+    width: 360px;
+  }
+
+  .people-finder .finder select {
+    width: 370px;
+  }
+}
+
+/* ───────────── Results: tabs ───────────── */
+.people-finder .results {
+  position: relative;
+  display: block;
+  z-index: 1;
+  width: auto;
+  margin-left: 0;
+  padding-top: 45px;
+  overflow: hidden;
+}
+
+.people-finder .results-tabs {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: auto;
+  margin-bottom: 20px;
+}
+
+.people-finder .results-tabs li {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  float: left;
+  margin-right: 1px;
+  margin-bottom: 10px;
+}
+
+.people-finder .results-tab {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  padding: 10px 0;
+  text-align: center;
+  background-color: var(--pd-grey-bg);
+  color: #000;
+  font-size: 16px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .results-tab h2 {
+  font-size: inherit;
+  line-height: inherit;
+  font-weight: inherit;
+  color: inherit;
+}
+
+.people-finder .results-tab strong {
+  color: var(--pd-cyan);
+  font-weight: var(--fw-normal);
+  font-size: 16px;
+}
+
+.people-finder .results-tab:hover {
+  background-color: #999;
+  color: #fff;
+}
+
+.people-finder .results-tab:hover strong {
+  color: #fff;
+}
+
+.people-finder .results-tab.is-active {
+  background-color: var(--pd-cyan);
+  color: #fff;
+}
+
+.people-finder .results-tab.is-active strong {
+  color: #fff;
+}
+
+.people-finder .results-tab-1 {
+  width: 120px;
+}
+
+.people-finder .results-tab-2 {
+  width: 310px;
+}
+
+.people-finder .results-tab-3 {
+  width: 270px;
+}
+
+.people-finder .results-tab-4 {
+  width: 220px;
+}
+
+/* ───────────── Results: list head ───────────── */
+.people-finder .results-head {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 685px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--pd-rule);
+}
+
+.people-finder .results-head p {
+  display: block;
+  overflow: hidden;
+  float: left;
+  color: #000;
+  font-size: 16px;
+}
+
+.people-finder .results-head p strong {
+  color: var(--pd-cyan);
+  font-weight: inherit;
+}
+
+.people-finder .results-size-label {
+  position: absolute;
+  opacity: 0;
+}
+
+.people-finder .results-head select {
+  appearance: none;
+  border-radius: 0;
+  display: block;
+  position: absolute;
+  top: 0;
+  right: 300px;
+  padding: 5px 25px 5px 5px;
+  background: #fff url('./hub-nav-arrow-down.png') no-repeat right 5px center;
+  font-family: var(--font-brand);
+  font-size: 13.3333px;
+  color: #000;
+}
+
+/* ───────────── Results: person rows ───────────── */
+.people-finder .person {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  min-height: 100px;
+  padding-bottom: 30px;
+  background-color: #fff;
+  border-bottom: 1px solid var(--pd-rule);
+}
+
+.people-finder .person-photo {
+  display: block;
+  position: relative;
+  float: left;
+  overflow: hidden;
+  width: 120px;
+  height: 120px;
+  margin: 15px 15px 15px 0;
+  background: url('./blurred-bg-7.jpg') 0 0 / 300px 300px;
+  font-size: 12px;
+  text-align: center;
+}
+
+.people-finder .person-photo img {
+  display: block;
+  position: absolute;
+  bottom: -28px;
+  left: -28px;
+  width: 168px;
+  max-width: none;
+  height: 140px;
+}
+
+.people-finder .person-name h3 {
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .person-name a {
+  display: block;
+  position: relative;
+  padding-top: 10px;
+  color: #000;
+  font-size: 16px;
+  line-height: 20px;
+  font-weight: var(--fw-light);
+}
+
+.people-finder .person-name em {
+  font-style: normal;
+  color: var(--pd-cyan);
+  font-weight: var(--fw-normal);
+}
+
+.people-finder .person-details p {
+  color: #999;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.people-finder .person-details a {
+  color: #000;
+  text-decoration: underline;
+}
+
+.people-finder .person-details strong {
+  color: var(--pd-cyan);
+  font-weight: inherit;
+}
+
+.people-finder .person-profile {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  display: block;
+  width: 140px;
+  height: 30px;
+  color: #999;
+  font-size: 14px;
+  line-height: 22px;
+}
+
+.people-finder .person-profile a {
+  display: block;
+  height: 30px;
+  padding-left: 10px;
+  line-height: 30px;
+  color: #666;
+  font-weight: var(--fw-light);
+  text-decoration: underline;
+  text-shadow: 1px 1px #fff;
+  background-color: var(--pd-profile-bg);
+}
+
+/* ───────────── Results: pager ───────────── */
+.people-finder .pager {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  width: auto;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.people-finder .pager li {
+  display: block;
+  float: left;
+  height: 30px;
+  margin-right: 5px;
+  color: #000;
+  font-size: 11px;
+  line-height: 30px;
+  font-weight: var(--fw-light);
+  text-transform: uppercase;
+}
+
+.people-finder .pager a {
+  display: block;
+  width: 30px;
+  line-height: 30px;
+  text-align: center;
+  color: #fff;
+  font-size: 11px;
+  font-weight: var(--fw-light);
+  text-transform: uppercase;
+  background: #ccc url('./article-circle.png') no-repeat 0 0 / 30px 30px;
+}
+
+.people-finder .pager a[aria-current] {
+  background-color: var(--c-blue-std);
+}
+
+.people-finder .pager a[rel='next'] {
+  display: none;
+  width: auto;
+  background: #fff none;
+  color: #000;
+  text-transform: capitalize;
+}
+
+@media (width >= 500px) {
+  .people-finder .results-head select {
+    right: 200px;
+  }
+}
+
+@media (width >= 601px) {
+  .people-finder .results-head select {
+    right: 60px;
+  }
+}
+
+@media (width >= 651px) {
+  .people-finder .results-head select {
+    right: 30px;
+  }
+}
+
+@media (width >= 801px) {
+  .people-finder .results-head select {
+    right: 0;
+  }
+}
+
+@media (width >= 1001px) {
+  .people-finder .results {
+    width: 685px;
+    overflow: visible;
+  }
+
+  .people-finder .results-tabs {
+    width: 1140px;
+  }
+
+  .people-finder .results-tabs li {
+    margin-bottom: 0;
+  }
+
+  .people-finder .person {
+    width: 685px;
+    padding-bottom: 0;
+  }
+
+  .people-finder .pager {
+    width: 440px;
+  }
+
+  .people-finder .pager a[rel='next'] {
+    display: block;
+  }
+}
+
+@media (width >= 1231px) {
+  .people-finder .results {
+    margin-left: 80px;
+  }
+}
+
+/* hidden directory intro (live: article#article_main, display:none) — kept for content parity */
+.people-finder .people-dir-intro h2 {
+  color: #000;
+  font-size: var(--fs-h2);
+  font-weight: var(--fw-light);
+}
+
+.people-finder .people-dir-intro h3 {
+  color: #000;
+  font-size: var(--fs-h3);
+  font-weight: var(--fw-light);
+}

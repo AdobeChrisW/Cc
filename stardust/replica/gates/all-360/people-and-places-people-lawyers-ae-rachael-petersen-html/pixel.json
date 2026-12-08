@@ -1,0 +1,113 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-rachael-petersen-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-rachael-petersen-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2080,
+    "mode": "overlap"
+  },
+  "heightDelta": 48,
+  "differingPixels": 26514,
+  "pct": 3.54,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-rachael-petersen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.86,
+  "textBoxes": 38,
+  "textPixels": 145936,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 11.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 2.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2080,
+      "pct": 1.8
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 2.42,
+    "differingPixels": 18529,
+    "compared": {
+      "width": 360,
+      "height": 2128,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1046,
+        "shift": -48,
+        "cumulative": -48
+      }
+    ],
+    "maxOffset": 48,
+    "totalShift": 48,
+    "insertedRows": 0,
+    "deletedRows": 48,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 9.6,
+        "unaligned": 11.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2128,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-rachael-petersen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 21,
+    "totalShift": 48,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 48px total — −48px at y=1046 (bound 21px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/rachael-petersen"
+  }
+}

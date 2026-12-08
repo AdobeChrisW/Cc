@@ -1,0 +1,1465 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics detect",
+  "writtenAt": "2026-12-07T13:58:20.938Z",
+  "settleMs": 5000,
+  "width": 1440,
+  "urls": [
+   "https://www.cliffordchance.com/home.html",
+   "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+   "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+  ],
+  "reachSource": "stardust/current/pages"
+ },
+ "pages": {
+  "/home.html": {
+   "url": "https://www.cliffordchance.com/home.html",
+   "status": 200,
+   "host": "www.cliffordchance.com",
+   "title": "Clifford Chance | Global Law Firm",
+   "forms": [
+    {
+     "name": "form_search",
+     "action": "https://www.cliffordchance.com/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search_nav",
+     "action": "https://www.cliffordchance.com/people_and_places/people.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query_nav"
+     ],
+     "hidden": [
+      "_charset",
+      "isfhp"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search",
+     "action": "https://www.cliffordchance.com/search-2019.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "select:contenttype",
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form19",
+     "action": "https://www.cliffordchance.com/home.html",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 3,
+     "signature": [
+      "text:username",
+      "password:password",
+      "checkbox:remember"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "alertdialog",
+     "heading": "Privacy Preference Center",
+     "textLen": 2753,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 3
+   },
+   "locale": {
+    "lang": "en-GB",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "digitalData": [
+     "page",
+     "site",
+     "pageTag",
+     "userData",
+     "eventData"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8",
+     "9",
+     "10",
+     "11",
+     "12",
+     "13",
+     "14",
+     "15",
+     "16",
+     "push"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "google_tag_manager",
+    "YT",
+    "Vimeo"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 15,
+   "inlineFetch": false,
+   "mainText": 2859,
+   "domAddedAfterLoad": 11,
+   "hosts": {
+    "www.cliffordchance.com": 58,
+    "rum.hlx.page": 1,
+    "cdn.fonts.net": 2,
+    "global.oktacdn.com": 1,
+    "assets.adobedtm.com": 7,
+    "siteimproveanalytics.com": 1,
+    "snap.licdn.com": 1,
+    "www.googletagmanager.com": 2,
+    "cdn-ukwest.onetrust.com": 10,
+    "px.ads.linkedin.com": 5,
+    "10168.global.siteimproveanalytics.io": 1,
+    "www.linkedin.com": 2,
+    "www.google-analytics.com": 5,
+    "stats.g.doubleclick.net": 1,
+    "dpm.demdex.net": 2,
+    "cliffordchance.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "smetrics.cliffordchance.com": 1,
+    "cliffordchance.tt.omtrdc.net": 1,
+    "cliffordchance-privacy.my.onetrust.com": 1
+   },
+   "thirdPartyHosts": [
+    "rum.hlx.page",
+    "cdn.fonts.net",
+    "global.oktacdn.com",
+    "assets.adobedtm.com",
+    "siteimproveanalytics.com",
+    "snap.licdn.com",
+    "www.googletagmanager.com",
+    "cdn-ukwest.onetrust.com",
+    "px.ads.linkedin.com",
+    "10168.global.siteimproveanalytics.io",
+    "www.linkedin.com",
+    "www.google-analytics.com",
+    "stats.g.doubleclick.net",
+    "dpm.demdex.net",
+    "cliffordchance.demdex.net",
+    "cm.everesttech.net",
+    "cliffordchance.tt.omtrdc.net",
+    "cliffordchance-privacy.my.onetrust.com"
+   ],
+   "scripts": [
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquery-mobile.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquery191.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jqueryuitouchpunch.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquerycookies.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/hoverintent.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jqueryui.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/respond.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquerycolor.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/nav.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/analyticsdata.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-home.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-prefs.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/article.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cbg.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/people.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/findpeople.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/article.js",
+    "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/vimeo.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-okta.js",
+    "https://global.oktacdn.com/okta-signin-widget/7.45.3/js/okta-sign-in.min.js",
+    "https://www.cliffordchance.com/etc.clientlibs/cc/components/textandlink/clientlib.min.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtube.js",
+    "https://assets.adobedtm.com/launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js",
+    "https://siteimproveanalytics.com/js/siteanalyze_10168.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtubesupport.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://www.googletagmanager.com/gtm.js?id=GTM-5XF9ZL",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC5fba6df890554cbd938a743b3c29a5f9-source.min.js",
+    "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/OtAutoBlock.js",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/otSDKStub.js",
+    "https://www.googletagmanager.com/gtag/js?id=G-0V3MM1V552&cx=c&gtm=4e6c21",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC311f7434a2ee468bbf5381180bb41044-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC733b3aada6d0409894674578dd04be79-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC120a6cc4d6d3459c949501c2d612a428-source.min.js",
+    "https://www.google-analytics.com/analytics.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cliffordchance.com",
+     "path": "/cc/ipidentifier",
+     "query": [
+      "cb"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://www.cliffordchance.com/cc/ipidentifier"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c2",
+    "POST www.google-analytics.com/g/collect",
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283",
+    "POST px.ads.linkedin.com/wa/",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+    "POST www.google-analytics.com/j/collect",
+    "GET dpm.demdex.net/id",
+    "POST cliffordchance.tt.omtrdc.net/rest/v1/delivery",
+    "POST cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts"
+   ],
+   "postBodies": [
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-0V3MM1V552&gtm=45je6c21v897923546za20ozb71241137zd71241137xf1&_p=1796651901736&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAEAC&cid=1888186613.1796651902&",
+     "body": ""
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA2WQQWvcMBCF/4qZs5WV17Ys6xZCsxj2ULpLLqWUkTSKRWTZsbSEkua/F++GXnJ8MO978947LN4mUD9b0XNZ/SohmdUv+YnW5OcIquKc85aXkP1EoKquF6Kter6vpSjBzhP6CApM8M7NqzUjRkN3Zp6ghMsaQMGY85LUbvf1ZDfOE92NeQpQwhvp5DOd/HPE8INeL5TyYEFB34pOIhKjvpesIafZXlYtq7mTTljTaNdBCQs+03FGe/XoFnXVCM0MCsOafVux3jjNeM0FNZqkFBJK8Om8YkwBM1lQDkOiEoJ/xFsybOLgMeabmHwyoN5hSfqUMRMo1nxslKOPL2SHeL8s/zHbP2efA4GCh8/qxcO1e/G3OIRZYyiO+FY8+nUba6QJ"
+    },
+    {
+     "url": "https://cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6ImExOWFjOTNiLTVhNzgtNGI3NC1hM2VjLTZkZWE5ZDkwN2NmOCIsInByb2Nlc3NWZXJzaW9uIjozOCwiaWF0IjoiMjAyMS0wMi0xMlQxNToxMzozMS42NDMiLCJtb2MiOiJDT09LSUUiLCJwb2xpY3lfdXJpIjoiY2xpZmZvcmRjaGFuY2UuY29tIiwic3ViIjoiQ29va2llIFVuaXF1ZSBJZCIsImlzcyI6bnVsbCwidGVuYW50SWQiOiI0Zjc5M2VjOC02MDRkLTQyZDEtYjRmNi1mZGEyNWJmMjYzZTkiLCJkZXNjcmlwdGlv"
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA4VTTVPbMBD9K5k9W2AnsSG+hUxhmDJ0pqRcGA4reROryJIrrUkZyn/vyE75CJQcV7vv7Xu7q0dodRWgvMmLWXqc3SYQlNctX5MP2lkoszRN0zxNgHVDUGZHs6LIs1k6meV5ApVrUFsoQRm9WjlfqRqtogPlGkig8wZKqJnbUB4evi85rF1DBzU3BhLYkAya6UqvLZrv9KujwOcVlDDNJkqtZlNRZUdSFJmsRF4USsxQjqe0ytPJGCGBFtd04bDqMTJHmU0LKRQWSkzHeSZmaiVFOkkLmko6Pi6OIQEdlh5tMMhUQblCEygBo09x6AwxONNoeQgaHRSUj9AGecXIBKWYPkWWC23vqDq387Z9pol6lpoNQQmLrfXRovc++jM6M06i"
+    },
+    {
+     "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=243522373&t=pageview&_s=1&dl=https%3A%2F%2Fwww.cliffordchance.com%2Fhome.html&ul=en-us&dt=Clifford%20Chance%20%7C%20Global%20Law%20Firm&sr=1440",
+     "body": ""
+    },
+    {
+     "url": "https://cliffordchance.tt.omtrdc.net/rest/v1/delivery?client=cliffordchance&sessionId=4ac6d6e29c7e425594941a0759af03d2&version=2.11.4",
+     "body": "{\"requestId\":\"8ce0b4272a1d4de5af879c07fb8d92d4\",\"context\":{\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"clientHints\":{\"mobile\":false,\"platform\":\"Linux\",\"browserUAWithMajorVersion\":\"\\\"Chromium\\\";v=\\\"159\\\", \\\"Not/A)Brand\\\";v=\\\"8\\\"\"},\"timeOffsetInMinutes\":0,\"channel\":\"web\",\"screen\":{\"width\":1440,\"height\":900,\"orientation\":\"landsc"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-0V3MM1V552&gtm=45je6c21v897923546z871241137za20gzb71241137zd71241137xf1&_p=1796651901736&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAEQC&cid=1888186613.1",
+     "body": "en=scroll_10&_et=776\r\nen=scroll_25&_et=3"
+    },
+    {
+     "url": "https://www.google-analytics.com/g/collect?v=2&tid=G-0V3MM1V552&gtm=45je6c21v897923546z871241137za20gzb71241137zd71241137xf1&_p=1796651901736&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=AAAAAEQC&cid=1888186613.1",
+     "body": "en=scroll_50&_et=6069\r\nen=scroll_75&_et=113\r\nen=scroll_90&_et=4"
+    }
+   ],
+   "textAtLoad": 2859,
+   "mainEmptyAtLoad": false
+  },
+  "/people_and_places/people/lawyers.html": {
+   "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+   "status": 200,
+   "host": "www.cliffordchance.com",
+   "title": "People",
+   "forms": [
+    {
+     "name": "form_search",
+     "action": "https://www.cliffordchance.com/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search_nav",
+     "action": "https://www.cliffordchance.com/people_and_places/people.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query_nav"
+     ],
+     "hidden": [
+      "_charset",
+      "isfhp"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search",
+     "action": "https://www.cliffordchance.com/search-2019.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "select:contenttype",
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "peoplesearchform",
+     "action": "https://www.cliffordchance.com/people_and_places/people.html",
+     "method": "get",
+     "role": "",
+     "inChrome": false,
+     "fields": 5,
+     "signature": [
+      "text:fname",
+      "text:lname",
+      "select:tags",
+      "select:office",
+      "image:"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": true
+    },
+    {
+     "name": "form19",
+     "action": "https://www.cliffordchance.com/people_and_places/people.html",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 3,
+     "signature": [
+      "text:username",
+      "password:password",
+      "checkbox:remember"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "alertdialog",
+     "heading": "Privacy Preference Center",
+     "textLen": 2753,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 0
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "digitalData": [
+     "page",
+     "site",
+     "pageTag",
+     "userData",
+     "eventData"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "YT",
+    "Vimeo"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 14,
+   "inlineFetch": false,
+   "mainText": 87,
+   "domAddedAfterLoad": 11,
+   "hosts": {
+    "www.cliffordchance.com": 84,
+    "rum.hlx.page": 1,
+    "assets.adobedtm.com": 7,
+    "global.oktacdn.com": 1,
+    "cdn.fonts.net": 2,
+    "siteimproveanalytics.com": 1,
+    "cdn-ukwest.onetrust.com": 10,
+    "snap.licdn.com": 1,
+    "px.ads.linkedin.com": 4,
+    "10168.global.siteimproveanalytics.io": 1,
+    "www.linkedin.com": 1,
+    "www.google-analytics.com": 2,
+    "dpm.demdex.net": 2,
+    "cliffordchance.demdex.net": 1,
+    "cliffordchance.tt.omtrdc.net": 1,
+    "cm.everesttech.net": 1,
+    "smetrics.cliffordchance.com": 1,
+    "cliffordchance-privacy.my.onetrust.com": 1
+   },
+   "thirdPartyHosts": [
+    "rum.hlx.page",
+    "assets.adobedtm.com",
+    "global.oktacdn.com",
+    "cdn.fonts.net",
+    "siteimproveanalytics.com",
+    "cdn-ukwest.onetrust.com",
+    "snap.licdn.com",
+    "px.ads.linkedin.com",
+    "10168.global.siteimproveanalytics.io",
+    "www.linkedin.com",
+    "www.google-analytics.com",
+    "dpm.demdex.net",
+    "cliffordchance.demdex.net",
+    "cliffordchance.tt.omtrdc.net",
+    "cm.everesttech.net",
+    "cliffordchance-privacy.my.onetrust.com"
+   ],
+   "scripts": [
+    "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+    "https://assets.adobedtm.com/launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js",
+    "https://global.oktacdn.com/okta-signin-widget/7.45.3/js/okta-sign-in.min.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/nav.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/home.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/people.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-prefs.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/article.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/findpeople.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquerycolor.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquerycookies.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-home.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/hoverintent.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/respond.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/vimeo.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquery-mobile.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquery191.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/easing.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-okta.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/nav.js",
+    "https://www.cliffordchance.com/etc.clientlibs/cc/components/peopledirectory/clientlibs.min.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jQuerySwipe.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/article.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js",
+    "https://siteimproveanalytics.com/js/siteanalyze_10168.js",
+    "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/OtAutoBlock.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC5fba6df890554cbd938a743b3c29a5f9-source.min.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtube.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtubesupport.js",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/otSDKStub.js",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/otBannerSdk.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC311f7434a2ee468bbf5381180bb41044-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC733b3aada6d0409894674578dd04be79-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC120a6cc4d6d3459c949501c2d612a428-source.min.js",
+    "https://www.google-analytics.com/analytics.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cliffordchance.com",
+     "path": "/cc/ipidentifier",
+     "query": [
+      "cb"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://www.cliffordchance.com/cc/ipidentifier"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c2",
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+    "POST px.ads.linkedin.com/wa/",
+    "POST www.google-analytics.com/j/collect",
+    "GET dpm.demdex.net/id",
+    "POST cliffordchance.tt.omtrdc.net/rest/v1/delivery",
+    "POST cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts"
+   ],
+   "postBodies": [
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA2WQQW/cIBCF/8ucIWtsgzG3HNLIUg5Rd5VLVa0GGGdRMSaGVVVF+e/VOlEvPb7Rmzfvm3fIwRcwP6QaGy1+MihuC7m+0FbCmsCIpmka2TCoYSEwYhiVkmIUvewVA78uGBIYcDHM87p5d8Hk6M6tCzC4bhEMXGrNxRwO/1sOmdYc6YzJn3NER+VrcnepSwQGv8mWUOkYXhPG7/R2pVInDwZa67u+c4J3o7Z8cPPMSamGt/2o/TxoiZaAQcZXelrR7zuzUK0gFBx11/J+6BTXTas4jlLJuUNnRwsMQjltmErESh7MjLEQgxi+4edluInHgKl+iiUUB+YdcrHHipXA8P7jlvIU0i/yU7rP+V/Mrc8p1Ehg4HknBQYXWsCka4wMyg56"
+    },
+    {
+     "url": "https://cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6ImExOWFjOTNiLTVhNzgtNGI3NC1hM2VjLTZkZWE5ZDkwN2NmOCIsInByb2Nlc3NWZXJzaW9uIjozOCwiaWF0IjoiMjAyMS0wMi0xMlQxNToxMzozMS42NDMiLCJtb2MiOiJDT09LSUUiLCJwb2xpY3lfdXJpIjoiY2xpZmZvcmRjaGFuY2UuY29tIiwic3ViIjoiQ29va2llIFVuaXF1ZSBJZCIsImlzcyI6bnVsbCwidGVuYW50SWQiOiI0Zjc5M2VjOC02MDRkLTQyZDEtYjRmNi1mZGEyNWJmMjYzZTkiLCJkZXNjcmlwdGlv"
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA4VT227bMAz9lYLPVmvl4iR+S4N1CFZ0w5L1pSgKWmZiLbLkSXS7oei/D7K7XtKueSTFc3gOSd1Do8sA+dU4m6VTeZ1AUF43fEk+aGchl2mapuM0AdY1QS4nsywby5nMpBwkULoatYUclNGbjfOlqtAqOlauhgRabyCHirkJ+cnJ25KThlxj6AZtedMYVBQeM8cV1wYSuKMiaKaV3lo03+lXS4GXJeQgZylNs81GyHKixGyIqZhk2UxIKYvJeJjKkZxAAg1u6dxh2WE2MhtIQilwOhyI0WSYiWk6yATOxtl4M0RVzApIQIe1RxsMMpWQb9AESsDoM+w7Qww+a7TcB7UOCvJ7aEKxYmSCXIweIsu5tjsql3beNE80Uc9asyHI4Vvn"
+    },
+    {
+     "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=1288247663&t=pageview&_s=1&dl=https%3A%2F%2Fwww.cliffordchance.com%2Fpeople_and_places%2Fpeople.html&ul=en-us&dt=People&sr=1440x900&vp=1440x900",
+     "body": ""
+    },
+    {
+     "url": "https://cliffordchance.tt.omtrdc.net/rest/v1/delivery?client=cliffordchance&sessionId=6178a9c93ea14b0abf4e57d3d2cf3527&version=2.11.4",
+     "body": "{\"requestId\":\"66ceb238b0a54fa0a702d99676c8cf74\",\"context\":{\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"clientHints\":{\"mobile\":false,\"platform\":\"Linux\",\"browserUAWithMajorVersion\":\"\\\"Chromium\\\";v=\\\"159\\\", \\\"Not/A)Brand\\\";v=\\\"8\\\"\"},\"timeOffsetInMinutes\":0,\"channel\":\"web\",\"screen\":{\"width\":1440,\"height\":900,\"orientation\":\"landsc"
+    }
+   ],
+   "textAtLoad": 0,
+   "mainEmptyAtLoad": false
+  },
+  "/people_and_places/people/lawyers/ae/ahmed-shafiek.html": {
+   "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+   "status": 200,
+   "host": "www.cliffordchance.com",
+   "title": "Ahmed Shafiek",
+   "forms": [
+    {
+     "name": "form_search",
+     "action": "https://www.cliffordchance.com/search.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search_nav",
+     "action": "https://www.cliffordchance.com/people_and_places/people.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 1,
+     "signature": [
+      "text:query_nav"
+     ],
+     "hidden": [
+      "_charset",
+      "isfhp"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form_filter_search",
+     "action": "https://www.cliffordchance.com/search-2019.html",
+     "method": "get",
+     "role": "",
+     "inChrome": true,
+     "fields": 2,
+     "signature": [
+      "select:contenttype",
+      "text:query"
+     ],
+     "hidden": [
+      "_charset_"
+     ],
+     "tokens": [],
+     "search": true,
+     "inlineHandler": false
+    },
+    {
+     "name": "form19",
+     "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+     "method": "post",
+     "role": "",
+     "inChrome": false,
+     "fields": 3,
+     "signature": [
+      "text:username",
+      "password:password",
+      "checkbox:remember"
+     ],
+     "hidden": [],
+     "tokens": [],
+     "search": false,
+     "inlineHandler": false
+    }
+   ],
+   "controlGroups": [],
+   "triggers": [
+    {
+     "text": "Filter Icon",
+     "href": null,
+     "marker": "aria-haspopup",
+     "inChrome": true,
+     "titleOnTrigger": null,
+     "target": {
+      "role": "button",
+      "heading": "",
+      "textLen": 11,
+      "hasForm": false,
+      "hasIframe": false,
+      "hasVideo": false
+     }
+    }
+   ],
+   "dialogs": [
+    {
+     "role": "alertdialog",
+     "heading": "Privacy Preference Center",
+     "textLen": 2753,
+     "hasForm": true,
+     "hasIframe": true,
+     "hasVideo": false
+    }
+   ],
+   "dialogCount": 1,
+   "media": [
+    {
+     "tag": "iframe",
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "account": null,
+     "player": null,
+     "videoId": null,
+     "inDialog": false
+    }
+   ],
+   "iframes": [
+    {
+     "src": null,
+     "title": "onetrust-text-resize",
+     "w": 0,
+     "h": 0
+    },
+    {
+     "src": "https://cliffordchance.demdex.net/dest5.html?d_nsid=0#https%3A%2F%2Fwww.cliffordchance.com",
+     "title": "Adobe ID Syncing iFrame",
+     "w": 0,
+     "h": 0
+    }
+   ],
+   "mounts": [],
+   "auth": [],
+   "commerce": {
+    "cart": false,
+    "prices": 2
+   },
+   "locale": {
+    "lang": "en",
+    "hreflang": [],
+    "switcher": []
+   },
+   "cms": {
+    "digitalData": [
+     "page",
+     "site",
+     "pageTag",
+     "userData",
+     "eventData"
+    ],
+    "dataLayer": [
+     "0",
+     "1",
+     "2",
+     "3",
+     "4",
+     "5",
+     "6",
+     "7",
+     "8"
+    ]
+   },
+   "framework": null,
+   "globals": [
+    "adobe",
+    "_satellite",
+    "OneTrust",
+    "Optanon",
+    "YT",
+    "Vimeo"
+   ],
+   "clientRendered": [],
+   "listingCandidates": [],
+   "inlineScripts": 15,
+   "inlineFetch": false,
+   "mainText": 87,
+   "domAddedAfterLoad": 17,
+   "hosts": {
+    "www.cliffordchance.com": 47,
+    "rum.hlx.page": 1,
+    "assets.adobedtm.com": 7,
+    "global.oktacdn.com": 1,
+    "cdn.fonts.net": 2,
+    "siteimproveanalytics.com": 1,
+    "snap.licdn.com": 1,
+    "cdn-ukwest.onetrust.com": 10,
+    "10168.global.siteimproveanalytics.io": 1,
+    "px.ads.linkedin.com": 4,
+    "www.linkedin.com": 1,
+    "www.google-analytics.com": 2,
+    "dpm.demdex.net": 2,
+    "cliffordchance.demdex.net": 1,
+    "cm.everesttech.net": 1,
+    "cliffordchance.tt.omtrdc.net": 1,
+    "smetrics.cliffordchance.com": 1,
+    "cliffordchance-privacy.my.onetrust.com": 1
+   },
+   "thirdPartyHosts": [
+    "rum.hlx.page",
+    "assets.adobedtm.com",
+    "global.oktacdn.com",
+    "cdn.fonts.net",
+    "siteimproveanalytics.com",
+    "snap.licdn.com",
+    "cdn-ukwest.onetrust.com",
+    "10168.global.siteimproveanalytics.io",
+    "px.ads.linkedin.com",
+    "www.linkedin.com",
+    "www.google-analytics.com",
+    "dpm.demdex.net",
+    "cliffordchance.demdex.net",
+    "cm.everesttech.net",
+    "cliffordchance.tt.omtrdc.net",
+    "cliffordchance-privacy.my.onetrust.com"
+   ],
+   "scripts": [
+    "https://rum.hlx.page/.rum/@adobe/helix-rum-js@%5E2/dist/rum-standalone.js",
+    "https://assets.adobedtm.com/launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js",
+    "https://global.oktacdn.com/okta-signin-widget/7.45.3/js/okta-sign-in.min.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/nav.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquery191.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/home.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/easing.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/people.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/hoverintent.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/vimeo.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/findpeople.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/nav.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquerycolor.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/respond.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/jquerycookies.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-home.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/article.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-okta.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/cp-prefs.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/article.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jQuerySwipe.js",
+    "https://www.cliffordchance.com/etc/designs/cc2014/jquery/jquery-mobile.js",
+    "https://siteimproveanalytics.com/js/siteanalyze_10168.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement.min.js",
+    "https://assets.adobedtm.com/extensions/EPb56e12d7054b4acea984e91c910051cc/AppMeasurement_Module_ActivityMap.min.js",
+    "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC5fba6df890554cbd938a743b3c29a5f9-source.min.js",
+    "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/OtAutoBlock.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtube.js",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/otSDKStub.js",
+    "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/otBannerSdk.js",
+    "https://www.cliffordchance.com/etc/designs/cc/jquery/youtubesupport.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC311f7434a2ee468bbf5381180bb41044-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC733b3aada6d0409894674578dd04be79-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC120a6cc4d6d3459c949501c2d612a428-source.min.js",
+    "https://www.google-analytics.com/analytics.js"
+   ],
+   "firstPartyApi": [
+    {
+     "method": "GET",
+     "host": "www.cliffordchance.com",
+     "path": "/content/cliffordchance/search-2019/search-2019-results.html",
+     "query": [
+      "_charset_",
+      "c",
+      "date",
+      "exact",
+      "facets",
+      "options",
+      "page",
+      "pageitems",
+      "path",
+      "query",
+      "sort"
+     ],
+     "status": 301,
+     "contentType": "text/html",
+     "example": "https://www.cliffordchance.com/content/cliffordchance/search-2019/search-2019-results.html"
+    },
+    {
+     "method": "GET",
+     "host": "www.cliffordchance.com",
+     "path": "/cc/ipidentifier",
+     "query": [
+      "cb"
+     ],
+     "status": 200,
+     "contentType": "",
+     "example": "https://www.cliffordchance.com/cc/ipidentifier"
+    },
+    {
+     "method": "GET",
+     "host": "www.cliffordchance.com",
+     "path": "/search-2019/search-2019-results.html",
+     "query": [
+      "_charset_",
+      "c",
+      "date",
+      "exact",
+      "facets",
+      "options",
+      "page",
+      "pageitems",
+      "path",
+      "query",
+      "sort"
+     ],
+     "status": 200,
+     "contentType": "text/html",
+     "example": "https://www.cliffordchance.com/search-2019/search-2019-results.html"
+    }
+   ],
+   "thirdPartyXhr": [
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c2",
+    "GET cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+    "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+    "POST px.ads.linkedin.com/wa/",
+    "POST www.google-analytics.com/j/collect",
+    "GET dpm.demdex.net/id",
+    "POST cliffordchance.tt.omtrdc.net/rest/v1/delivery",
+    "POST cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts"
+   ],
+   "postBodies": [
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA2WQzWrkMBCEX2XpsxVLtuUf3eaQDYYcQmbIZVmGttSKRWRZa2kIIeTdF8+Eveyxm6rq+voTojMJ1C/ZDrwXvwtIenMxv9CW3BpACc45l7yA7BYCJbqhbaUYKtnzpgCzLugCKNDeWbtuRs8YNN3pdYECLpsHBXPOMamy/F9SRlqjpzMGc44eNaXvTenx/YO2VCKVOC9kWJrROnq7m/PioYB3mpLLdHSvAf0z/blQyqMBBbbnU9XZimkhG2YHoVnfYs860fGpr9pGaoICIr7S44rm6ulQ2MG0E5M1ctZ0wrCJU81QUNVjJe0gdo9Lpw1D8pjJgLLoExXg3U+8XYZ9eHAY8m1YXNKgPiGm6ZgxEyjWfO0pjy68kRnDIcZ/MXufk8ue"
+    },
+    {
+     "url": "https://cliffordchance-privacy.my.onetrust.com/request/v1/consentreceipts",
+     "body": "{\"requestInformation\":\"eyJhbGciOiJSUzUxMiJ9.eyJvdEp3dFZlcnNpb24iOjEsInByb2Nlc3NJZCI6ImExOWFjOTNiLTVhNzgtNGI3NC1hM2VjLTZkZWE5ZDkwN2NmOCIsInByb2Nlc3NWZXJzaW9uIjozOCwiaWF0IjoiMjAyMS0wMi0xMlQxNToxMzozMS42NDMiLCJtb2MiOiJDT09LSUUiLCJwb2xpY3lfdXJpIjoiY2xpZmZvcmRjaGFuY2UuY29tIiwic3ViIjoiQ29va2llIFVuaXF1ZSBJZCIsImlzcyI6bnVsbCwidGVuYW50SWQiOiI0Zjc5M2VjOC02MDRkLTQyZDEtYjRmNi1mZGEyNWJmMjYzZTkiLCJkZXNjcmlwdGlv"
+    },
+    {
+     "url": "https://px.ads.linkedin.com/wa/?medium=fetch&fmt=g",
+     "body": "H4sIAAAAAAAAA4VTXW/bMAz8KwWfrcZOGqfxWxqsQ7GiA5asL0VR0BIda5ElT6KbFUX++6C460faNY+keMc7knqEVqsAxc04n6an2W0CQXrd8jX5oJ2FIkvTNB2nCbBuCIpsMs3zcTYdTrJ8lIByDWoLBUijq8p5JWu0ko6layCBzhsooGZuQzEYvC8ZtORaQ3do1V1rUFJ4ygwMbh7IhwHSAOuGlAg1VprWxzU3BhLYUBk000KvLJof9LujwBcKCshH6bQayRNRjfNSyGGVCVnmKIY5Tmg8ncpJPoQEWlzRpUO1w0wwq6YqL8V4hKk4mWRKlCmNBGY0PMXhuJpmBAnosPRog0EmBUWFJlACRp9j3xli8FWj5T5odJBQPEIbygUjExTiZBtZLrVd"
+    },
+    {
+     "url": "https://www.google-analytics.com/j/collect?v=1&_v=j102&a=2118884909&t=pageview&_s=1&dl=https%3A%2F%2Fwww.cliffordchance.com%2Fpeople_and_places%2Fpeople%2Flawyers%2Fae%2Fahmed-shafiek.html&ul=en-us&dt",
+     "body": ""
+    },
+    {
+     "url": "https://cliffordchance.tt.omtrdc.net/rest/v1/delivery?client=cliffordchance&sessionId=e2f7722e01fd460cbc335331c7a9d5e4&version=2.11.4",
+     "body": "{\"requestId\":\"388b360c89224bf8b3e56d55b6ffb5d6\",\"context\":{\"userAgent\":\"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36\",\"clientHints\":{\"mobile\":false,\"platform\":\"Linux\",\"browserUAWithMajorVersion\":\"\\\"Chromium\\\";v=\\\"159\\\", \\\"Not/A)Brand\\\";v=\\\"8\\\"\"},\"timeOffsetInMinutes\":0,\"channel\":\"web\",\"screen\":{\"width\":1440,\"height\":900,\"orientation\":\"landsc"
+    }
+   ],
+   "textAtLoad": 0,
+   "mainEmptyAtLoad": false
+  }
+ },
+ "findings": [
+  {
+   "id": "a-unknown-third-party-host-px-ads-linkedin-com",
+   "class": "A",
+   "feature": "unknown third-party host px.ads.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "px.ads.linkedin.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "a-experimentation-adobe-target",
+   "class": "A",
+   "feature": "experimentation: Adobe Target",
+   "role": "experimentation: Adobe Target",
+   "hint": "inspect",
+   "evidence": [
+    "cliffordchance.tt.omtrdc.net"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-digitaldata",
+   "class": "A",
+   "feature": "CMS / app settings object digitalData",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "a-cms-app-settings-object-datalayer",
+   "class": "A",
+   "feature": "CMS / app settings object dataLayer",
+   "hint": "settings",
+   "evidence": [],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "f-form-form19-origin-home-html-3-fields",
+   "class": "F",
+   "feature": "form \"form19\" → origin /home.html (3 fields)",
+   "signature": [
+    "text:username",
+    "password:password",
+    "checkbox:remember"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:username,password:password,checkbox:remember"
+   ],
+   "pages": [
+    "/home.html"
+   ]
+  },
+  {
+   "id": "f-form-peoplesearchform-origin-people-and-places-people-html",
+   "class": "F",
+   "feature": "form \"peoplesearchform\" → origin /people_and_places/people.html (5 fields)",
+   "signature": [
+    "text:fname",
+    "text:lname",
+    "select:tags",
+    "select:office",
+    "image:"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:fname,text:lname,select:tags,select:office,image:",
+    "_charset_"
+   ],
+   "pages": [
+    "/people_and_places/people/lawyers.html"
+   ]
+  },
+  {
+   "id": "f-form-form19-origin-people-and-places-people-html-3-fields",
+   "class": "F",
+   "feature": "form \"form19\" → origin /people_and_places/people.html (3 fields)",
+   "signature": [
+    "text:username",
+    "password:password",
+    "checkbox:remember"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:username,password:password,checkbox:remember"
+   ],
+   "pages": [
+    "/people_and_places/people/lawyers.html"
+   ]
+  },
+  {
+   "id": "f-form-form19-origin-people-and-places-people-lawyers-ae-ahm",
+   "class": "F",
+   "feature": "form \"form19\" → origin /people_and_places/people/lawyers/ae/ahmed-shafiek.html (3 fields)",
+   "signature": [
+    "text:username",
+    "password:password",
+    "checkbox:remember"
+   ],
+   "hint": "forms",
+   "evidence": [
+    "text:username,password:password,checkbox:remember"
+   ],
+   "pages": [
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "m-modal-trigger-aria-haspopup-chrome-only-button-content",
+   "class": "M",
+   "feature": "modal trigger aria-haspopup (chrome only) → button:content",
+   "hint": "chrome-interaction",
+   "evidence": [
+    "Filter Icon"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 3,
+    "of": 100
+   }
+  },
+  {
+   "id": "s-site-search-form-search-html",
+   "class": "S",
+   "feature": "site search form → /search.html",
+   "hint": "search",
+   "evidence": [
+    "text:query"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 100
+   }
+  },
+  {
+   "id": "s-site-search-form-people-and-places-people-html",
+   "class": "S",
+   "feature": "site search form → /people_and_places/people.html",
+   "hint": "search",
+   "evidence": [
+    "text:query_nav"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 100
+   }
+  },
+  {
+   "id": "s-site-search-form-search-2019-html",
+   "class": "S",
+   "feature": "site search form → /search-2019.html",
+   "hint": "search",
+   "evidence": [
+    "select:contenttype,text:query"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 0,
+    "of": 100
+   }
+  },
+  {
+   "id": "s-first-party-api-get-content-cliffordchance-search-2019-sea",
+   "class": "S",
+   "feature": "first-party API GET /content/cliffordchance/search-2019/search-2019-results.html",
+   "api": {
+    "method": "GET",
+    "path": "/content/cliffordchance/search-2019/search-2019-results.html"
+   },
+   "hint": "search",
+   "evidence": [
+    "GET /content/cliffordchance/search-2019/search-2019-results.html?_charset_,c,date,exact,facets,options,page,pageitems,path,query,sort → 301"
+   ],
+   "pages": [
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 54,
+    "of": 100
+   }
+  },
+  {
+   "id": "s-first-party-api-get-search-2019-search-2019-results-html",
+   "class": "S",
+   "feature": "first-party API GET /search-2019/search-2019-results.html",
+   "api": {
+    "method": "GET",
+    "path": "/search-2019/search-2019-results.html"
+   },
+   "hint": "search",
+   "evidence": [
+    "GET /search-2019/search-2019-results.html?_charset_,c,date,exact,facets,options,page,pageitems,path,query,sort → 200"
+   ],
+   "pages": [
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ],
+   "reach": {
+    "pages": 108,
+    "of": 100
+   }
+  },
+  {
+   "id": "t-unknown-third-party-host-rum-hlx-page",
+   "class": "T",
+   "feature": "unknown third-party host rum.hlx.page",
+   "hint": "inspect",
+   "evidence": [
+    "rum.hlx.page"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-global-oktacdn-com",
+   "class": "T",
+   "feature": "unknown third-party host global.oktacdn.com",
+   "hint": "inspect",
+   "evidence": [
+    "global.oktacdn.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-tag-manager-adobe-launch",
+   "class": "T",
+   "feature": "tag manager: Adobe Launch",
+   "role": "tag manager: Adobe Launch",
+   "hint": "tags",
+   "evidence": [
+    "assets.adobedtm.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-siteimproveanalytics-com",
+   "class": "T",
+   "feature": "unknown third-party host siteimproveanalytics.com",
+   "hint": "inspect",
+   "evidence": [
+    "siteimproveanalytics.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-marketing-ad-retargeting-pixel",
+   "class": "T",
+   "feature": "marketing: ad / retargeting pixel",
+   "role": "marketing: ad / retargeting pixel",
+   "hint": "tags",
+   "evidence": [
+    "snap.licdn.com",
+    "stats.g.doubleclick.net",
+    "cm.everesttech.net"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-consent-onetrust",
+   "class": "T",
+   "feature": "consent: OneTrust",
+   "role": "consent: OneTrust",
+   "hint": "tags",
+   "evidence": [
+    "cdn-ukwest.onetrust.com",
+    "cliffordchance-privacy.my.onetrust.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-10168-global-siteimproveanalytics",
+   "class": "T",
+   "feature": "unknown third-party host 10168.global.siteimproveanalytics.io",
+   "hint": "inspect",
+   "evidence": [
+    "10168.global.siteimproveanalytics.io"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-unknown-third-party-host-www-linkedin-com",
+   "class": "T",
+   "feature": "unknown third-party host www.linkedin.com",
+   "hint": "inspect",
+   "evidence": [
+    "www.linkedin.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-analytics-google-analytics-ads",
+   "class": "T",
+   "feature": "analytics: Google Analytics / Ads",
+   "role": "analytics: Google Analytics / Ads",
+   "hint": "tags",
+   "evidence": [
+    "www.google-analytics.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID",
+   "role": "analytics: Adobe Analytics / Experience Cloud ID",
+   "hint": "tags",
+   "evidence": [
+    "dpm.demdex.net",
+    "cliffordchance.demdex.net"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-analytics-adobe-analytics-experience-cloud-id-first-party-",
+   "class": "T",
+   "feature": "analytics: Adobe Analytics / Experience Cloud ID (first-party subdomain — needs a CNAME on the new host)",
+   "hint": "tags",
+   "evidence": [
+    "smetrics.cliffordchance.com"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  },
+  {
+   "id": "t-tag-manager-google-tag-manager",
+   "class": "T",
+   "feature": "tag manager: Google Tag Manager",
+   "role": "tag manager: Google Tag Manager",
+   "hint": "tags",
+   "evidence": [
+    "www.googletagmanager.com"
+   ],
+   "pages": [
+    "/home.html"
+   ]
+  },
+  {
+   "id": "v-iframe-without-src-runtime-injected-embed",
+   "class": "V",
+   "feature": "iframe without src (runtime-injected embed)",
+   "hint": "embed-runtime",
+   "evidence": [
+    "onetrust-text-resize"
+   ],
+   "pages": [
+    "/home.html",
+    "/people_and_places/people/lawyers.html",
+    "/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+   ]
+  }
+ ],
+ "reach": {
+  "pagesWithEvidence": 100,
+  "of": 100,
+  "endpoints": {
+   "GET www.cliffordchance.com/cc/ipidentifier": 100,
+   "GET cdn-ukwest.onetrust.com/consent/{uuid}/{uuid}.json": 100,
+   "GET cdn-ukwest.onetrust.com/consent/{uuid}/{uuid}/en.json": 100,
+   "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json": 100,
+   "POST px.ads.linkedin.com/wa/": 100,
+   "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css": 100,
+   "GET cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json": 100,
+   "POST www.google-analytics.com/g/collect": 1,
+   "GET www.cliffordchance.com/content/cliffordchance/search-2019/search-2019-results.html": 54,
+   "GET www.cliffordchance.com/search-2019/search-2019-results.html": 54
+  },
+  "searchFormPages": 0,
+  "formPages": 100,
+  "triggerPages": {
+   "aria-haspopup": 3
+  }
+ }
+}

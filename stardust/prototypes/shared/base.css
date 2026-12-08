@@ -1,0 +1,92 @@
+/* Clifford Chance replica — shared base layer (tokens, fonts, reset, page column).
+   Values lifted from the source stylesheets (/etc/designs/cc/css/style.css :root, html/body)
+   and the measured source-spec at 1440 / 360. Imported by every archetype prototype. */
+
+/* Proprietary brand face, self-hosted as captured (register R-01, licensing deferred). */
+@font-face {
+  font-family: 'CliffordChanceVariableVF';
+  src: url('../assets/fonts/CliffordChanceVariableVF.woff2') format('woff2');
+  font-display: block;
+}
+@font-face {
+  font-family: 'CliffordChanceVariableVFItalic';
+  src: url('../assets/fonts/CliffordChanceVariable-ItalicVF.woff2') format('woff2');
+  font-display: block;
+}
+
+:root {
+  --font-brand: 'CliffordChanceVariableVF', 'Liberation Sans', Arimo, sans-serif;
+  --font-brand-italic: 'CliffordChanceVariableVFItalic', 'Liberation Sans', Arimo, sans-serif;
+  --fs-h1: 2.75rem;      /* 44px */
+  --fs-h2: 2rem;         /* 32px */
+  --fs-h3: 1.5rem;       /* 24px */
+  --fs-b1: 1rem;         /* 16px */
+  --fs-b2: 0.8125rem;    /* 13px */
+  --fw-normal: 400;
+  --fw-light: 500;
+  --lh-l: 1.5;
+  --lh-m: 1.3;
+  --lh-s: 1.2;
+  --c-black: rgba(4, 1, 0, 1);
+  --c-white: #fff;
+  --c-grey1: rgba(4, 1, 0, 0.7);
+  --c-gray2: #666666;
+  --c-gray3: rgba(4, 1, 0, 0.1);
+  --c-gray4: rgba(4, 1, 0, 0.05);
+  --c-body: #807f83;
+  --c-canvas: #dcdcdc;
+  --c-blue1: rgba(68, 83, 244, 1);       /* advantageBlue1 — buttons */
+  --c-blue-std: rgba(64, 83, 252, 1);    /* advantageBlue-standard — links, active dot */
+  --shell: 1300px;
+  --header-h: 175px;
+  --header-h-mobile: 96px;
+}
+
+*, *::before, *::after { margin: 0; padding: 0; }
+ul, ol { list-style: none; }
+a { text-decoration: none; color: inherit; }
+img, svg { border: 0; }
+button { font: inherit; background: none; border: 0; cursor: pointer; }
+
+html, body {
+  font-family: var(--font-brand);
+  color: var(--c-body);
+  font-size: 16px;
+  line-height: 16px;
+  font-weight: normal;
+  min-width: 320px;
+  position: relative;
+  -webkit-text-size-adjust: none;
+  /* grey canvas with the 1300px white page column (the source's white_bg.jpg, repeat-y) */
+  background: var(--c-canvas) url('../assets/img/white_bg.jpg') center top repeat-y;
+}
+body { padding-top: var(--header-h); }
+@media only screen and (max-width: 1000px) {
+  body { padding-top: var(--header-h-mobile); }
+}
+
+.page_container {
+  position: relative;
+  max-width: var(--shell);
+  width: 100%;
+  margin: 0 auto;
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px; height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* Shared pill button (hero + card CTAs) */
+.btn-pill {
+  display: inline-block;
+  border-radius: 50px;
+  background-color: var(--c-blue1);
+  color: var(--c-white);
+  font-size: var(--fs-b1);
+  text-align: center;
+}

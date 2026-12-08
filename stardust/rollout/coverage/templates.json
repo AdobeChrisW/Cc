@@ -1,0 +1,172 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T13:57:10.325Z",
+    "readArtifacts": [
+      "stardust/migrated",
+      "stardust/state.json"
+    ],
+    "stardustVersion": "0.0.0"
+  },
+  "generatedAt": "2026-12-07T20:39:50.228Z",
+  "templates": [
+    {
+      "id": "home-html",
+      "representativeSlug": "home-html",
+      "pages": [
+        "home-html"
+      ],
+      "pageCount": 1,
+      "blocks": [
+        "footer",
+        "header",
+        "hero-carousel",
+        "insight-cards",
+        "intro-statement"
+      ],
+      "delivery": {
+        "verified": 1,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "representativeSlug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": [
+        "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+        "people-and-places-people-lawyers-ae-adrian-low-html",
+        "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+        "people-and-places-people-lawyers-ae-aishah-bashir-html",
+        "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+        "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+        "people-and-places-people-lawyers-ae-belinda-brady-html",
+        "people-and-places-people-lawyers-ae-callum-gribbin-html",
+        "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+        "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+        "people-and-places-people-lawyers-ae-daniel-corban-html",
+        "people-and-places-people-lawyers-ae-emma-milne-html",
+        "people-and-places-people-lawyers-ae-gareth-dray-html",
+        "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+        "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+        "people-and-places-people-lawyers-ae-greg-jehle-html",
+        "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+        "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+        "people-and-places-people-lawyers-ae-inaamul-laher-html",
+        "people-and-places-people-lawyers-ae-james-dadford-html",
+        "people-and-places-people-lawyers-ae-jonathan-roux-html",
+        "people-and-places-people-lawyers-ae-josh-morrison-html",
+        "people-and-places-people-lawyers-ae-kimberly-ng-html",
+        "people-and-places-people-lawyers-ae-marius-fritz-html",
+        "people-and-places-people-lawyers-ae-marya-manna-html",
+        "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+        "people-and-places-people-lawyers-ae-matthew-judkins-html",
+        "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+        "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+        "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+        "people-and-places-people-lawyers-ae-nader-koudsi-html",
+        "people-and-places-people-lawyers-ae-nicholas-chan-html",
+        "people-and-places-people-lawyers-ae-nicole-buncher-html",
+        "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+        "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+        "people-and-places-people-lawyers-ae-paul-langley-html",
+        "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+        "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+        "people-and-places-people-lawyers-ae-rachael-petersen-html",
+        "people-and-places-people-lawyers-ae-saby-mahmud-html",
+        "people-and-places-people-lawyers-ae-sami-rahim-html",
+        "people-and-places-people-lawyers-ae-serena-chang-html",
+        "people-and-places-people-lawyers-ae-sher-khan-html",
+        "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+        "people-and-places-people-lawyers-ae-sophie-larsen-html",
+        "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+        "people-and-places-people-lawyers-ae-stephen-chance-html",
+        "people-and-places-people-lawyers-ae-suzanne-dand-html",
+        "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+        "people-and-places-people-lawyers-ae-terrence-moloney-html",
+        "people-and-places-people-lawyers-ae-tom-lloyd-html",
+        "people-and-places-people-lawyers-ae-tosin-murana-html",
+        "people-and-places-people-lawyers-ae-vany-attarian-html",
+        "people-and-places-people-lawyers-ae-victoria-st-amour-html"
+      ],
+      "pageCount": 54,
+      "blocks": [
+        "contact-details",
+        "footer",
+        "header",
+        "news-cards",
+        "profile-header"
+      ],
+      "delivery": {
+        "verified": 54,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    },
+    {
+      "id": "people-and-places-people-lawyers-html",
+      "representativeSlug": "people-and-places-people-lawyers-html",
+      "pages": [
+        "people-and-places-people-lawyers-ae-html",
+        "people-and-places-people-lawyers-au-html",
+        "people-and-places-people-lawyers-be-html",
+        "people-and-places-people-lawyers-br-html",
+        "people-and-places-people-lawyers-cn-html",
+        "people-and-places-people-lawyers-cz-html",
+        "people-and-places-people-lawyers-de-html",
+        "people-and-places-people-lawyers-es-html",
+        "people-and-places-people-lawyers-fr-html",
+        "people-and-places-people-lawyers-gb-html",
+        "people-and-places-people-lawyers-html",
+        "people-and-places-people-lawyers-it-html",
+        "people-and-places-people-lawyers-jp-html",
+        "people-and-places-people-lawyers-lu-html",
+        "people-and-places-people-lawyers-ma-html",
+        "people-and-places-people-lawyers-nl-html",
+        "people-and-places-people-lawyers-pl-html",
+        "people-and-places-people-lawyers-ro-html",
+        "people-and-places-people-lawyers-ru-html",
+        "people-and-places-people-lawyers-sa-html",
+        "people-and-places-people-lawyers-sg-html",
+        "people-and-places-people-lawyers-tr-html",
+        "people-and-places-people-lawyers-us-html",
+        "people-and-places-people-partners-ae-html",
+        "people-and-places-people-partners-au-html",
+        "people-and-places-people-partners-be-html",
+        "people-and-places-people-partners-br-html",
+        "people-and-places-people-partners-cn-html",
+        "people-and-places-people-partners-cz-html",
+        "people-and-places-people-partners-de-html",
+        "people-and-places-people-partners-es-html",
+        "people-and-places-people-partners-fr-html",
+        "people-and-places-people-partners-gb-html",
+        "people-and-places-people-partners-html",
+        "people-and-places-people-partners-it-html",
+        "people-and-places-people-partners-jp-html",
+        "people-and-places-people-partners-lu-html",
+        "people-and-places-people-partners-ma-html",
+        "people-and-places-people-partners-nl-html",
+        "people-and-places-people-partners-pl-html",
+        "people-and-places-people-partners-ro-html",
+        "people-and-places-people-partners-ru-html",
+        "people-and-places-people-partners-sg-html",
+        "people-and-places-people-partners-tr-html",
+        "people-and-places-people-partners-us-html"
+      ],
+      "pageCount": 45,
+      "blocks": [
+        "footer",
+        "header",
+        "people-finder"
+      ],
+      "delivery": {
+        "verified": 45,
+        "deployed": 0,
+        "contentPending": 0,
+        "pending": 0
+      }
+    }
+  ]
+}

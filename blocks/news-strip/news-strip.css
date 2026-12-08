@@ -1,0 +1,116 @@
+/* news-strip — home-only News strip (lifted from shared/chrome.css § .footer-news) */
+
+main .section.news-strip-container {
+  display: block;
+  position: relative;
+  background-color: var(--c-white);
+}
+
+/* section head: default content before the block (source .footer-news h2) */
+.news-strip-container .default-content-wrapper :is(h1, h2) {
+  display: block;
+  position: relative;
+  margin: 0;
+  padding: 50px 50px 10px 20px;
+  font-family: var(--font-brand);
+  font-size: var(--fs-h2);
+  line-height: 16px;
+  font-weight: 550;
+  color: #000;
+}
+
+:where(.news-strip-container .default-content-wrapper) h2 a:any-link {
+  font-weight: var(--fw-normal);
+  color: #000;
+}
+
+.news-strip-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  position: relative;
+  top: 30px;
+  left: 0;
+  width: 95%;
+  margin: 0;
+  padding: 20px 0 40px 20px;
+  overflow: hidden;
+  background-color: var(--c-white);
+  list-style: none;
+}
+
+.news-strip-list li {
+  position: relative;
+  overflow: hidden;
+}
+
+.news-strip-list p {
+  height: 100%;
+  margin: 0;
+}
+
+.news-strip-list a:any-link {
+  display: block;
+  position: relative;
+  height: auto;
+  box-sizing: content-box;
+  margin: 0 20px 20px 0;
+  padding: 20px 0 0;
+  border-top: 1px solid var(--c-black);
+  font-size: var(--fs-b1);
+  line-height: var(--lh-l);
+  color: var(--c-gray2);
+}
+
+
+
+.news-strip-list a:any-link strong {
+  display: block;
+  font-size: var(--fs-h3);
+  line-height: 130%;
+  font-weight: var(--fw-normal);
+  color: #000;
+}
+
+.news-strip-list a:any-link:hover strong {
+  color: var(--c-blue-std);
+  transition: 0.2s;
+}
+
+@media (width > 500px) {
+  .news-strip-container .default-content-wrapper :is(h1, h2) {
+    padding-left: 72px;
+  }
+
+  .news-strip-list {
+    top: -50px;
+    left: 30%;
+    width: 60%;
+    padding: 20px 0 90px 50px; /* 40px bottom + the 50px under the second row */
+  }
+
+  .news-strip-list a:any-link {
+    height: 100%;
+    box-sizing: border-box;
+    margin: 0 35px 20px 0;
+    padding: 0 0 20px;
+    border-top: 0;
+    border-bottom: 1px solid #000;
+  }
+}
+
+@media (width > 950px) {
+  .news-strip-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .news-strip-list li:nth-child(n+3) {
+    top: 40px;
+  }
+
+  .news-strip-list a:any-link {
+    margin: 0;
+    padding: 0 24px;
+    border-bottom: 0;
+    border-left: 1px solid #000;
+  }
+}

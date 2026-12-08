@@ -1,0 +1,11 @@
+{
+  "writtenBy": "gate.sh --gate-against-baseline",
+  "origin": "baseline",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+  "width": 360,
+  "at": "2026-12-07T13:24:21.055Z",
+  "originBaseline": {
+    "capturedAt": "2026-12-07T13:24:21.055Z",
+    "height": 3899
+  }
+}

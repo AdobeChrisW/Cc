@@ -1,0 +1,51 @@
+{
+  "round": "iter2-repixel",
+  "width": 360,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-360/diff-iter2-repixel.png",
+    "json": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-360/pixel-iter2-repixel.json",
+    "pct": 1.09,
+    "alignedPct": 0.27,
+    "alignedUsed": true,
+    "totalShift": 4,
+    "steps": [
+      {
+        "y": 2406,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2787,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3243,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3696,
+        "shift": -1,
+        "cumulative": 0
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-07T13:17:04.961Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {},
+  "structural": 0,
+  "nothingLost": 0,
+  "at": "2026-12-07T13:22:10.033Z"
+}

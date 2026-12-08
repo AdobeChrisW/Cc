@@ -1,0 +1,14 @@
+{
+  "profile-result-row": {
+    "origin": "#div_profile_news .ul_searchlist > li",
+    "build": ".profile-panel:not([hidden]) .results > .result",
+    "n": 2,
+    "required": true,
+    "pages": [
+      "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    ],
+    "templates": [
+      "profile"
+    ]
+  }
+}

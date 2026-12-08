@@ -1,0 +1,31 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-hero-carousel",
+  "title": "Candidate hero carousel",
+  "properties": [
+    {
+      "name": "slides",
+      "type": "list",
+      "required": true,
+      "of": [
+        {
+          "name": "item",
+          "type": "text"
+        }
+      ]
+    },
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "image",
+      "type": "image"
+    },
+    {
+      "name": "cta",
+      "type": "link"
+    }
+  ]
+}

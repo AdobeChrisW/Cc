@@ -1,0 +1,21 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-profile-header",
+  "title": "Candidate profile header",
+  "properties": [
+    {
+      "name": "name",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "role",
+      "type": "text",
+      "required": true
+    },
+    {
+      "name": "photo",
+      "type": "image"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2366,
+    "mode": "overlap"
+  },
+  "heightDelta": -14,
+  "differingPixels": 51894,
+  "pct": 1.52,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 7.48,
+  "textBoxes": 71,
+  "textPixels": 385878,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.3
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.1
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 3.2
+    },
+    {
+      "y0": 2000,
+      "y1": 2366,
+      "pct": 4.9
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.07,
+    "differingPixels": 36870,
+    "compared": {
+      "width": 1440,
+      "height": 2385,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1454,
+        "shift": -5,
+        "cumulative": -5
+      },
+      {
+        "y": 2022,
+        "shift": 19,
+        "cumulative": 14
+      }
+    ],
+    "maxOffset": 14,
+    "totalShift": 24,
+    "insertedRows": 19,
+    "deletedRows": 5,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.3,
+        "unaligned": 0.3
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 2000,
+        "y1": 2366,
+        "pct": 4.9,
+        "unaligned": 4.9
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-victoria-st-amour-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 24,
+    "totalShift": 24,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/victoria-st-amour"
+  }
+}

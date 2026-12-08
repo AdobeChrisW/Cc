@@ -1,0 +1,1084 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T11:04:11.783Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "people-and-places-people-lawyers-nl-html",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T11:04:11.783Z",
+  "finalUrl": "https://www.cliffordchance.com/people_and_places/people.html",
+  "title": "People",
+  "description": "Browse experts with relevant expertise.",
+  "og": {
+    "title": "Clifford Chance | People",
+    "description": "Browse experts with relevant expertise.",
+    "image": "https://www.cliffordchance.com/content/dam/cliffordchance/icons/ccogimage.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "People & places"
+    },
+    {
+      "tag": "h1",
+      "text": "Find a person"
+    },
+    {
+      "tag": "h2",
+      "text": "Log in"
+    }
+  ],
+  "body": [],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Skip to main content",
+      "href": "#startcontent"
+    },
+    {
+      "label": "People & places",
+      "href": "https://www.cliffordchance.com/people_and_places.html?_charset_=UTF-8&fname=&lname=&tags=all&tags=all&office=all&query=&x=0&y=0#partners"
+    },
+    {
+      "label": "Expertise",
+      "href": "https://www.cliffordchance.com/expertise.html"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.cliffordchance.com/insights.html"
+    },
+    {
+      "label": "Briefings",
+      "href": "https://www.cliffordchance.com/briefings.html"
+    },
+    {
+      "label": "Innovation",
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.cliffordchance.com/about_us.html"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.cliffordchance.com/careers.html"
+    },
+    {
+      "label": "Client Portal",
+      "href": "https://www.cliffordchance.com/client-portal.html"
+    },
+    {
+      "label": "Search",
+      "href": "#"
+    },
+    {
+      "label": "A",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=A"
+    },
+    {
+      "label": "B",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=B"
+    },
+    {
+      "label": "C",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=C"
+    },
+    {
+      "label": "D",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=D"
+    },
+    {
+      "label": "E",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=E"
+    },
+    {
+      "label": "F",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=F"
+    },
+    {
+      "label": "G",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=G"
+    },
+    {
+      "label": "H",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=H"
+    },
+    {
+      "label": "I",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=I"
+    },
+    {
+      "label": "J",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=J"
+    },
+    {
+      "label": "K",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=K"
+    },
+    {
+      "label": "L",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=L"
+    },
+    {
+      "label": "M",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=M"
+    },
+    {
+      "label": "N",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=N"
+    },
+    {
+      "label": "O",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=O"
+    },
+    {
+      "label": "P",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=P"
+    },
+    {
+      "label": "Q",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Q"
+    },
+    {
+      "label": "R",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=R"
+    },
+    {
+      "label": "S",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=S"
+    },
+    {
+      "label": "T",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=T"
+    },
+    {
+      "label": "U",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=U"
+    },
+    {
+      "label": "V",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=V"
+    },
+    {
+      "label": "W",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=W"
+    },
+    {
+      "label": "X",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=X"
+    },
+    {
+      "label": "Y",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Y"
+    },
+    {
+      "label": "Z",
+      "href": "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Z"
+    },
+    {
+      "label": "Partners (726)",
+      "href": "#/peopledirectory1"
+    },
+    {
+      "label": "Senior Lawyers and Consultants (430)",
+      "href": "#/peopledirectory2"
+    },
+    {
+      "label": "Associates and Executives (2214)",
+      "href": "#/peopledirectory3"
+    },
+    {
+      "label": "Business Management (100)",
+      "href": "#/peopledirectory4"
+    },
+    {
+      "label": "Previous page of lawyers",
+      "href": "?query...=&lawyersview=true&page=232"
+    },
+    {
+      "label": "1",
+      "href": "?query...=&lawyersview=true&page=1"
+    },
+    {
+      "label": "2",
+      "href": "?query...=&lawyersview=true&page=2"
+    },
+    {
+      "label": "Log in",
+      "href": "#"
+    },
+    {
+      "label": "Client Portal",
+      "href": "https://www.cliffordchance.com/client-portal.html"
+    },
+    {
+      "label": "Financial MarketsToolkit",
+      "href": "https://financialmarketstoolkit.cliffordchance.com"
+    },
+    {
+      "label": "Talking TechInsights",
+      "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.cliffordchance.com/insights/resources/blogs.html"
+    },
+    {
+      "label": "Clifford Chance Sign-in",
+      "href": "#"
+    },
+    {
+      "label": "Need help signing in?",
+      "href": "#"
+    },
+    {
+      "label": "Sign up",
+      "href": "#"
+    },
+    {
+      "label": "Sitemap",
+      "href": "https://www.cliffordchance.com/sitemap.html"
+    },
+    {
+      "label": "Accessibility",
+      "href": "https://www.cliffordchance.com/Legal_statements/accessibility.html"
+    },
+    {
+      "label": "Alumni Network",
+      "href": "https://www.cliffordchance.com/alumni_network.html"
+    },
+    {
+      "label": "Attorney advertising",
+      "href": "https://www.cliffordchance.com/Legal_statements/attorney-advertising.html"
+    },
+    {
+      "label": "Complaints",
+      "href": "https://www.cliffordchance.com/Legal_statements/complaints.html"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.cliffordchance.com/contact.html"
+    },
+    {
+      "label": "Illegal use of our name",
+      "href": "https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html"
+    },
+    {
+      "label": "Legal Statements",
+      "href": "https://www.cliffordchance.com/Legal_statements.html"
+    },
+    {
+      "label": "Modern Slavery Act",
+      "href": "https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html"
+    },
+    {
+      "label": "Privacy",
+      "href": "https://www.cliffordchance.com/Legal_statements/privacy_statement.html"
+    },
+    {
+      "label": "Subscribe",
+      "href": "https://www.cliffordchance.com/Legal_statements/subscribe.html"
+    },
+    {
+      "label": "Cookie policy",
+      "href": "https://www.cliffordchance.com/Legal_statements/cookie_details.html"
+    },
+    {
+      "label": "Cookies Settings",
+      "href": null
+    },
+    {
+      "label": "Reject All",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.cliffordchance.com/people_and_places/people.html#startcontent",
+    "https://www.cliffordchance.com/",
+    "https://www.cliffordchance.com/people_and_places.html?_charset_=UTF-8&fname=&lname=&tags=all&tags=all&office=all&query=&x=0&y=0#partners",
+    "https://www.cliffordchance.com/people_and_places/places.html",
+    "https://www.cliffordchance.com/people_and_places/places/africa.html",
+    "https://www.cliffordchance.com/people_and_places/places/americas.html",
+    "https://www.cliffordchance.com/people_and_places/places/asia_pacific.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe.html",
+    "https://www.cliffordchance.com/people_and_places/places/middle_east.html",
+    "https://www.cliffordchance.com/people_and_places/offices.html",
+    "https://www.cliffordchance.com/people_and_places/offices/abu_dhabi.html",
+    "https://www.cliffordchance.com/people_and_places/offices/amsterdam.html",
+    "https://www.cliffordchance.com/people_and_places/offices/barcelona.html",
+    "https://www.cliffordchance.com/people_and_places/offices/beijing.html",
+    "https://www.cliffordchance.com/people_and_places/offices/brussels.html",
+    "https://www.cliffordchance.com/people_and_places/offices/bucharest.html",
+    "https://www.cliffordchance.com/people_and_places/offices/casablanca.html",
+    "https://www.cliffordchance.com/people_and_places/offices/dubai.html",
+    "https://www.cliffordchance.com/people_and_places/offices/dusseldorf.html",
+    "https://www.cliffordchance.com/people_and_places/offices/frankfurt.html",
+    "https://www.cliffordchance.com/people_and_places/offices/hong_kong.html",
+    "https://www.cliffordchance.com/people_and_places/offices/houston.html",
+    "https://www.cliffordchance.com/people_and_places/offices/istanbul.html",
+    "https://www.cliffordchance.com/people_and_places/offices/london.html",
+    "https://www.cliffordchance.com/people_and_places/offices/luxembourg.html",
+    "https://www.cliffordchance.com/people_and_places/offices/madrid.html",
+    "https://www.cliffordchance.com/people_and_places/offices/milan.html",
+    "https://www.cliffordchance.com/people_and_places/offices/munich.html",
+    "https://www.cliffordchance.com/people_and_places/offices/newcastle.html",
+    "https://www.cliffordchance.com/people_and_places/offices/new_york.html",
+    "https://www.cliffordchance.com/people_and_places/offices/paris.html",
+    "https://www.cliffordchance.com/people_and_places/offices/perth.html",
+    "https://www.cliffordchance.com/people_and_places/offices/prague.html",
+    "https://www.cliffordchance.com/people_and_places/offices/riyadh.html",
+    "https://www.cliffordchance.com/people_and_places/offices/rome.html",
+    "https://www.cliffordchance.com/people_and_places/offices/sao_paulo.html",
+    "https://www.cliffordchance.com/people_and_places/offices/shanghai.html",
+    "https://www.cliffordchance.com/people_and_places/offices/singapore.html",
+    "https://www.cliffordchance.com/people_and_places/offices/sydney.html",
+    "https://www.cliffordchance.com/people_and_places/offices/tokyo.html",
+    "https://www.cliffordchance.com/people_and_places/offices/warsaw.html",
+    "https://www.cliffordchance.com/people_and_places/offices/washington.html",
+    "https://www.cliffordchance.com/expertise.html",
+    "https://www.cliffordchance.com/expertise/sectors.html",
+    "https://www.cliffordchance.com/expertise/sectors/banks.html",
+    "https://www.cliffordchance.com/expertise/sectors/consumer_goods_and_retail.html",
+    "https://www.cliffordchance.com/expertise/sectors/energy_and_resources.html",
+    "https://www.cliffordchance.com/expertise/sectors/entertainment-and-sports.html",
+    "https://www.cliffordchance.com/expertise/sectors/financial-services.html",
+    "https://www.cliffordchance.com/expertise/sectors/transport-and-logistics.html",
+    "https://www.cliffordchance.com/expertise/sectors/infrastructure.html",
+    "https://www.cliffordchance.com/expertise/sectors/insurance.html",
+    "https://www.cliffordchance.com/expertise/sectors/private_equity.html",
+    "https://www.cliffordchance.com/expertise/sectors/real_estate.html",
+    "https://www.cliffordchance.com/expertise/sectors/telecommunications_media_and_technology.html",
+    "https://www.cliffordchance.com/expertise/sectors/healthcare-and-life-sciences.html",
+    "https://www.cliffordchance.com/expertise/services.html",
+    "https://www.cliffordchance.com/expertise/services/antitrust.html",
+    "https://www.cliffordchance.com/expertise/services/capital-markets.html",
+    "https://www.cliffordchance.com/expertise/services/corporate.html",
+    "https://www.cliffordchance.com/expertise/services/data-centres.html",
+    "https://www.cliffordchance.com/expertise/services/energy-transition.html",
+    "https://www.cliffordchance.com/expertise/services/finance.html",
+    "https://www.cliffordchance.com/expertise/services/funds-and-asset-management.html",
+    "https://www.cliffordchance.com/expertise/services/intellectual-property.html",
+    "https://www.cliffordchance.com/expertise/services/litigation_dispute_resolution.html",
+    "https://www.cliffordchance.com/expertise/services/real-estate.html",
+    "https://www.cliffordchance.com/expertise/services/esg.html",
+    "https://www.cliffordchance.com/expertise/services/tax_pensions_employment_and_employee_benefits.html",
+    "https://www.cliffordchance.com/expertise/services/tech-group.html",
+    "https://www.cliffordchance.com/insights.html",
+    "https://www.cliffordchance.com/insights/resources.html",
+    "https://www.cliffordchance.com/insights/resources/apps.html",
+    "https://www.cliffordchance.com/insights/resources/blogs.html",
+    "https://www.cliffordchance.com/insights/resources/briefings.html",
+    "https://www.cliffordchance.com/insights/resources/events.html",
+    "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits.html",
+    "https://www.cliffordchance.com/insights/resources/podcast-library.html",
+    "https://www.cliffordchance.com/insights/resources/premium-services.html",
+    "https://www.cliffordchance.com/insights/blogs.html",
+    "https://www.cliffordchance.com/insights/blogs/antitrust-fdi-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/arbitration-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/construction-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/sustainability-esg-and-human-rights.html",
+    "https://www.cliffordchance.com/insights/blogs/group-litigation.html",
+    "https://www.cliffordchance.com/insights/blogs/healthcare-and-life-sciences-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/insurance-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/ip-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/regtalk-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/regulatory-investigations-financial-crime-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/responsible-business-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/talking-tech.html",
+    "https://www.cliffordchance.com/insights/thought_leadership.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/trends.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/across-the-board.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/ai-and-tech.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/cop.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/seminars-training-and-events.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/geopolitical-risk-and-trade.html",
+    "https://www.cliffordchance.com/briefings.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/blog-articles.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/case-study.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-value-pathways.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-2025.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/podcast.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/apps.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/document-automation-ccdraft.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/litigation-and-dispute-resolutions-toolkit.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/transaction-toolkit.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/continuous-improvement.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/data-science.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/delivery-centres.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-project-management.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-technology.html",
+    "https://www.cliffordchance.com/about_us.html",
+    "https://www.cliffordchance.com/about_us/media_centre.html",
+    "https://www.cliffordchance.com/about_us/media_centre/awards.html",
+    "https://www.cliffordchance.com/about_us/media_centre/news.html",
+    "https://www.cliffordchance.com/about_us/media_centre/global_media_contacts.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/disability.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/ethnic-diversity.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/faith.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/gender.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/lgbt.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/social-mobility.html",
+    "https://www.cliffordchance.com/about_us/responsible-business.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/professional-standards-ethics-risk.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/people-development-inclusion-wellbeing.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/community-and-pro-bono.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/environment.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/reports-data-and-insights.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/delivering-value-to-clients.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-code.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-story.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/stakeholder-engagement.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/risk-and-governance.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/policies.html",
+    "https://www.cliffordchance.com/careers.html",
+    "https://www.cliffordchance.com/careers/our-locations.html",
+    "https://www.cliffordchance.com/careers/our-locations/australia.html",
+    "https://www.cliffordchance.com/careers/our-locations/belgium.html",
+    "https://www.cliffordchance.com/careers/our-locations/brazil.html",
+    "https://www.cliffordchance.com/careers/our-locations/china.html",
+    "https://www.cliffordchance.com/careers/our-locations/czech-republic.html",
+    "https://www.cliffordchance.com/careers/our-locations/france.html",
+    "https://www.cliffordchance.com/careers/our-locations/germany.html",
+    "https://www.cliffordchance.com/careers/our-locations/hong-kong-sar.html",
+    "https://www.cliffordchance.com/careers/our-locations/italy.html",
+    "https://www.cliffordchance.com/careers/our-locations/japan.html",
+    "https://www.cliffordchance.com/careers/our-locations/london-graduates.html",
+    "https://www.cliffordchance.com/careers/our-locations/luxembourg.html",
+    "https://www.cliffordchance.com/careers/our-locations/morocco.html",
+    "https://www.cliffordchance.com/careers/our-locations/netherlands.html",
+    "https://www.cliffordchance.com/careers/our-locations/poland.html",
+    "https://www.cliffordchance.com/careers/our-locations/romania.html",
+    "https://www.cliffordchance.com/careers/our-locations/saudi-arabia.html",
+    "https://www.cliffordchance.com/careers/our-locations/singapore.html",
+    "https://www.cliffordchance.com/careers/our-locations/spain.html",
+    "https://www.cliffordchance.com/careers/our-locations/turkey.html",
+    "https://www.cliffordchance.com/careers/our-locations/uae.html",
+    "https://www.cliffordchance.com/careers/our-locations/uk.html",
+    "https://www.cliffordchance.com/careers/our-locations/usa.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance/how-we-support-you.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance/our-work.html",
+    "https://www.cliffordchance.com/client-portal.html",
+    "https://financialmarketstoolkit.cliffordchance.com/",
+    "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/perspectives-series.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/APAC-perspectives-series.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/on-demand.html",
+    "https://www.cliffordchance.com/client-portal/cbg.html",
+    "https://www.cliffordchance.com/client-portal/cbg/cbfg.html",
+    "https://www.cliffordchance.com/client-portal/cbg/debt-restructurings-guide.html",
+    "https://www.cliffordchance.com/client-portal/alerters.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-finance.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-energy.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-c-m.html",
+    "https://www.cliffordchance.com/people_and_places/people.html#",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=A",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=B",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=C",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=D",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=E",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=F",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=G",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=H",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=I",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=J",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=K",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=L",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=M",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=N",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=O",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=P",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Q",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=R",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=S",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=T",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=U",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=V",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=W",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=X",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Y",
+    "https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Z",
+    "https://www.cliffordchance.com/people_and_places/people.html#/peopledirectory1",
+    "https://www.cliffordchance.com/people_and_places/people.html#/peopledirectory2",
+    "https://www.cliffordchance.com/people_and_places/people.html#/peopledirectory3",
+    "https://www.cliffordchance.com/people_and_places/people.html#/peopledirectory4",
+    "https://www.cliffordchance.com/people_and_places/people/partners/jp/yusuke_abe.html",
+    "https://www.cliffordchance.com/people_and_places/places/asia_pacific/japan.html",
+    "mailto:yusuke.abe@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/gb/robin_abraham.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe/united_kingdom.html",
+    "mailto:robin.abraham@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/sa/fahad-abuhimed.html",
+    "https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html",
+    "mailto:fahad.abuhimed@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/gb/julian_acratopulo.html",
+    "mailto:julian.acratopulo@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/it/charles_adams.html",
+    "https://www.cliffordchance.com/people_and_places/people/offices/milan.html",
+    "mailto:Astrella.Kaye@CliffordChance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/sa/aysh-chaudhry.html",
+    "mailto:aysh.chaudhry@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/gb/imogen_ainsworth.html",
+    "mailto:imogen.ainsworth@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/sa/abdullah-alajlan.html",
+    "mailto:abdullah.alajlan@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/sa/alwaleed-albazaie.html",
+    "mailto:alwaleed.albazaie@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/partners/sa/sultan-alfayez.html",
+    "mailto:sultan.alfayez@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=2",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=3",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=4",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=5",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=72",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&partnersview=true&page=73",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/be/wim-aerts.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe/belgium.html",
+    "mailto:wim.aerts@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/fr/adrien-albinet.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe/france.html",
+    "mailto:Adrien.Albinet@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/sa/haifa-aldamegh.html",
+    "mailto:haifa.aldamegh@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/sa/saad-aldileym.html",
+    "mailto:saad.aldileym@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/us/john-alexander.html",
+    "https://www.cliffordchance.com/people_and_places/places/americas/usa.html",
+    "mailto:john.alexander@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/sa/khaled-alkahtani.html",
+    "mailto:khaled.alkahtani@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/de/max-alles.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe/germany.html",
+    "mailto:max.alles@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/sa/ahmad-alsadhan.html",
+    "mailto:ahmad.alsadhan@ashcliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/de/steffen-amelung.html",
+    "mailto:steffen.amelung@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/de/harald-amer.html",
+    "mailto:harald.amer@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=2",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=3",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=4",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=5",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=42",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&counselsview=true&page=43",
+    "https://www.cliffordchance.com/people_and_places/counselsPageNumber%20==%20pages%20?%20%22#%22%20:%20pageQueryString%20+%20%22&%22%20+%20SearchConstants.PARAMETER_PAGE_NUMBER%20+%20%22=%22%20+%20(counselsPageNumber%20+%201)",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&lawyersview=true&page=232",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&lawyersview=true&page=1",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&lawyersview=true&page=2",
+    "https://www.cliffordchance.com/people_and_places/people/directors/david-adams.html",
+    "mailto:david.adams@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/business_professionals/sophie-allen.html",
+    "mailto:Sophie.Allen@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/media_contacts/maria_arnone.html",
+    "mailto:maria.arnone@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/directors/laurent-auquier.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe/luxembourg.html",
+    "mailto:laurent.auquier@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/business_professionals/dilan-ayyildiz.html",
+    "https://www.cliffordchance.com/people_and_places/places/middle_east/turkey.html",
+    "mailto:dilan.ayyildiz@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/business_professionals/brittany-b-c-freling.html",
+    "https://www.cliffordchance.com/people_and_places/people/offices/amsterdam.html",
+    "mailto:brittany.freling@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/business_professionals/bart-b-h-stuyfzand.html",
+    "mailto:bart.stuyfzand@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/directors/mohammed-bahelmi.html",
+    "mailto:mohammed.bahelmi@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/directors/julia-bainbridge.html",
+    "mailto:julia.bainbridge@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people/directors/helen-basil.html",
+    "mailto:helen.basil@cliffordchance.com",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=2",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=3",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=4",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=5",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=9",
+    "https://www.cliffordchance.com/people_and_places/people.html?query...=&othersview=true&page=10",
+    "https://www.cliffordchance.com/client-portal/help.html",
+    "https://www.cliffordchance.com/client-portal/forms/preference-form.html",
+    "https://www.cliffordchance.com/client-portal.html?bookmarks=true",
+    "https://www.cliffordchance.com/sitemap.html",
+    "https://www.cliffordchance.com/Legal_statements/accessibility.html",
+    "https://www.cliffordchance.com/alumni_network.html",
+    "https://www.cliffordchance.com/Legal_statements/attorney-advertising.html",
+    "https://www.cliffordchance.com/Legal_statements/complaints.html",
+    "https://www.cliffordchance.com/contact.html",
+    "https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html",
+    "https://www.cliffordchance.com/Legal_statements.html",
+    "https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html",
+    "https://www.cliffordchance.com/Legal_statements/privacy_statement.html",
+    "https://www.cliffordchance.com/Legal_statements/subscribe.html",
+    "https://www.linkedin.com/company/clifford-chance-llp",
+    "https://twitter.com/Clifford_Chance",
+    "https://www.instagram.com/cliffordchanceglobal/?hl=en",
+    "https://www.youtube.com/@cliffordchanceglobal",
+    "https://www.cliffordchance.com/people_and_places/places/asia_pacific/china/hong-kong-sar/wechat.html",
+    "https://www.facebook.com/CliffordChanceGrads",
+    "https://www.cliffordchance.com/Legal_statements/cookie_details.html",
+    "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "https://www.onetrust.com/products/cookie-consent/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+        "alt": "Clifford Chance",
+        "w": 2846,
+        "h": 345
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+        "alt": "Clifford Chance",
+        "w": 2846,
+        "h": 345
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/header/people-and-places-2520x680.jpg",
+        "alt": "People & places",
+        "w": 2520,
+        "h": 680
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/700000/785050-half.png/_jcr_content/renditions/original",
+        "alt": "Yusuke Abe",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/006217-half.png/_jcr_content/renditions/original",
+        "alt": "Robin Abraham",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628191-half.png/_jcr_content/renditions/original",
+        "alt": "Fahad Abuhimed",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/006591-half.png/_jcr_content/renditions/original",
+        "alt": "Julian Acratopulo",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/004776-half.png/_jcr_content/renditions/original",
+        "alt": "Charles Adams",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/920000/927976-half.png/_jcr_content/renditions/original",
+        "alt": "Aysh Ahmed Chaudhry",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/900000/909563-half.png/_jcr_content/renditions/original",
+        "alt": "Imogen Ainsworth",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628230-half.png/_jcr_content/renditions/original",
+        "alt": "Abdullah Alajlan",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628192-half.png/_jcr_content/renditions/original",
+        "alt": "Alwaleed Albazaie",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628264-half.png/_jcr_content/renditions/original",
+        "alt": "Sultan Alfayez",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/900000/907690-half.png/_jcr_content/renditions/original",
+        "alt": "Wim Aerts",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/624822-half.png/_jcr_content/renditions/original",
+        "alt": "Adrien Albinet",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628200-half.png/_jcr_content/renditions/original",
+        "alt": "Haifa AlDamegh",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628244-half.png/_jcr_content/renditions/original",
+        "alt": "Saad Aldileym",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/920000/922082-half.png/_jcr_content/renditions/original",
+        "alt": "John Alexander",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/631215-half.png/_jcr_content/renditions/original",
+        "alt": "Max Alles",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628265-half.png/_jcr_content/renditions/original",
+        "alt": "Ahmad AlSadhan",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/400000/496245-half.png/_jcr_content/renditions/original",
+        "alt": "Steffen Amelung",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/400000/496139-half.png/_jcr_content/renditions/original",
+        "alt": "Harald Amer",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/007117-half.png/_jcr_content/renditions/original",
+        "alt": "David Adams",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/625049-half.png/_jcr_content/renditions/original",
+        "alt": "Sophie Allen",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/632194-half.png/_jcr_content/renditions/original",
+        "alt": "Maria Arnone",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/910000/915777-half.png/_jcr_content/renditions/original",
+        "alt": "Laurent Auquier",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/627836-half.png/_jcr_content/renditions/original",
+        "alt": "Dilan Ayyildiz",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/627374-half.png/_jcr_content/renditions/original",
+        "alt": "Brittany B.C. Freling",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/627369-half.png/_jcr_content/renditions/original",
+        "alt": "Bart B.H. Stuyfzand",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/003264-half.png/_jcr_content/renditions/original",
+        "alt": "Julia Bainbridge",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628284-half.png/_jcr_content/renditions/original",
+        "alt": "Helen Basil",
+        "w": 1200,
+        "h": 1000
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+        "alt": "Clifford Chance",
+        "w": 2846,
+        "h": 345
+      },
+      {
+        "src": "https://cdn-ukwest.onetrust.com/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 35,
+    "cssBackgrounds": [
+      "https://www.cliffordchance.com/etc/designs/cc/images/white_bg.jpg"
+    ],
+    "modals": [
+      "Privacy Preference CenterWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer. More informationAllow All Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.Cookies Details‎Functional Cookies Functional Cookies These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.Cookies Details‎Performance Cookies Performance Cookies These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.Cookies Details‎Targeting Cookies Targeting Cookies These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.Cookies Details‎Back ButtonPerformance Cookies Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest Switch Label label Switch Label label Switch Label labelView CookiesNamecookie name Confirm My Choices"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--fontSizes-h1": "2.75rem",
+    "--fontSizes-h2": "2rem",
+    "--fontSizes-h3": "1.5rem",
+    "--fontSizes-h4": "1rem",
+    "--fontSizes-h5": "0.8125rem",
+    "--fontSizes-b1": "1rem",
+    "--fontSizes-b2": "0.8125rem",
+    "--fontSizes-label": "0.8125rem",
+    "--fontSizes-paragraph1": "1rem",
+    "--fontSizes-paragraph2": "0.8125rem",
+    "--fontFamilies-light": "'CliffordChanceVariableVF'",
+    "--fontFamilies-italic": "'CliffordChanceVariableVFItalic'",
+    "--fontWeights-normal": "400",
+    "--fontWeights-light": "500",
+    "--fontWeights-regular": "700",
+    "--lineHeights-l": "1.50",
+    "--lineHeights-m": "1.30",
+    "--lineHeights-s": "1.20",
+    "--borderWidths-hairline": "1px",
+    "--colors-black": "rgba(4, 1, 0, 1)",
+    "--colors-white": "rgba(255, 255, 255, 1)",
+    "--colors-grey1": "rgba(4, 1, 0, 0.7)",
+    "--colors-gray2": "#666666",
+    "--colors-gray3": "rgba(4, 1, 0, 0.1)",
+    "--colors-gray4": "rgba(4, 1, 0, 0.05)",
+    "--colors-blushPink": "rgba(250, 238, 240, 1)",
+    "--colors-advantageBlue1": "rgba(68, 83, 244, 1)",
+    "--colors-advantageBlue2": "rgba(91, 104, 245, 1)",
+    "--colors-advantageBlue-standard": "rgba(64, 83, 252, 1)",
+    "--colors-charredUmber": "rgba(49, 42, 34, 1)",
+    "--colors-racingGreen": "rgba(40, 56, 50, 1)",
+    "--colors-paleMint": "rgba(234, 247, 233, 1)",
+    "--colors-orange1": "rgba(249, 112, 18, 1)",
+    "--colors-red1": "rgba(217, 19, 8, 1)",
+    "--colors-green1": "rgba(0, 134, 83, 1)",
+    "--colors-orange2": "rgba(252, 126, 33, 1)",
+    "--colors-red2": "rgba(252, 52, 36, 1)",
+    "--colors-green2": "rgba(0, 194, 109, 1)",
+    "--colors-frostedBlue": "rgba(230, 238, 255, 1)",
+    "--colors-twilightBlue": "rgba(56, 44, 81, 1)",
+    "--spacing-frame18": "52.50000762939453rem",
+    "--letterSpacings-regular": "0em",
+    "--color": "#934D98"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 3,
+    "mainTextLen": 145,
+    "realImageCount": 33,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 1604
+    },
+    "duplicateOf": "people-and-places-people-lawyers-html"
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.cliffordchance.com",
+        "path": "/cc/ipidentifier",
+        "query": [
+          "cb"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": 41,
+        "hits": 2,
+        "example": "https://www.cliffordchance.com/cc/ipidentifier",
+        "sameSite": true
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c252.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283ea/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3007,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 12523,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "count": 5
+      },
+      {
+        "host": "cdn-ukwest.onetrust.com",
+        "count": 3
+      },
+      {
+        "host": "rum.hlx.page",
+        "count": 1
+      },
+      {
+        "host": "global.oktacdn.com",
+        "count": 1
+      },
+      {
+        "host": "siteimproveanalytics.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [],
+    "forms": [
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people.html",
+        "hasAction": true,
+        "method": "get",
+        "sameOrigin": true,
+        "fieldCount": 5,
+        "fieldNames": [
+          "fname",
+          "lname",
+          "tags",
+          "office"
+        ],
+        "search": false
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people.html",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 3,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 1,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 1,
+      "thirdPartyEndpoints": 6,
+      "thirdPartyScriptHosts": 6,
+      "inlineDataBlobs": 0,
+      "forms": 2,
+      "searchForms": 0,
+      "hydrated": false
+    }
+  },
+  "screenshot": "assets/screenshots/people-and-places-people-lawyers-nl-html.png",
+  "renderedHtml": "pages/people-and-places-people-lawyers-nl-html.html"
+}

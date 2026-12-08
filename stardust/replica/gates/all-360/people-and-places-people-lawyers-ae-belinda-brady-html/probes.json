@@ -1,0 +1,47 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T18:47:42.280Z",
+ "content": {
+  "error": "origin HTTP 404 at https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html — not a challenge marker, but not the page either; refusing to measure it"
+ },
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 54,
+   "controls": 27,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT COLLAPSED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show-search",
+    "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "text": "show search bar",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show-menu",
+    "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "text": "show nav bar",
+    "cutMin": 93,
+    "cutMax": 93
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

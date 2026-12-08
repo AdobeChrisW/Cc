@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-aishah-bashir-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-aishah-bashir-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1790,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 32186,
+  "pct": 1.25,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-aishah-bashir-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.4,
+  "textBoxes": 53,
+  "textPixels": 214793,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.5
+    },
+    {
+      "y0": 1500,
+      "y1": 1790,
+      "pct": 1.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.05,
+    "differingPixels": 27405,
+    "compared": {
+      "width": 1440,
+      "height": 1809,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1446,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.7,
+        "unaligned": 3.5
+      },
+      {
+        "y0": 1500,
+        "y1": 1790,
+        "pct": 0,
+        "unaligned": 1.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-aishah-bashir-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 18,
+    "totalShift": 19,
+    "pass": false
+  },
+  "reason": "offsets: 1 step(s), 19px total — +19px at y=1446 (bound 18px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/aishah-bashir"
+  }
+}

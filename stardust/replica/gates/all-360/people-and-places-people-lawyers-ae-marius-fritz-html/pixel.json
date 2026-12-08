@@ -1,0 +1,198 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-marius-fritz-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-marius-fritz-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4738,
+    "mode": "overlap"
+  },
+  "heightDelta": 150,
+  "differingPixels": 201473,
+  "pct": 11.81,
+  "threshold": 10,
+  "pass": false,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-marius-fritz-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 19.43,
+  "textBoxes": 111,
+  "textPixels": 444984,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 10.6
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 6.4
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 11.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 9.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 25.1
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 5.8
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 30.8
+    },
+    {
+      "y0": 4500,
+      "y1": 4738,
+      "pct": 2
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 3.34,
+    "differingPixels": 58825,
+    "compared": {
+      "width": 360,
+      "height": 4890,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 518,
+        "shift": -132,
+        "cumulative": -132
+      },
+      {
+        "y": 1902,
+        "shift": 1,
+        "cumulative": -131
+      },
+      {
+        "y": 2247,
+        "shift": -1,
+        "cumulative": -132
+      },
+      {
+        "y": 2655,
+        "shift": 1,
+        "cumulative": -131
+      },
+      {
+        "y": 2964,
+        "shift": -1,
+        "cumulative": -132
+      },
+      {
+        "y": 3653,
+        "shift": -17,
+        "cumulative": -149
+      },
+      {
+        "y": 4155,
+        "shift": -1,
+        "cumulative": -150
+      }
+    ],
+    "maxOffset": 150,
+    "totalShift": 154,
+    "insertedRows": 2,
+    "deletedRows": 152,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 26.4,
+        "unaligned": 10.6
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 6.4
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 11.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 9.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 25.1
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 4.4,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 30.8
+      },
+      {
+        "y0": 4500,
+        "y1": 4888,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-marius-fritz-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 49,
+    "totalShift": 154,
+    "pass": false
+  },
+  "reason": "offsets: 7 step(s), 154px total — −132px at y=518, +1px at y=1902, −1px at y=2247, +1px at y=2655, −1px at y=2964, −17px at y=3653, … 1 more (bound 49px)",
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/marius-fritz"
+  }
+}

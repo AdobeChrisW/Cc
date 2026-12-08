@@ -1,0 +1,760 @@
+{
+ "url": "https://assets.adobedtm.com/launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js",
+ "pages": 4,
+ "build": "buildInfo:{minified:!0,buildDate:\"2026-10-30T10:00:04Z\",turbineBuildDate:\"2026-06-04T21:23:22Z\",turbineVersion:\"29.1.0\"}",
+ "orgId": "E53C1C855B16A7F10A495E57@AdobeOrg",
+ "extensions": [
+  "Adobe Analytics",
+  "Adobe Target v2",
+  "Experience Cloud ID Service",
+  "Common Analytics Plugins",
+  "Core"
+ ],
+ "webSdk": null,
+ "target": {
+  "atjs": "adobe-target-v2",
+  "renderRules": [],
+  "prehiding": false
+ },
+ "dataElements": [
+  {
+   "name": "authStatus",
+   "type": "javascriptVariable",
+   "source": "digitalData.userData.authStatus",
+   "selectors": []
+  },
+  {
+   "name": "optInPreviousPermissions",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "cmp_query_param",
+   "type": "queryStringParameter",
+   "source": "cmp",
+   "selectors": []
+  },
+  {
+   "name": "languageOptions",
+   "type": "customCode",
+   "source": null,
+   "selectors": [
+    "ul.ul_language_tabs a.pageColour_bg"
+   ]
+  },
+  {
+   "name": "siteSection7",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection7",
+   "selectors": []
+  },
+  {
+   "name": "utm_source",
+   "type": "queryStringParameter",
+   "source": "utm_source",
+   "selectors": []
+  },
+  {
+   "name": "organizationId",
+   "type": "javascriptVariable",
+   "source": "digitalData.userData.organizationId",
+   "selectors": []
+  },
+  {
+   "name": "siteSection1",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection1",
+   "selectors": []
+  },
+  {
+   "name": "pageTags",
+   "type": "javascriptVariable",
+   "source": "digitalData.pageTag.tag",
+   "selectors": []
+  },
+  {
+   "name": "Audio Name",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "userType",
+   "type": "javascriptVariable",
+   "source": "digitalData.userData.userType",
+   "selectors": []
+  },
+  {
+   "name": "siteSection3",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection3",
+   "selectors": []
+  },
+  {
+   "name": "Onetrust Active Groups",
+   "type": "javascriptVariable",
+   "source": "OptanonActiveGroups",
+   "selectors": []
+  },
+  {
+   "name": "siteSection5",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection5",
+   "selectors": []
+  },
+  {
+   "name": "trimmedPageURL",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "globalMediaContact",
+   "type": "javascriptVariable",
+   "source": "digitalData.globalMediaContactData.globalMediaContactName",
+   "selectors": []
+  },
+  {
+   "name": "userLoginFormName",
+   "type": "javascriptVariable",
+   "source": "digitalData.loginInitData.loginForm",
+   "selectors": []
+  },
+  {
+   "name": "pathName",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "publicationId",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.publicationId",
+   "selectors": []
+  },
+  {
+   "name": "alerterId",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.alerterId",
+   "selectors": []
+  },
+  {
+   "name": "siteSection8",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection8",
+   "selectors": []
+  },
+  {
+   "name": "alerterTypeEnergy",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Podcast - listeningTime",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "siteSection2",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection2",
+   "selectors": []
+  },
+  {
+   "name": "errorType",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.pageType",
+   "selectors": []
+  },
+  {
+   "name": "userRegistrationFormStatus",
+   "type": "javascriptVariable",
+   "source": "digitalData.regData.registrationStatus",
+   "selectors": []
+  },
+  {
+   "name": "alerterTypeCnm",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "hostName",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "pageTitle",
+   "type": "pageInfo",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "targetEntityId",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "alerterTypeFinance",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "refererPageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "errorPageURL",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.errorPageURL",
+   "selectors": []
+  },
+  {
+   "name": "pageName",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "utm_content",
+   "type": "queryStringParameter",
+   "source": "utm_content",
+   "selectors": []
+  },
+  {
+   "name": "userLoginLinkDataId",
+   "type": "javascriptVariable",
+   "source": "digitalData.loginInitData.linkDataId",
+   "selectors": []
+  },
+  {
+   "name": "contactUsThankYouMsg",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "firstPartyCookieDomainPeriod",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "linkName",
+   "type": "javascriptVariable",
+   "source": "digitalData.eventData.linkDataId",
+   "selectors": []
+  },
+  {
+   "name": "utm_campaign",
+   "type": "queryStringParameter",
+   "source": "utm_campaign",
+   "selectors": []
+  },
+  {
+   "name": "userId",
+   "type": "javascriptVariable",
+   "source": "digitalData.userData.userId",
+   "selectors": []
+  },
+  {
+   "name": "userRegistrationFormName",
+   "type": "javascriptVariable",
+   "source": "digitalData.regInitData.registrationForm",
+   "selectors": []
+  },
+  {
+   "name": "nonce data",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "searchTracking",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "siteSection4",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection4",
+   "selectors": []
+  },
+  {
+   "name": "userRegisterLinkDataId",
+   "type": "javascriptVariable",
+   "source": "digitalData.regInitData.linkDataId",
+   "selectors": []
+  },
+  {
+   "name": "pageURL",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.pageURL",
+   "selectors": []
+  },
+  {
+   "name": "utm_medium",
+   "type": "queryStringParameter",
+   "source": "utm_medium",
+   "selectors": []
+  },
+  {
+   "name": "siteSection6",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection6",
+   "selectors": []
+  },
+  {
+   "name": "cookieDomainPeriod",
+   "type": "constant",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "Channel",
+   "type": "javascriptVariable",
+   "source": "digitalData.page.sitesection1",
+   "selectors": []
+  },
+  {
+   "name": "pageName Shortened",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "targetProperty",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  },
+  {
+   "name": "rsid",
+   "type": "customCode",
+   "source": null,
+   "selectors": []
+  }
+ ],
+ "rules": [
+  {
+   "id": "RL0ba150c288c74690884ff85620e0d81f",
+   "name": "Download Link",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [
+    "a[href]"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL0dcc0f2bcce34b0c9cf8a7c871e9284b",
+   "name": " Cookie Consent : Performance Cookies Allowed",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "variable"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC733b3aada6d0409894674578dd04be79-source.min.js",
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC120a6cc4d6d3459c949501c2d612a428-source.min.js"
+   ],
+   "consentGroups": [
+    "C0002"
+   ],
+   "loads": [
+    "siteimproveanalytics.com"
+   ],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL17ffdc82e89c4eadbda6d77e87c2090e",
+   "name": "Campaign query Parameter (CMP)",
+   "events": [
+    "pageBottom"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL1d4152d38c5b478b8a027bdf46341393",
+   "name": "Cookie Consent : Functional Cookies Blocked",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "variable"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [
+    "C0003"
+   ],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL37f9f76a23a34c548f5d201334c05834",
+   "name": "Podcast Audio Tracking - Complete",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC297db23bf9254a56bd045c0d54f1415b-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL52281bc6342645b68784cdbf2f00424d",
+   "name": "Internal Search Tracking - Late Library Recovery",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC77286344617342bfaca8c5fe8764958a-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5378f716deb4445db1075d0dc5656b18",
+   "name": "LinkClicks_ContactUs or Subscribe",
+   "events": [
+    "click"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [
+    "a"
+   ],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5a56469c21694bab8997589596f76f07",
+   "name": "Contact Form Submissions",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path",
+    "valueComparison"
+   ],
+   "paths": [
+    "/contact.html"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL5dee58e6c7d2472ebf2e29cddb48ebbe",
+   "name": "User Login Complete",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "valueComparison",
+    "cookie"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL75683269847248b19ff92e639188dfd6",
+   "name": "Language Options",
+   "events": [
+    "dataElementChange"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL84e8aa75b72c45a69b5c05bdcbd35f19",
+   "name": "Podcast Audio Tracking - Play",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8d7edad2413a4631a97948cf31f47fd1",
+   "name": "Podcast Audio Tracking - Pause",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC5a7122e5eb80452eadef3238e20fe0ab-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL8efde14adc35455cade452bcf09c21af",
+   "name": "User Login Initiate",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RL9e91b516c377421fb5e179f8bb5b439e",
+   "name": "Video Tracking",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLaaebf6c6d4f14d3daa04dabb9fbe69f0",
+   "name": "Cookie Consent : Remove Old Cookie Banner",
+   "events": [
+    "domReady"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC5fba6df890554cbd938a743b3c29a5f9-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLad0bdb6b39c14d2a8100317aa8cf4030",
+   "name": "Internal Search Tracking",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLb760c5b0a8f2481c8e52d399d1951dfa",
+   "name": "Cookie Consent : Adobe Opt-In",
+   "events": [
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [
+    "https://assets.adobedtm.com/fb4600fd20f6/cd1613352ab9/76ff5a2abfd5/RC311f7434a2ee468bbf5381180bb41044-source.min.js"
+   ],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLba2587a9dc4a4eb58e663745fc186903",
+   "name": "User Registration Complete",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLbc8d896f09d64727b6319f65e6f36fc0",
+   "name": "Link Clicks",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLcbf101d019704b8cb023afc45d20ae2c",
+   "name": "Adobe Target : Page Load",
+   "events": [
+    "directCall",
+    "customEvent"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLdf138edd22f940698fdd974cdfa4252d",
+   "name": "Cookie Consent : Cookie Banner",
+   "events": [
+    "libraryLoaded"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "path"
+   ],
+   "paths": [
+    "/content/"
+   ],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLe675d6a7348a44eb92119200113cfe9a",
+   "name": "User Registration Initiate",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [
+    "customCode"
+   ],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  },
+  {
+   "id": "RLf86f345eec3f4108b6805400e9a18f8d",
+   "name": "Page Load",
+   "events": [
+    "directCall"
+   ],
+   "pushEvents": [],
+   "conditions": [],
+   "paths": [],
+   "selectors": [],
+   "customCode": [],
+   "consentGroups": [],
+   "loads": [],
+   "otDomainScripts": []
+  }
+ ]
+}

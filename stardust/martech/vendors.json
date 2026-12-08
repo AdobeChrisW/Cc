@@ -1,0 +1,101 @@
+{
+ "pages": 4,
+ "vendors": [
+  {
+   "host": "rum.hlx.page",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": true
+  },
+  {
+   "host": "www.cliffordchance.com",
+   "pages": 4,
+   "firstParty": true,
+   "role": null,
+   "class": null,
+   "inCsp": true
+  },
+  {
+   "host": "global.oktacdn.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": true
+  },
+  {
+   "host": "assets.adobedtm.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": "tag manager: Adobe Launch",
+   "class": "T",
+   "inCsp": true
+  },
+  {
+   "host": "siteimproveanalytics.com",
+   "pages": 4,
+   "firstParty": false,
+   "role": null,
+   "class": null,
+   "inCsp": true
+  }
+ ],
+ "inline": {
+  "digitalData": 4,
+  "dataLayer": 2,
+  "_satellite": 4
+ },
+ "cspHosts": [
+  "rum.hlx.page",
+  "global.oktacdn.com",
+  "www.gstatic.com",
+  "www.google.com",
+  "www.youtube.com",
+  "snap.licdn.com",
+  "ok1static.oktacdn.com",
+  "www.googletagmanager.com",
+  "siteimproveanalytics.com",
+  "www.google-analytics.com",
+  "cdn-ukwest.onetrust.com",
+  "assets.adobedtm.com",
+  "*.google.com",
+  "smetrics.cliffordchance.com",
+  "global.oktacdn.com",
+  "cliffordchance-privacy.my.onetrust.com",
+  "cliffordchance-dev.oktapreview.com",
+  "cliffordchance.okta-emea.com",
+  "api.ipstack.com",
+  "px.ads.linkedin.com",
+  "www.google-analytics.com",
+  "stats.g.doubleclick.net",
+  "cdn-ukwest.onetrust.com",
+  "*.omtrdc.net",
+  "*.demdex.net",
+  "smetrics.cliffordchance.com",
+  "www.googletagmanager.com",
+  "10168.global.siteimproveanalytics.io",
+  "www.google.co.in",
+  "www.linkedin.com",
+  "dev.day.com",
+  "px.ads.linkedin.com",
+  "partnerprimer.cliffordchance.com",
+  "financialmarketstoolkit.cliffordchance.com",
+  "www.cliffordchance.com",
+  "www.cliffordchance.com",
+  "cdn-ukwest.onetrust.com",
+  "*.everesttech.net",
+  "*.demdex.net",
+  "*.omtrdc.net",
+  "cdn.fonts.net",
+  "cdn.fonts.net",
+  "cdn.yoshki.com",
+  "cliffordchance.eu.qualtrics.com",
+  "www.youtube.com",
+  "www.google.com",
+  "www.youtube-nocookie.com",
+  "td.doubleclick.net",
+  "*.demdex.net"
+ ]
+}

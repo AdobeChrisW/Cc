@@ -1,0 +1,88 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "hero-carousel",
+  "title": "Hero carousel",
+  "anatomy": [
+    {
+      "part": "layout",
+      "selector": "main .section.hero-carousel-container",
+      "description": "Black 1300px band (min 420px) holding the 647px viewport and the overlay title"
+    },
+    {
+      "part": "track",
+      "selector": ".hero-carousel-track",
+      "description": "Flex row of slides; moved by left: -100% per slide"
+    },
+    {
+      "part": "slide",
+      "selector": ".hero-carousel-slide",
+      "repeats": true,
+      "description": "647px slide: cover photo centred at 1300px, 80% left-to-right black scrim"
+    },
+    {
+      "part": "media",
+      "selector": ".hero-carousel-media",
+      "repeats": true
+    },
+    {
+      "part": "text",
+      "selector": ".hero-carousel-text",
+      "repeats": true,
+      "description": "Bottom-left copy box: 44px white headline, 16px lede, blue pill CTA"
+    },
+    {
+      "part": "dots",
+      "selector": ".hero-carousel-dots",
+      "description": "Frosted pill pager; the selected dot grows 8 to 40px over 7.5s (progress)"
+    },
+    {
+      "part": "title",
+      "selector": ".hero-carousel-container .default-content-wrapper",
+      "description": "Overlay h2 ('Clifford Chance') authored as default content after the block"
+    }
+  ],
+  "properties": [
+    {
+      "name": "slides",
+      "type": "list",
+      "required": true,
+      "part": "slide",
+      "description": "One row per slide; auto-advances every 7.5s",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true,
+          "description": "Row cell 1: picture"
+        },
+        {
+          "name": "headline",
+          "type": "text",
+          "required": true,
+          "description": "Row cell 2: h2"
+        },
+        {
+          "name": "lede",
+          "type": "text",
+          "description": "Row cell 2: optional paragraph"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "Row cell 2: <strong><a> paragraph"
+        }
+      ]
+    },
+    {
+      "name": "title",
+      "type": "text",
+      "part": "title",
+      "description": "Default-content h2 after the block in the same section"
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "/people-and-places/people/lawyers": {
+    "status": "live",
+    "attempts": 1,
+    "ts": "2026-12-07T14:33:53.696Z",
+    "put": 201,
+    "preview": 200,
+    "live": 200,
+    "verify": "ok"
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "contact-details",
+  "title": "Contact details",
+  "anatomy": [
+    {
+      "part": "card",
+      "selector": ".contact-card",
+      "description": "Frosted-blue rounded card in the 390px aside"
+    },
+    {
+      "part": "heading",
+      "selector": ".contact-details-heading"
+    },
+    {
+      "part": "list",
+      "selector": ".contact-details-list",
+      "description": "Contact items with an icon per kind"
+    },
+    {
+      "part": "item",
+      "selector": ".contact-details-list li",
+      "repeats": true
+    },
+    {
+      "part": "section",
+      "selector": ".contact-details-section",
+      "repeats": true,
+      "description": "Further aside card (careers / awards / bodies): same frosted-blue box, icon heading, list"
+    },
+    {
+      "part": "section-heading",
+      "selector": ".contact-details-section-heading",
+      "repeats": true,
+      "description": "Kind icon (svg, decorative) + h2"
+    },
+    {
+      "part": "section-list",
+      "selector": ".contact-details-section-list",
+      "repeats": true,
+      "description": "Careers: blue dot bullets; bodies: plain, nested allowed; awards: one citation at a time"
+    },
+    {
+      "part": "pager",
+      "selector": ".contact-details-dots",
+      "description": "Awards dot pager (more than one citation; no autoplay)"
+    },
+    {
+      "part": "label",
+      "selector": ".contact-card-label",
+      "description": "Label of a labelled item (Sector); value links follow, comma-separated"
+    }
+  ],
+  "properties": [
+    {
+      "name": "heading",
+      "type": "text",
+      "required": true,
+      "part": "heading",
+      "description": "h2 'Contact details'"
+    },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "Bulleted list: office link, phone, mailto link, languages, LinkedIn link, labelled line (Sector + links) — kind read from content",
+      "of": [
+        {
+          "name": "item",
+          "type": "richtext",
+          "description": "Office link, phone, mailto link or languages line"
+        }
+      ]
+    },
+    {
+      "name": "sections",
+      "type": "list",
+      "part": "section",
+      "description": "One more row per aside card: h2 (Career & qualifications | Awards and citations | Professional bodies) + a bulleted list (bold source line = strong)",
+      "of": [
+        {
+          "name": "section",
+          "type": "richtext",
+          "description": "h2 + list"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

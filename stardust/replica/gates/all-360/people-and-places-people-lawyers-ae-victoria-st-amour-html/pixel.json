@@ -1,0 +1,156 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-victoria-st-amour-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-victoria-st-amour-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3915,
+    "mode": "overlap"
+  },
+  "heightDelta": -13,
+  "differingPixels": 42351,
+  "pct": 3,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-victoria-st-amour-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 8.61,
+  "textBoxes": 84,
+  "textPixels": 353489,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0.5
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 9.3
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 5.8
+    },
+    {
+      "y0": 3500,
+      "y1": 3915,
+      "pct": 2.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.72,
+    "differingPixels": 10267,
+    "compared": {
+      "width": 360,
+      "height": 3934,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1916,
+        "shift": -5,
+        "cumulative": -5
+      },
+      {
+        "y": 2731,
+        "shift": 19,
+        "cumulative": 14
+      },
+      {
+        "y": 2950,
+        "shift": -1,
+        "cumulative": 13
+      }
+    ],
+    "maxOffset": 14,
+    "totalShift": 25,
+    "insertedRows": 19,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 1,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 9.3
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 3.9,
+        "unaligned": 5.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 5.8
+      },
+      {
+        "y0": 3500,
+        "y1": 3915,
+        "pct": 0,
+        "unaligned": 2.3
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-victoria-st-amour-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 39,
+    "totalShift": 25,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/victoria-st-amour"
+  }
+}

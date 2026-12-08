@@ -1,0 +1,2718 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:47:41.509Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html",
+  "at": "2026-12-07T18:47:41.411Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3894,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "kimberly ng",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "kimberly ng"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li > a.section_publicationsandinsights",
+    "x": 172,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 20,
+    "y": 718,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises on apollo's further investment in aldar, region's larges",
+    "href": "/news/news/2026/02/clifford-chance-advises-on-apollo-s-further-investment-in-aldar-region-largest-ever-corporate-hybrid-private-placement.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises on apollo's further investment in aldar, region's largest ever corporate hybrid private placemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1158,
+    "w": 78,
+    "h": 20,
+    "text": "3 March 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1225,
+    "w": 320,
+    "h": 396,
+    "text": "clifford chance advises aldar on the completion of an aed 10 billion retail asse",
+    "href": "/news/news/2026/02/clifford-chance-advises-aldar-on-the-completion-of-an-aed-10-billion-retail-assets-joint-venture-with-mubadala-and-the-establishment-of-a-strategic-partnership-with-mubadala-with-respect-to-masdar-city.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1225,
+    "w": 320,
+    "h": 300,
+    "level": 5,
+    "text": "clifford chance advises aldar on the completion of an aed 10 billion retail assets joint venture with mubadala, and the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1648,
+    "w": 104,
+    "h": 20,
+    "text": "23 February 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1716,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises dubai holding investments on district cooling deal for p",
+    "href": "/news/news/2025/09/clifford-chance-advises-dubai-holding-investments-on-district-cooling-deal-palm-jebel-ali.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1716,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises dubai holding investments on district cooling deal for palm jebel ali"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1995,
+    "w": 111,
+    "h": 20,
+    "text": "24 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2062,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises mashreqbank on us$385 million neopay sale the transactio",
+    "href": "/news/news/2024/09/clifford-chance-advises-mashreqbank-on-us-385-million-neopay-sal.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2062,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises mashreqbank on us$385 million neopay sale"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2305,
+    "w": 111,
+    "h": 20,
+    "text": "27 September 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2373,
+    "w": 320,
+    "h": 348,
+    "text": "as&h clifford chance advises saudi tadawul group on its acquisition of a strateg",
+    "href": "/news/news/2024/01/as-h-clifford-chance-advises-saudi-tadawul-group-on-its-acquisit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2373,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "as&h clifford chance advises saudi tadawul group on its acquisition of a strategic stake in dubai mercantile exchange cr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2748,
+    "w": 98,
+    "h": 20,
+    "text": "22 January 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > a#a_morenews",
+    "x": 20,
+    "y": 2816,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring kimberly ng",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 2928,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 2977,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 3012,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032785"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 3048,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "kimberly.ng@cliffordchance.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/kimberly-ng.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 3212,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 3253,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 3294,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 3335,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 3376,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 3417,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 3482,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 3523,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 3564,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 3605,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 3646,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 3710,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 46,
+    "controls": 30,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/kimberly-ng",
+  "at": "2026-12-07T18:47:40.281Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 3893,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/kimberly-ng"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/kimberly-ng"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "kimberly ng",
+    "file": "media_1bef0150985b7f9c06d433c54125d58808"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#kimberly-ng",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "kimberly ng"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#senior-associate",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/kimberly-ng"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 172,
+    "y": 571,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people-and-places/people/lawyers/ae/kimberly-ng"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 20,
+    "y": 718,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises on apollo's further investment in aldar, region's larges",
+    "href": "/news/news/2026/02/clifford-chance-advises-on-apollo-s-further-investment-in-aldar-region-largest-ever-corporate-hybrid-private-placement.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-on-apollos-further-investment-in-aldar-regions-largest-ever-corporate-hybrid-private-placement",
+    "x": 20,
+    "y": 843,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises on apollo's further investment in aldar, region's largest ever corporate hybrid private placemen"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1158,
+    "w": 78,
+    "h": 20,
+    "text": "3 March 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1225,
+    "w": 320,
+    "h": 396,
+    "text": "clifford chance advises aldar on the completion of an aed 10 billion retail asse",
+    "href": "/news/news/2026/02/clifford-chance-advises-aldar-on-the-completion-of-an-aed-10-billion-retail-assets-joint-venture-with-mubadala-and-the-establishment-of-a-strategic-partnership-with-mubadala-with-respect-to-masdar-city.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-aldar-on-the-completion-of-an-aed-10-billion-retail-assets-joint-venture-with-mubadala-and-the-establishment-of-a-strategic-partnership-with-mubadala-with-respect-to-masdar-city",
+    "x": 20,
+    "y": 1225,
+    "w": 320,
+    "h": 300,
+    "level": 5,
+    "text": "clifford chance advises aldar on the completion of an aed 10 billion retail assets joint venture with mubadala, and the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1648,
+    "w": 104,
+    "h": 20,
+    "text": "23 February 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1716,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises dubai holding investments on district cooling deal for p",
+    "href": "/news/news/2025/09/clifford-chance-advises-dubai-holding-investments-on-district-cooling-deal-palm-jebel-ali.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-dubai-holding-investments-on-district-cooling-deal-for-palm-jebel-ali",
+    "x": 20,
+    "y": 1716,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises dubai holding investments on district cooling deal for palm jebel ali"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1995,
+    "w": 111,
+    "h": 20,
+    "text": "24 September 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2062,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises mashreqbank on us$385 million neopay sale the transactio",
+    "href": "/news/news/2024/09/clifford-chance-advises-mashreqbank-on-us-385-million-neopay-sal.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-mashreqbank-on-us385-million-neopay-sale",
+    "x": 20,
+    "y": 2062,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises mashreqbank on us$385 million neopay sale"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2305,
+    "w": 111,
+    "h": 20,
+    "text": "27 September 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2373,
+    "w": 320,
+    "h": 348,
+    "text": "as&h clifford chance advises saudi tadawul group on its acquisition of a strateg",
+    "href": "/news/news/2024/01/as-h-clifford-chance-advises-saudi-tadawul-group-on-its-acquisit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#ash-clifford-chance-advises-saudi-tadawul-group-on-its-acquisition-of-a-strategic-stake-in-dubai-mercantile-exchange-creating-gulf-mercantile-exchange",
+    "x": 20,
+    "y": 2373,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "as&h clifford chance advises saudi tadawul group on its acquisition of a strategic stake in dubai mercantile exchange cr"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2748,
+    "w": 98,
+    "h": 20,
+    "text": "22 January 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-more > p > a",
+    "x": 20,
+    "y": 2815,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring kimberly ng",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 2927,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 2976,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 3011,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032785"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 3047,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "kimberly.ng@cliffordchance.com"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/kimberly-ng"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3211,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3252,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3293,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3334,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3375,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3416,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3481,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3522,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3563,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3604,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 3645,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 3709,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 50,
+    "controls": 31,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 6,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"kimberly ng\" (y 121) has no origin heading",
+   "text": "kimberly ng"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"senior associate\" (y 157) has no origin heading",
+   "text": "senior associate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 718) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 2927) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publications & insights\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "publications & insights"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises on apollo's further investment in aldar, region's larges\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises on apollo's further investment in aldar, region's larges"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises aldar on the completion of an aed 10 billion retail asse\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises aldar on the completion of an aed 10 billion retail asse"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises dubai holding investments on district cooling deal for p\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises dubai holding investments on district cooling deal for p"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises mashreqbank on us$385 million neopay sale the transactio\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises mashreqbank on us$385 million neopay sale the transactio"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"as&h clifford chance advises saudi tadawul group on its acquisition of a strateg\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "as&h clifford chance advises saudi tadawul group on its acquisition of a strateg"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"view all news and client work featuring kimberly ng\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "view all news and client work featuring kimberly ng"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, dubai\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 6 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 6,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 4,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 10,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 15,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 166,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 574,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 598,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 574,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 598,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 718,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 756,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 847,
+    "w": 285,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 883,
+    "w": 315,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 919,
+    "w": 275,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 955,
+    "w": 262,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 991,
+    "w": 114,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1038,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1062,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1086,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1110,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1159,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1229,
+    "w": 315,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1265,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1301,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1337,
+    "w": 301,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1373,
+    "w": 238,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1409,
+    "w": 276,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1445,
+    "w": 274,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1481,
+    "w": 129,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1528,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1552,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1576,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1600,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1649,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1720,
+    "w": 255,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1756,
+    "w": 293,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1792,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1828,
+    "w": 146,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1875,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1899,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1923,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1947,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1996,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2066,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2102,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2138,
+    "w": 219,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2185,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2209,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2233,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2257,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2306,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2377,
+    "w": 236,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2413,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2449,
+    "w": 226,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2485,
+    "w": 248,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2521,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2557,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2604,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2628,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2652,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2676,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2700,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2749,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 2829,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 102,
+    "y": 2853,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2927,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2977,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3013,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3048,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3212,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3253,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3294,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3335,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3376,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3417,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3482,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3523,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3564,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3605,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3646,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3711,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 166,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 574,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 598,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 574,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 598,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 718,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 756,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 847,
+    "w": 285,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 883,
+    "w": 315,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 919,
+    "w": 275,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 955,
+    "w": 262,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 991,
+    "w": 114,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1038,
+    "w": 279,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1062,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1086,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1110,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1159,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1229,
+    "w": 315,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1265,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1301,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1337,
+    "w": 301,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1373,
+    "w": 238,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1409,
+    "w": 276,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1445,
+    "w": 274,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1481,
+    "w": 129,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1528,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1552,
+    "w": 268,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1576,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1600,
+    "w": 205,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1649,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1720,
+    "w": 255,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1756,
+    "w": 293,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1792,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1828,
+    "w": 146,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1875,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1899,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1923,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1947,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1996,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2066,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2102,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2138,
+    "w": 219,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2185,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2209,
+    "w": 316,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2233,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2257,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2306,
+    "w": 111,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2377,
+    "w": 236,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2413,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2449,
+    "w": 226,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2485,
+    "w": 248,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2521,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2557,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2604,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2628,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2652,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2676,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2700,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2749,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 2828,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 102,
+    "y": 2852,
+    "w": 157,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2926,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 2976,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3012,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3047,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3211,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3252,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3293,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3334,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3375,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3416,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3481,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3522,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3563,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3604,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3645,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 3710,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,124 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-gibbs-johnson-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-gibbs-johnson-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 2560,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 34189,
+  "pct": 0.93,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-gibbs-johnson-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 0.95,
+  "textBoxes": 89,
+  "textPixels": 511756,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0.1
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.5
+    },
+    {
+      "y0": 2500,
+      "y1": 2560,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.79,
+    "differingPixels": 29403,
+    "compared": {
+      "width": 1440,
+      "height": 2579,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2216,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0.1,
+        "unaligned": 0.1
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 0.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.7,
+        "unaligned": 4.5
+      },
+      {
+        "y0": 2500,
+        "y1": 2560,
+        "pct": 0,
+        "unaligned": 0
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-gibbs-johnson-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 26,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/gibbs-johnson"
+  }
+}

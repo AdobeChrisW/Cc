@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/partners/au.html",
+  "reference": {
+    "dir": "stardust/replica/gates/all-360/people-and-places-people-partners-au-html",
+    "capturedAt": "2026-12-07T16:39:27.179Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-360/people-and-places-people-partners-au-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T19:02:17.737Z"
+}

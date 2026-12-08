@@ -1,0 +1,53 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "people-finder",
+  "title": "People finder",
+  "anatomy": [
+    { "part": "marquee", "selector": ".marquee", "description": "340px section marquee: image + white title" },
+    { "part": "directory", "selector": ".people", "description": "White 1300px directory column" },
+    { "part": "intro", "selector": ".people-dir-intro", "description": "Hidden directory intro (source parity)" },
+    { "part": "finder", "selector": ".finder", "description": "Find-a-person aside: name fields, sector and office selects, A-Z" },
+    { "part": "atoz", "selector": ".atoz", "description": "Browse-by-surname letter grid" },
+    { "part": "tabs", "selector": ".results-tabs", "description": "Result category tabs with counts" },
+    { "part": "panel", "selector": ".results-panel", "repeats": true, "description": "One result list per tab" },
+    { "part": "person", "selector": ".person", "repeats": true, "description": "Portrait, name + role, office, tel, email, profile link" },
+    { "part": "pager", "selector": ".pager", "repeats": true, "description": "Page circles + Next" }
+  ],
+  "properties": [
+    { "name": "marquee-image", "type": "image", "part": "marquee", "description": "Row with a picture and an h2" },
+    { "name": "marquee-title", "type": "text", "part": "marquee", "description": "The h2 of the marquee row" },
+    { "name": "intro", "type": "richtext", "part": "intro", "description": "Row with an h2 and an h3 (rendered hidden)" },
+    {
+      "name": "finder",
+      "type": "richtext",
+      "required": true,
+      "part": "finder",
+      "description": "Row with the page h1; label paragraphs (a label followed by a list of option links becomes a select, the query key/value of each link is the option), the submit label, then the A-Z paragraph + list"
+    },
+    {
+      "name": "tabs",
+      "type": "list",
+      "required": true,
+      "part": "panel",
+      "description": "One row per tab: h2 label with <strong> count, results paragraph | pager list; the person rows that follow belong to it",
+      "of": [
+        { "name": "label", "type": "text", "required": true, "description": "h2, count in <strong>" },
+        { "name": "results", "type": "text", "description": "Results line, numbers in <strong>" },
+        { "name": "pager", "type": "list", "description": "Page links; page=1 is current, a non-numeric link is Next", "of": [{ "name": "page", "type": "link" }] },
+        {
+          "name": "people",
+          "type": "list",
+          "part": "person",
+          "of": [
+            { "name": "photo", "type": "image", "description": "Linked portrait (link = profile)" },
+            { "name": "name", "type": "link", "required": true, "description": "h3 link, role in <em>" },
+            { "name": "details", "type": "richtext", "description": "Office link with <strong> label, Tel line, Email link; a plain paragraph = hidden tags" }
+          ]
+        }
+      ]
+    }
+  ],
+  "looks": [
+    { "name": "default" }
+  ]
+}

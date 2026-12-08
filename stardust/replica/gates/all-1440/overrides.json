@@ -1,0 +1,9 @@
+{
+  "home-html": {
+    "verdict": "live-drift",
+    "reason": "source home's news carousel rotated after capture: live now leads with 'What happened at COP31?' where the captured page (delivered verbatim) has 'EU Pay Transparency Directive and equal pay \u2013 where are we now?'; pixel compared against the frozen reference passes (1440 0.88%).",
+    "waives": [
+      "content"
+    ]
+  }
+}

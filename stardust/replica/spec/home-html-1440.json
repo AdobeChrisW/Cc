@@ -1,0 +1,226 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T11:57:56.069Z",
+  "url": "https://www.cliffordchance.com/home.html",
+  "width": 1440,
+  "main": "#main_content",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.cliffordchance.com/home.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3553,
+  "scrollWidth": 1440,
+  "root": "#main_content",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "CliffordChanceVariableVF",
+    "n": 41
+   }
+  ],
+  "loadedFaces": [
+   "CliffordChanceVariableVF normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/16 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 20,
+    "roles": {
+     "link": 20
+    },
+    "sample": "People & places"
+   },
+   {
+    "key": "16/24 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h2": 1,
+     "link": 5,
+     "p": 4
+    },
+    "sample": "We combine deep legal and commercial intelligence to grow, transform, protect a…"
+   },
+   {
+    "key": "24/31.2 400 CliffordChanceVariableVF",
+    "fontSize": 24,
+    "lineHeight": 31.2,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 7,
+    "roles": {
+     "h2": 3,
+     "link": 4
+    },
+    "sample": "Trade tensions and supply chain resilience are reshaping FDI screening"
+   },
+   {
+    "key": "44/52.8 400 CliffordChanceVariableVF",
+    "fontSize": 44,
+    "lineHeight": 52.8,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Creating advantage for your business drives everything we do"
+   },
+   {
+    "key": "32/44 400 CliffordChanceVariableVF",
+    "fontSize": 32,
+    "lineHeight": 44,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Thought Leadership"
+   },
+   {
+    "key": "32/16 400 CliffordChanceVariableVF",
+    "fontSize": 32,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "News"
+   },
+   {
+    "key": "16/48 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 48,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "Find out more"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 14
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 10
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 8
+   },
+   {
+    "color": "rgb(4, 1, 0)",
+    "n": 8
+   },
+   {
+    "color": "rgb(64, 83, 252)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 142,
+   "right": 166,
+   "content": 1132,
+   "leftCommon": {
+    "x": 142,
+    "n": 3
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":175,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header_main.header_whitecopy.header_deeper","firstText":"People & places"},
+  {"i":1,"region":"main","y":822,"h":20,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.clearfloat.aem-GridColumn","firstText":""},
+  {"i":2,"region":"main","y":842,"h":449,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.textandlink.aem-GridColumn","firstText":"Creating advantage for your business drives everything we do"},
+  {"i":3,"region":"main","y":1291,"h":906,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.carouselContainer.aem-GridColumn","firstText":"Thought Leadership"},
+  {"i":4,"region":"footer","y":2221,"h":1332,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footer_main","firstText":"News"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"h1","text":"Clifford Chance","x":70,"y":57,"w":328,"h":31,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2846,345],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png","href":"https://www.cliffordchance.com","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"People & places","x":142,"y":116,"w":113,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Expertise","x":287,"y":116,"w":67,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/expertise.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":386,"y":116,"w":55,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/insights.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Briefings","x":473,"y":116,"w":62,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/briefings.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Innovation","x":568,"y":116,"w":77,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/innovation-hub/innovation.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About us","x":677,"y":116,"w":65,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/about_us.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":774,"y":116,"w":54,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/careers.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Client Portal","x":861,"y":116,"w":88,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/client-portal.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Search","x":980,"y":111,"w":20,"h":21,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":980,"y":112,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#","scroll":"fixed 0"},
+  {"section":2,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Creating advantage for your business drives everything we do","x":392,"y":970,"w":656,"h":106,"fontFamily":"CliffordChanceVariableVF","fontSize":44,"lineHeight":52.8,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":2},
+  {"section":2,"region":"main","kind":"text","tag":"h2","role":"h2","text":"We combine deep legal and commercial intelligence to grow, transform, protect a…","x":416,"y":1100,"w":608,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(102, 102, 102)","lines":2},
+  {"section":2,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":659,"y":1175,"w":112,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0.8,"textTransform":"none","textAlign":"center","color":"rgb(64, 83, 252)","lines":1,"href":"https://www.cliffordchance.com/about_us.html"},
+  {"section":2,"region":"main","kind":"image","tag":"svg","role":null,"text":"","x":782,"y":1179,"w":7,"h":12,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Thought Leadership","x":142,"y":1326,"w":1300,"h":44,"fontFamily":"CliffordChanceVariableVF","fontSize":32,"lineHeight":44,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":142,"y":1405,"w":369,"h":245,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[534,282],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Tech/trade-tensions-and-supply-chain-resilience-_534%20x%20282_07.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Trade tensions and supply chain resilience are reshaping FDI screening","x":142,"y":1682,"w":345,"h":94,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"This briefing examines how review timelines are lengthening, more deals are sub…","x":142,"y":1799,"w":345,"h":240,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":10},
+  {"section":3,"region":"main","kind":"control","tag":"a","role":"link","text":"Find out more","x":142,"y":2071,"w":149,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":48,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/insights/thought_leadership/trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-scr.html"},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":535,"y":1405,"w":369,"h":245,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[534,282],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/New-TL-imagery/eu-pay-transparencies-534x282.jpg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"EU Pay Transparency Directive and equal pay – where are we now?","x":535,"y":1682,"w":345,"h":94,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":3},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"Although many member states missed the 7 June 2026 deadline to transpose the pr…","x":535,"y":1799,"w":345,"h":168,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":7},
+  {"section":3,"region":"main","kind":"image","tag":"img","role":null,"text":"","x":929,"y":1405,"w":369,"h":245,"fit":"cover","shape":{"pos":"50% 50%"},"natural":[534,282],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Defence/the-nato-summitin-ankara-534x282.jpeg"},
+  {"section":3,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Overview of defence-related deals in 2026","x":929,"y":1682,"w":345,"h":62,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"left","color":"rgb(0, 0, 0)","lines":2},
+  {"section":3,"region":"main","kind":"text","tag":"p","role":null,"text":"The global defence sector is undergoing its most significant structural transfo…","x":929,"y":1768,"w":345,"h":216,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":9},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":1228,"y":1352,"w":7,"h":12,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":3,"region":"main","kind":"image","tag":"svg","role":"link","text":"","x":1273,"y":1351,"w":7,"h":12,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"h2","text":"News","x":142,"y":2260,"w":81,"h":37,"fontFamily":"CliffordChanceVariableVF","fontSize":32,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/about_us/media_centre.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Global law firm Clifford Chance has successfully represented OpenAI in landmark…","x":510,"y":2267,"w":390,"h":468,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":17,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":"link","text":"Clifford Chance successfully represents OpenAI in landmark UPC patent litigatio…","x":535,"y":2267,"w":341,"h":156,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":5,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Global law firm Clifford Chance has advised funds and accounts managed by Black…","x":900,"y":2267,"w":390,"h":468,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":15,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":"link","text":"Clifford Chance advises BlackRock, in collaboration with Influence Media Partne…","x":925,"y":2267,"w":341,"h":187,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":6,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Global law firm Clifford Chance has advised Adaspace Technology as the internat…","x":510,"y":2775,"w":390,"h":334,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":8,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":"link","text":"Clifford Chance advises Adaspace Technology on its Hong Kong IPO and listing","x":535,"y":2775,"w":341,"h":94,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Global law firm Clifford Chance has advised international private equity firm, …","x":900,"y":2775,"w":390,"h":334,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":12,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"span","role":"link","text":"Clifford Chance advises Cinven on the sale of Restaurant Brands Europe","x":925,"y":2775,"w":341,"h":94,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":31.2,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html"},
+  {"section":4,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":142,"y":3257,"w":67,"h":50,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sitemap","x":620,"y":3256,"w":59,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/sitemap.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":620,"y":3296,"w":89,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/accessibility.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni Network","x":620,"y":3336,"w":118,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/alumni_network.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Attorney advertising","x":620,"y":3376,"w":146,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/attorney-advertising.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Complaints","x":620,"y":3416,"w":82,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/complaints.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":620,"y":3456,"w":77,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/contact.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Illegal use of our name","x":870,"y":3256,"w":158,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal Statements","x":870,"y":3296,"w":122,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern Slavery Act","x":870,"y":3336,"w":140,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":870,"y":3376,"w":52,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/privacy_statement.html"},
+  {"section":4,"region":"footer","kind":"control","tag":"a","role":"link","text":"Subscribe","x":870,"y":3416,"w":71,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/subscribe.html"},
+  {"section":4,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026 Clifford Chance","x":1110,"y":3257,"w":170,"h":24,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1}
+ ]
+}

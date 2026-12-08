@@ -1,0 +1,140 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-damon-dae-il-kim-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-damon-dae-il-kim-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 3441,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 101110,
+  "pct": 2.04,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-damon-dae-il-kim-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 9,
+  "textBoxes": 145,
+  "textPixels": 796002,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 3.2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 4.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0.7
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1
+    },
+    {
+      "y0": 3000,
+      "y1": 3441,
+      "pct": 5.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 1.79,
+    "differingPixels": 89376,
+    "compared": {
+      "width": 1440,
+      "height": 3460,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2835,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3097,
+        "shift": 18,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 3.2,
+        "unaligned": 3.2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 4.7,
+        "unaligned": 4.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 1
+      },
+      {
+        "y0": 3000,
+        "y1": 3441,
+        "pct": 3.9,
+        "unaligned": 5.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-damon-dae-il-kim-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 34,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/damon-dae-il-kim"
+  }
+}

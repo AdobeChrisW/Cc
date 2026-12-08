@@ -1,0 +1,9 @@
+{
+  "decisions": [
+    {
+      "finding": "panel-visual@1440 Insights [hover]",
+      "class": "accept-residual",
+      "reason": "Reported by compare-3 (8.9%, build panel 390px vs source 426px). Fixed after the capped round by lifting the per-panel list heights the source's menu script writes inline (Insights 284px, column-fill auto): the build panel is now 1300x425.5 and its open-state crop against the source's 1440-003-Insights-hover.png measures 0.56% (stardust/.work/shots/h-diff-003-Insights.png). Left for the owner to clear after the uncounted confirmation compare."
+    }
+  ]
+}
