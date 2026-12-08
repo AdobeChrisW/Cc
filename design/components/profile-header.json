@@ -1,0 +1,24 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "profile-header",
+  "title": "Profile header",
+  "anatomy": [
+    { "part": "inner", "selector": ".profile-header-inner", "description": "Black 340px (400px below 1000px) marquee in the 1300px shell" },
+    { "part": "background", "selector": ".profile-header-bg", "description": "Blurred per-profile background, stretched to the marquee" },
+    { "part": "photo", "selector": ".profile-header-photo", "description": "Portrait, 504x420 at x 696 (full width under the title below 1000px)" },
+    { "part": "title", "selector": ".profile-header-title", "description": "Name and role, absolutely placed over the background" },
+    { "part": "name", "selector": ".profile-header-name" },
+    { "part": "role", "selector": ".profile-header-role" }
+  ],
+  "properties": [
+    { "name": "background", "type": "image", "required": true, "part": "background", "description": "Picture with an empty alt" },
+    { "name": "portrait", "type": "image", "required": true, "part": "photo", "description": "Picture with the person's name as alt" },
+    { "name": "name", "type": "text", "required": true, "part": "name", "description": "h1 — the page's single h1" },
+    { "name": "role", "type": "text", "part": "role", "description": "h3 after the name (job title)" }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

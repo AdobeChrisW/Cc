@@ -1,0 +1,372 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T12:59:47.378Z",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+  "width": 360,
+  "main": "#section_main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.cliffordchance.com/people_and_places/people.html",
+  "width": 360,
+  "viewport": 360,
+  "docHeight": 3899,
+  "scrollWidth": 360,
+  "root": "#section_main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "CliffordChanceVariableVF",
+    "n": 109
+   }
+  ],
+  "loadedFaces": [
+   "CliffordChanceVariableVF normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "14/30 500 CliffordChanceVariableVF",
+    "fontSize": 14,
+    "lineHeight": 30,
+    "fontWeight": "500",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 36,
+    "roles": {
+     "link": 36
+    },
+    "sample": "A"
+   },
+   {
+    "key": "14/22 400 CliffordChanceVariableVF",
+    "fontSize": 14,
+    "lineHeight": 22,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 30,
+    "roles": {
+     "link": 20,
+     "p": 10
+    },
+    "sample": "Office Clifford Chance, Tokyo"
+   },
+   {
+    "key": "13/16 400 CliffordChanceVariableVF",
+    "fontSize": 13,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 11,
+    "roles": {
+     "link": 11
+    },
+    "sample": "Sitemap"
+   },
+   {
+    "key": "16/20 500 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 20,
+    "fontWeight": "500",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 10,
+    "roles": {
+     "h1": 10
+    },
+    "sample": "Yusuke Abe Managing Partner, Tokyo"
+   },
+   {
+    "key": "16/16 500 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "500",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "label": 4,
+     "link": 4
+    },
+    "sample": "First name"
+   },
+   {
+    "key": "11/30 500 CliffordChanceVariableVF uppercase",
+    "fontSize": 11,
+    "lineHeight": 30,
+    "fontWeight": "500",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "uppercase",
+    "n": 8,
+    "roles": {
+     "link": 7,
+     "li": 1
+    },
+    "sample": "1"
+   },
+   {
+    "key": "16/16 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 2,
+     "p": 2
+    },
+    "sample": "Show Search bar"
+   },
+   {
+    "key": "13.33/normal 400 Arial",
+    "fontSize": 13.33,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "Arial",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "field": 3
+    },
+    "sample": "fname"
+   },
+   {
+    "key": "13.33/normal 400 CliffordChanceVariableVF",
+    "fontSize": 13.33,
+    "lineHeight": "normal",
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 3,
+    "roles": {
+     "field": 3
+    },
+    "sample": "ALL"
+   },
+   {
+    "key": "24/40 500 CliffordChanceVariableVF",
+    "fontSize": 24,
+    "lineHeight": 40,
+    "fontWeight": "500",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h1": 1
+    },
+    "sample": "Find a person"
+   },
+   {
+    "key": "13/19.5 400 CliffordChanceVariableVF",
+    "fontSize": 13,
+    "lineHeight": 19.5,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "p": 1
+    },
+    "sample": "© 2026 Clifford Chance"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 47
+   },
+   {
+    "color": "rgb(153, 153, 153)",
+    "n": 36
+   },
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 20
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 10
+   },
+   {
+    "color": "rgb(128, 127, 131)",
+    "n": 2
+   }
+  ],
+  "container": {
+   "left": 10,
+   "right": 10,
+   "content": 340,
+   "leftCommon": {
+    "x": 10,
+    "n": 26
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":175,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header_main","firstText":"Show Search bar"},
+  {"i":1,"region":"main","y":441,"h":2727,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.peopledirectory.section","firstText":"Find a person"},
+  {"i":2,"region":"footer","y":3168,"h":731,"background":"rgb(0, 0, 0)","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footer_main","firstText":"Sitemap"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"h1","text":"Clifford Chance","x":20,"y":51,"w":169,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2846,345],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png","href":"https://www.cliffordchance.com","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Show Search bar","x":268,"y":41,"w":20,"h":32,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":268,"y":53,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Show nav bar","x":316,"y":54,"w":20,"h":19,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"#","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h1","role":"h1","text":"Find a person","x":10,"y":541,"w":340,"h":40,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":40,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(128, 127, 131)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"label","role":null,"text":"First name","x":20,"y":591,"w":280,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"fname","x":20,"y":617,"w":330,"h":30,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"label","role":null,"text":"Surname","x":20,"y":657,"w":280,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"lname","x":20,"y":683,"w":330,"h":30,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"label","role":null,"text":"Sectors","x":20,"y":723,"w":280,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"select","role":"field","text":"ALL","x":20,"y":749,"w":320,"h":25,"fontFamily":"CliffordChanceVariableVF","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"label","role":null,"text":"Offices","x":20,"y":784,"w":280,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"select","role":"field","text":"ALL","x":20,"y":810,"w":320,"h":25,"fontFamily":"CliffordChanceVariableVF","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"input","role":"field","text":"","x":20,"y":835,"w":150,"h":30,"fontFamily":"Arial","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Browse alphabetically by surname","x":20,"y":865,"w":280,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(128, 127, 131)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"A","x":20,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=A"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"B","x":51,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=B"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"C","x":82,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=C"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"D","x":113,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=D"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"E","x":144,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=E"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"F","x":175,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=F"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"G","x":206,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=G"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"H","x":237,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=H"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"I","x":268,"y":882,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=I"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"J","x":20,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=J"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"K","x":51,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=K"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"L","x":82,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=L"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"M","x":113,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=M"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"N","x":144,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=N"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"O","x":175,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=O"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"P","x":206,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=P"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Q","x":237,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Q"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"R","x":268,"y":913,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=R"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"S","x":20,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=S"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"T","x":51,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=T"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"U","x":82,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=U"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"V","x":113,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=V"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"W","x":144,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=W"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"X","x":175,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=X"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Y","x":206,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Y"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Z","x":237,"y":944,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(153, 153, 153)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people.html?browseazlink=Z"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Partners (726)","x":10,"y":1039,"w":120,"h":36,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"#/peopledirectory1"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Senior Lawyers and Consultants (430)","x":10,"y":1085,"w":310,"h":36,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#/peopledirectory2"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Associates and Executives (2215)","x":10,"y":1131,"w":270,"h":36,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#/peopledirectory3"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Business Management (100)","x":10,"y":1177,"w":220,"h":36,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#/peopledirectory4"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Results 1-10 of 726","x":10,"y":1253,"w":131,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"select","role":"field","text":"10 results per page","x":249,"y":1243,"w":146,"h":27,"fontFamily":"CliffordChanceVariableVF","fontSize":13.33,"lineHeight":"normal","fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Yusuke Abe","x":10,"y":1295,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/jp/yusuke_abe.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Yusuke Abe","x":-18,"y":1303,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/700000/785050-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/jp/yusuke_abe.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Yusuke Abe Managing Partner, Tokyo","x":10,"y":1280,"w":340,"h":50,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/people/partners/jp/yusuke_abe.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":1430,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/jp/yusuke_abe.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Clifford Chance, Tokyo","x":145,"y":1333,"w":181,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/places/asia_pacific/japan.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +81366326332","x":10,"y":1352,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Yusuke","x":145,"y":1377,"w":82,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:yusuke.abe@cliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Robin Abraham","x":10,"y":1476,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/robin_abraham.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Robin Abraham","x":-18,"y":1484,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/006217-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/robin_abraham.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Robin Abraham Partner, Executive Committee Member","x":10,"y":1461,"w":340,"h":70,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/robin_abraham.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":1611,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/robin_abraham.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Clifford Chance, London","x":145,"y":1534,"w":192,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/places/europe/united_kingdom.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +442070062626","x":10,"y":1553,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Robin","x":145,"y":1578,"w":74,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:robin.abraham@cliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Fahad Abuhimed","x":10,"y":1657,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/fahad-abuhimed.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Fahad Abuhimed","x":-18,"y":1665,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628191-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/fahad-abuhimed.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Dr Fahad Abuhimed Managing Partner, AS&H Clifford Chance","x":10,"y":1642,"w":340,"h":70,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/fahad-abuhimed.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":1800,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/fahad-abuhimed.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Riyadh (AS&H Clifford Chance)","x":145,"y":1715,"w":179,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +966114819750","x":10,"y":1756,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Fahad","x":145,"y":1781,"w":76,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:fahad.abuhimed@ashcliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Julian Acratopulo","x":10,"y":1846,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/julian_acratopulo.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Julian Acratopulo","x":-18,"y":1854,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/006591-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/julian_acratopulo.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Julian Acratopulo Partner, Co-Head of the Industrials, Transport & Mobility Sec…","x":10,"y":1831,"w":340,"h":70,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":3,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/julian_acratopulo.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":1981,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/julian_acratopulo.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Clifford Chance, London","x":145,"y":1904,"w":192,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/places/europe/united_kingdom.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +442070068708","x":10,"y":1923,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Julian","x":145,"y":1948,"w":73,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:julian.acratopulo@cliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Charles Adams","x":10,"y":2027,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/it/charles_adams.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Charles Adams","x":-18,"y":2035,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/000000/004776-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/it/charles_adams.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Charles Adams Global Managing Partner","x":10,"y":2012,"w":340,"h":50,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/people/partners/it/charles_adams.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":2162,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/it/charles_adams.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Clifford Chance, Milan","x":145,"y":2065,"w":178,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/offices/milan.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +3902806341","x":10,"y":2084,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Charles","x":145,"y":2109,"w":85,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:Astrella.Kaye@CliffordChance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Aysh Ahmed Chaudhry","x":10,"y":2208,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/aysh-chaudhry.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Aysh Ahmed Chaudhry","x":-18,"y":2216,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/920000/927976-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/aysh-chaudhry.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Aysh Ahmed Chaudhry Partner","x":10,"y":2193,"w":340,"h":50,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/aysh-chaudhry.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":2343,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/aysh-chaudhry.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Riyadh (AS&H Clifford Chance)","x":145,"y":2246,"w":179,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +966114819753","x":10,"y":2287,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Aysh","x":145,"y":2312,"w":68,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:aysh.chaudhry@ashcliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Imogen Ainsworth","x":10,"y":2389,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/imogen_ainsworth.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Imogen Ainsworth","x":-18,"y":2397,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/900000/909563-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/imogen_ainsworth.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Imogen Ainsworth Partner","x":10,"y":2374,"w":340,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/imogen_ainsworth.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":2524,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/gb/imogen_ainsworth.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Clifford Chance, London","x":145,"y":2407,"w":192,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/places/europe/united_kingdom.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +442070062184","x":10,"y":2426,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Imogen","x":145,"y":2451,"w":85,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:imogen.ainsworth@cliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Abdullah Alajlan","x":10,"y":2570,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/abdullah-alajlan.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Abdullah Alajlan","x":-18,"y":2578,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628230-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/abdullah-alajlan.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Abdullah Alajlan Partner, Head of Dispute Resolution","x":10,"y":2555,"w":340,"h":50,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/abdullah-alajlan.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":2705,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/abdullah-alajlan.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Riyadh (AS&H Clifford Chance)","x":145,"y":2608,"w":179,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +966114819715","x":10,"y":2649,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Abdullah","x":145,"y":2674,"w":94,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:abdullah.alajlan@ashcliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Alwaleed Albazaie","x":10,"y":2751,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/alwaleed-albazaie.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Alwaleed Albazaie","x":-18,"y":2759,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628192-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/alwaleed-albazaie.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Alwaleed Albazaie Partner","x":10,"y":2736,"w":340,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/alwaleed-albazaie.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":2886,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/alwaleed-albazaie.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Riyadh (AS&H Clifford Chance)","x":145,"y":2769,"w":179,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +966114819752","x":10,"y":2810,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Alwaleed","x":145,"y":2835,"w":95,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:alwaleed.albazaie@ashcliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"Sultan Alfayez","x":10,"y":2932,"w":120,"h":120,"bg":true,"fit":"300px 300px","src":"https://www.cliffordchance.com/etc/designs/cc/images/blurred_bg_7.jpg","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/sultan-alfayez.html"},
+  {"section":1,"region":"main","kind":"image","tag":"img","role":"link","text":"Sultan Alfayez","x":-18,"y":2940,"w":168,"h":140,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[1200,1000],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/profiles/600000/628264-half.png/_jcr_content/renditions/original","href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/sultan-alfayez.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"h1","text":"Sultan Alfayez Partner","x":10,"y":2917,"w":340,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":20,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/sultan-alfayez.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"See my full profile","x":210,"y":3067,"w":140,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(102, 102, 102)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/partners/sa/sultan-alfayez.html"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Office Riyadh (AS&H Clifford Chance)","x":145,"y":2950,"w":179,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":null,"text":"Tel +966114819714","x":10,"y":2991,"w":340,"h":22,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(153, 153, 153)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email Sultan","x":145,"y":3016,"w":77,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":14,"lineHeight":22,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1,"href":"mailto:sultan.alfayez@ashcliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":20,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"#"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"1","x":20,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":55,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=2"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"2","x":55,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=2"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":90,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=3"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"3","x":90,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=3"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":125,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=4"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"4","x":125,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=4"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":160,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=5"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"5","x":160,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=5"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"...","x":195,"y":3108,"w":8,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":208,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=72"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"72","x":208,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=72"},
+  {"section":1,"region":"main","kind":"image","tag":"a","role":"link","text":"","x":243,"y":3108,"w":30,"h":30,"bg":true,"fit":"30px 30px","src":"https://www.cliffordchance.com/etc/designs/cc2014/images/article_circle@2x.png","href":"?_charset_=UTF-8&partnersview=true&page=73"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"73","x":243,"y":3108,"w":30,"h":30,"fontFamily":"CliffordChanceVariableVF","fontSize":11,"lineHeight":30,"fontWeight":"500","letterSpacing":0,"textTransform":"uppercase","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"?_charset_=UTF-8&partnersview=true&page=73"},
+  {"section":2,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":24,"y":3791,"w":48,"h":36,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sitemap","x":24,"y":3217,"w":48,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/sitemap.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":24,"y":3258,"w":72,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/accessibility.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni Network","x":24,"y":3299,"w":96,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/alumni_network.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Attorney advertising","x":24,"y":3340,"w":119,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/attorney-advertising.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Complaints","x":24,"y":3381,"w":67,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/complaints.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":24,"y":3422,"w":63,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/contact.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Illegal use of our name","x":24,"y":3487,"w":129,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal Statements","x":24,"y":3528,"w":99,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern Slavery Act","x":24,"y":3569,"w":114,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":24,"y":3610,"w":42,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/privacy_statement.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Subscribe","x":24,"y":3651,"w":57,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/subscribe.html"},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026 Clifford Chance","x":24,"y":3716,"w":170,"h":20,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1}
+ ]
+}

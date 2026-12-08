@@ -1,0 +1,3548 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:48:48.139Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/massimiliano-valli.html",
+  "at": "2026-12-07T18:48:48.052Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5067,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "massimiliano valli",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "massimiliano valli"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > h3",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 461,
+    "level": 3,
+    "text": "massimiliano is an associate in our corporate practice, advising clients on public and private m&a and private equity tr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 1096,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li > a.section_publicationsandinsights",
+    "x": 172,
+    "y": 1096,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 20,
+    "y": 1243,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1367,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises cvc capital partners on its agreement to sell d-marin to",
+    "href": "/news/news/2026/07/clifford-chance-advises-cvc-capital-partners-on-its-agreement-to.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1367,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises cvc capital partners on its agreement to sell d-marin to infravia capital partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 1646,
+    "w": 72,
+    "h": 20,
+    "text": "9 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 1714,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises underwriters on us$584 million ipo and listing of dubai ",
+    "href": "/news/news/2025/05/clifford-chance-advises-underwriters-on-us-584-million-ipo-and-listing-of-dubai-residential-reit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 1714,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises underwriters on us$584 million ipo and listing of dubai residential reit on the dubai financial "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2029,
+    "w": 72,
+    "h": 20,
+    "text": "28 May 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2096,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises ascentium on the acquisition of virtuzone ascentium's st",
+    "href": "/news/news/2025/01/clifford-chance-advises-ascentium-on-the-acquisition-of-virtuzon.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2096,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises ascentium on the acquisition of virtuzone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2339,
+    "w": 98,
+    "h": 20,
+    "text": "24 January 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2407,
+    "w": 320,
+    "h": 324,
+    "text": "clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its",
+    "href": "/news/news/2024/11/clifford-chance-acts-as-underwriters--counsel-to-lulu-retail-hol.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2407,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its us$1.72 billion ipo and listing on the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2758,
+    "w": 104,
+    "h": 20,
+    "text": "15 November 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2825,
+    "w": 320,
+    "h": 288,
+    "text": "as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million",
+    "href": "/news/news/2024/01/as-h-clifford-chance-acts-as-issuer-s-counsel-to-mbc-group-on-it.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2825,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million ipo and listing on the saudi stock exch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 3140,
+    "w": 91,
+    "h": 20,
+    "text": "9 January 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > a#a_morenews",
+    "x": 20,
+    "y": 3209,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring massimiliano valli",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 3321,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 3370,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 3404,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032792"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 3441,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "massimiliano.valli@cliffordchance.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li.section_language_tab.section_language_tab_base",
+    "x": 40,
+    "y": 3475,
+    "w": 282,
+    "h": 20,
+    "text": "Speaks English and Italian"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_careersandqualifications.section_language_tab > h1",
+    "x": 40,
+    "y": 3551,
+    "w": 282,
+    "h": 21,
+    "level": 1,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3604,
+    "w": 278,
+    "h": 63,
+    "text": "New York University (BA Political Science, summa cum laude) 2016"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3667,
+    "w": 278,
+    "h": 44,
+    "text": "BPP Law School (GDL, Commendation) 2017"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3710,
+    "w": 278,
+    "h": 63,
+    "text": "BPP Law School (LLM Commercial Legal Practice, Distinction) 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3773,
+    "w": 278,
+    "h": 44,
+    "text": "Joined Clifford Chance 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3817,
+    "w": 278,
+    "h": 63,
+    "text": "Admitted as a solicitor in England & Wales 2020"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3880,
+    "w": 278,
+    "h": 44,
+    "text": "Promoted to Senior Associate (2024)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3923,
+    "w": 278,
+    "h": 39,
+    "text": "Recognised as a \"Rising Star\" by IFLR 1000 (2025)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_awardsandcitations.section_language_tab > h1",
+    "x": 40,
+    "y": 4026,
+    "w": 282,
+    "h": 22,
+    "level": 1,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 40,
+    "y": 4080,
+    "w": 302,
+    "h": 34,
+    "text": "Massimiliano is ranked as a \"Rising Star\" in the United Arab Emirates by IFLR 10"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 342,
+    "y": 4080,
+    "w": 302,
+    "h": 101,
+    "text": "\"Massimiliano Valli – a very strong Senior Associate within their Dubai office. "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a.selected",
+    "x": 167,
+    "y": 4219,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 187,
+    "y": 4219,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/massimiliano-valli.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 4385,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 4426,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 4467,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 4508,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 4549,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 4590,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 4655,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 4696,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 4737,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 4778,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 4819,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 4884,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 59,
+    "controls": 32,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.div_awards_container",
+     "path": "section.section_awardsandcitations.section_language_tab > div.div_awards_container > ul > li",
+     "text": "\"massimiliano valli – a very strong senior associate within ",
+     "cutMin": 271,
+     "cutMax": 271
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/massimiliano-valli",
+  "at": "2026-12-07T18:48:46.824Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 5065,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/massimiliano-valli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/massimiliano-valli"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "massimiliano valli",
+    "file": "media_1745ecc53d9723f767de8033c186b0a0e5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#massimiliano-valli",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "massimiliano valli"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#senior-associate",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "senior associate"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > h3#massimiliano-is-an-associate-in-our-corporate-practice-advising-clients-on-public-and-private-ma-and-private-equity-transactions-he-also-advises-on-equity-capital-markets-transactions-in-the-uae-and-saudi-arabia",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 461,
+    "level": 3,
+    "text": "massimiliano is an associate in our corporate practice, advising clients on public and private m&a and private equity tr"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 1096,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/massimiliano-valli"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 172,
+    "y": 1096,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people-and-places/people/lawyers/ae/massimiliano-valli"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 20,
+    "y": 1243,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1368,
+    "w": 320,
+    "h": 252,
+    "text": "clifford chance advises cvc capital partners on its agreement to sell d-marin to",
+    "href": "/news/news/2026/07/clifford-chance-advises-cvc-capital-partners-on-its-agreement-to.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-cvc-capital-partners-on-its-agreement-to-sell-d-marin-to-infravia-capital-partners",
+    "x": 20,
+    "y": 1368,
+    "w": 320,
+    "h": 156,
+    "level": 5,
+    "text": "clifford chance advises cvc capital partners on its agreement to sell d-marin to infravia capital partners"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 1647,
+    "w": 72,
+    "h": 20,
+    "text": "9 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 1714,
+    "w": 320,
+    "h": 288,
+    "text": "clifford chance advises underwriters on us$584 million ipo and listing of dubai ",
+    "href": "/news/news/2025/05/clifford-chance-advises-underwriters-on-us-584-million-ipo-and-listing-of-dubai-residential-reit.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-underwriters-on-us584-million-ipo-and-listing-of-dubai-residential-reit-on-the-dubai-financial-market",
+    "x": 20,
+    "y": 1714,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "clifford chance advises underwriters on us$584 million ipo and listing of dubai residential reit on the dubai financial "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2029,
+    "w": 72,
+    "h": 20,
+    "text": "28 May 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2097,
+    "w": 320,
+    "h": 216,
+    "text": "clifford chance advises ascentium on the acquisition of virtuzone ascentium's st",
+    "href": "/news/news/2025/01/clifford-chance-advises-ascentium-on-the-acquisition-of-virtuzon.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-ascentium-on-the-acquisition-of-virtuzone",
+    "x": 20,
+    "y": 2097,
+    "w": 320,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises ascentium on the acquisition of virtuzone"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2340,
+    "w": 98,
+    "h": 20,
+    "text": "24 January 2025"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2407,
+    "w": 320,
+    "h": 324,
+    "text": "clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its",
+    "href": "/news/news/2024/11/clifford-chance-acts-as-underwriters--counsel-to-lulu-retail-hol.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-acts-as-underwriters-counsel-to-lulu-retail-holdings-plc-on-its-us172-billion-ipo-and-listing-on-the-abu-dhabi-securities-exchange-adx",
+    "x": 20,
+    "y": 2407,
+    "w": 320,
+    "h": 228,
+    "level": 5,
+    "text": "clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its us$1.72 billion ipo and listing on the "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2758,
+    "w": 104,
+    "h": 20,
+    "text": "15 November 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2826,
+    "w": 320,
+    "h": 288,
+    "text": "as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million",
+    "href": "/news/news/2024/01/as-h-clifford-chance-acts-as-issuer-s-counsel-to-mbc-group-on-it.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#ash-clifford-chance-acts-as-issuers-counsel-to-mbc-group-on-its-us222-million-ipo-and-listing-on-the-saudi-stock-exchange",
+    "x": 20,
+    "y": 2826,
+    "w": 320,
+    "h": 192,
+    "level": 5,
+    "text": "as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million ipo and listing on the saudi stock exch"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 3141,
+    "w": 91,
+    "h": 20,
+    "text": "9 January 2024"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-more > p > a",
+    "x": 20,
+    "y": 3208,
+    "w": 320,
+    "h": 68,
+    "text": "view all news and client work featuring massimiliano valli",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 3320,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 3369,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 3404,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032792"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 3440,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "massimiliano.valli@cliffordchance.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-languages",
+    "x": 40,
+    "y": 3475,
+    "w": 282,
+    "h": 20,
+    "text": "Speaks English and Italian"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-careers > div.contact-details-section-heading > h2#career--qualifications",
+    "x": 70,
+    "y": 3550,
+    "w": 166,
+    "h": 21,
+    "level": 2,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3603,
+    "w": 278,
+    "h": 63,
+    "text": "New York University (BA Political Science, summa cum laude) 2016"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3666,
+    "w": 278,
+    "h": 44,
+    "text": "BPP Law School (GDL, Commendation) 2017"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3709,
+    "w": 278,
+    "h": 63,
+    "text": "BPP Law School (LLM Commercial Legal Practice, Distinction) 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3772,
+    "w": 278,
+    "h": 44,
+    "text": "Joined Clifford Chance 2018"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3816,
+    "w": 278,
+    "h": 63,
+    "text": "Admitted as a solicitor in England & Wales 2020"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3879,
+    "w": 278,
+    "h": 44,
+    "text": "Promoted to Senior Associate (2024)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3922,
+    "w": 278,
+    "h": 39,
+    "text": "Recognised as a \"Rising Star\" by IFLR 1000 (2025)"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-heading > h2#awards-and-citations",
+    "x": 68,
+    "y": 4024,
+    "w": 154,
+    "h": 21,
+    "level": 2,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list.contact-details-slides > ul > li",
+    "x": 40,
+    "y": 4077,
+    "w": 302,
+    "h": 101,
+    "text": "Massimiliano is ranked as a \"Rising Star\" in the United Arab Emirates by IFLR 10"
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list.contact-details-slides > ul > li",
+    "x": 342,
+    "y": 4077,
+    "w": 302,
+    "h": 101,
+    "text": "\"Massimiliano Valli – a very strong Senior Associate within their Dubai office. "
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button.selected",
+    "x": 167,
+    "y": 4217,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 187,
+    "y": 4217,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/massimiliano-valli"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4383,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4424,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4465,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4506,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4547,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4588,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4653,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4694,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4735,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4776,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4817,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 4881,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 1,
+    "textNodes": 63,
+    "controls": 33,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+     "text": "\"massimiliano valli – a very strong senior associate within ",
+     "cutMin": 271,
+     "cutMax": 271
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 271,
+     "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+     "text": "\"massimiliano valli – a very strong senior associate within ",
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "rect": {
+      "l": 342,
+      "t": 4077,
+      "r": 584,
+      "b": 4093,
+      "w": 242,
+      "h": 16
+     },
+     "clip": {
+      "l": 40,
+      "t": 4077,
+      "r": 322,
+      "b": 4178,
+      "w": 282,
+      "h": 101
+     },
+     "lines": 6
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 10,
+    "linkHidden": 0,
+    "button": 2,
+    "buttonHidden": 0,
+    "text": 15,
+    "textHidden": 1,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"massimiliano valli\" (y 121) has no origin heading",
+   "text": "massimiliano valli"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"senior associate\" (y 157) has no origin heading",
+   "text": "senior associate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"massimiliano is an associate in our corporate practice, advising clients on public and private m&a and private equity tr\" (y 531) has no origin heading",
+   "text": "massimiliano is an associate in our corporate practice, advising clients on public and private m&a and private equity tr"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 1243) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 3320) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"career & qualifications\" (y 3550) has no origin heading",
+   "text": "career & qualifications"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"awards and citations\" (y 4024) has no origin heading",
+   "text": "awards and citations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publications & insights\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "publications & insights"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises cvc capital partners on its agreement to sell d-marin to\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises cvc capital partners on its agreement to sell d-marin to"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises underwriters on us$584 million ipo and listing of dubai \" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises underwriters on us$584 million ipo and listing of dubai "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises ascentium on the acquisition of virtuzone ascentium's st\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises ascentium on the acquisition of virtuzone ascentium's st"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance acts as underwriters’ counsel to lulu retail holdings plc on its"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "as&h clifford chance acts as issuer's counsel to mbc group on its us$222 million"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"view all news and client work featuring massimiliano valli\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "view all news and client work featuring massimiliano valli"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, dubai\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×2 \"award section list icons\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 2,
+   "text": "award section list icons"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 15 served visible (+1 clipped away)",
+   "band": 0,
+   "origin": 0,
+   "eds": 15,
+   "hidden": 1
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 12,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 19,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 237,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 270,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 230,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 280,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 276,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 270,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 253,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 292,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 276,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 202,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 877,
+    "w": 310,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 313,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 953,
+    "w": 105,
+    "h": 37
+   },
+   {
+    "x": 49,
+    "y": 1099,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1123,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1099,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1123,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1243,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1281,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1371,
+    "w": 305,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1407,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1443,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1479,
+    "w": 259,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1526,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1550,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1574,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1598,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1647,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1718,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1754,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1790,
+    "w": 261,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1826,
+    "w": 316,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1862,
+    "w": 246,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1909,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1933,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1957,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1981,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2030,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2100,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2136,
+    "w": 311,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2172,
+    "w": 132,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2219,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2243,
+    "w": 317,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2267,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2291,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2340,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2411,
+    "w": 243,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2447,
+    "w": 309,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2483,
+    "w": 262,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2519,
+    "w": 314,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2555,
+    "w": 298,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2591,
+    "w": 171,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2638,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2662,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2686,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2710,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2759,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2829,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2865,
+    "w": 250,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2901,
+    "w": 297,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2937,
+    "w": 295,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2973,
+    "w": 167,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3020,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3044,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3068,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3092,
+    "w": 208,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3141,
+    "w": 91,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 3222,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 83,
+    "y": 3246,
+    "w": 194,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3320,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 3370,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3405,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3441,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3476,
+    "w": 149,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 3552,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3605,
+    "w": 238,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3624,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3668,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3711,
+    "w": 229,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3731,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3774,
+    "w": 163,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3818,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3837,
+    "w": 32,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3881,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3924,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3944,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 4028,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 4080,
+    "w": 271,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 4097,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4080,
+    "w": 245,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4097,
+    "w": 251,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4114,
+    "w": 206,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4131,
+    "w": 272,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4148,
+    "w": 262,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4165,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4385,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4426,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4467,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4508,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4549,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4590,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4655,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4696,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4737,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4778,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4819,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4885,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 237,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 270,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 230,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 280,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 276,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 270,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 253,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 292,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 276,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 202,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 877,
+    "w": 310,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 313,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 953,
+    "w": 105,
+    "h": 37
+   },
+   {
+    "x": 49,
+    "y": 1099,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1123,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1099,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1123,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1243,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1281,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1372,
+    "w": 305,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1408,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1444,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1480,
+    "w": 259,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1527,
+    "w": 267,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1551,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1575,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1599,
+    "w": 257,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1648,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 1718,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1754,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1790,
+    "w": 261,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1826,
+    "w": 316,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1862,
+    "w": 246,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 1909,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1933,
+    "w": 314,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1957,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1981,
+    "w": 179,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2030,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2101,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2137,
+    "w": 311,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2173,
+    "w": 132,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2220,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2244,
+    "w": 317,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2268,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2292,
+    "w": 286,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2341,
+    "w": 98,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2411,
+    "w": 243,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2447,
+    "w": 309,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2483,
+    "w": 262,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2519,
+    "w": 314,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2555,
+    "w": 298,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2591,
+    "w": 171,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2638,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2662,
+    "w": 318,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2686,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2710,
+    "w": 165,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2759,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2830,
+    "w": 313,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2866,
+    "w": 250,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2902,
+    "w": 297,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2938,
+    "w": 295,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2974,
+    "w": 167,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 3021,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3045,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3069,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3093,
+    "w": 208,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3142,
+    "w": 91,
+    "h": 17
+   },
+   {
+    "x": 75,
+    "y": 3221,
+    "w": 210,
+    "h": 18
+   },
+   {
+    "x": 83,
+    "y": 3245,
+    "w": 194,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3319,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 3369,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3405,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3440,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3476,
+    "w": 149,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 3551,
+    "w": 166,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3604,
+    "w": 238,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3623,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3667,
+    "w": 254,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3710,
+    "w": 229,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3730,
+    "w": 150,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3773,
+    "w": 163,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3817,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3836,
+    "w": 32,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3880,
+    "w": 212,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3923,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3943,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 68,
+    "y": 4025,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 4077,
+    "w": 271,
+    "h": 16
+   },
+   {
+    "x": 40,
+    "y": 4094,
+    "w": 243,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4077,
+    "w": 242,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4094,
+    "w": 251,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4111,
+    "w": 206,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4128,
+    "w": 272,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4145,
+    "w": 262,
+    "h": 16
+   },
+   {
+    "x": 342,
+    "y": 4162,
+    "w": 101,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4383,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4424,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4465,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4506,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4547,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4588,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4653,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4694,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4735,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4776,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4817,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4882,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

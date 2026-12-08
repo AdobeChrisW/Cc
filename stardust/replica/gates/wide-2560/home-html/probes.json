@@ -1,0 +1,104 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T19:10:51.264Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 11,
+   "offPage": 17,
+   "textNodes": 77,
+   "controls": 52,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-text",
+    "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-body > p",
+    "text": "a backdrop of conflicts, continued resource nationalism, as ",
+    "cutMin": 0,
+    "cutMax": 171
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-text",
+    "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "text": "find out more about managing political risk in a volatile wo",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 2,
+    "clipper": "div.insight-cards-text",
+    "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "text": "find out more",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero-carousel-slide",
+    "path": "div.hero-carousel-slide > div.hero-carousel-text > div.hero-carousel-headline > h2#the-forces-reshaping-the-global-healthcare-and-life-sciences-sectors",
+    "text": "the forces reshaping the global healthcare and life sciences",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "CONTROL X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero-carousel-slide",
+    "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+    "text": "find out more",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.hero-carousel-slide",
+    "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+    "text": "find out more",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-title",
+    "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#managing-political-risk-in-a-volatile-world",
+    "text": "managing political risk in a volatile world",
+    "cutMin": 0,
+    "cutMax": 0
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "div.insight-cards-title",
+    "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#a-global-view-on-group-action-litigation-what-lies-ahead-in-2026",
+    "text": "a global view on group action litigation: what lies ahead in",
+    "cutMin": 152,
+    "cutMax": 152
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

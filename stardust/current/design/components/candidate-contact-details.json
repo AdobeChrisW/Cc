@@ -1,0 +1,16 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "candidate-contact-details",
+  "title": "Candidate contact details",
+  "properties": [
+    {
+      "name": "office",
+      "type": "link",
+      "required": true
+    },
+    {
+      "name": "email",
+      "type": "link"
+    }
+  ]
+}

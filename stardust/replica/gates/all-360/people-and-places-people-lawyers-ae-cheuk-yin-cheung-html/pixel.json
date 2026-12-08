@@ -1,0 +1,151 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3874,
+    "mode": "overlap"
+  },
+  "heightDelta": 2,
+  "differingPixels": 10478,
+  "pct": 0.75,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.37,
+  "textBoxes": 83,
+  "textPixels": 327617,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1.4
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.8
+    },
+    {
+      "y0": 3500,
+      "y1": 3874,
+      "pct": 1.3
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.28,
+    "differingPixels": 3882,
+    "compared": {
+      "width": 360,
+      "height": 3876,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2634,
+        "shift": -1,
+        "cumulative": -1
+      },
+      {
+        "y": 2948,
+        "shift": -1,
+        "cumulative": -2
+      }
+    ],
+    "maxOffset": 2,
+    "totalShift": 2,
+    "insertedRows": 0,
+    "deletedRows": 2,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1.4,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.4,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.1,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3500,
+        "y1": 3876,
+        "pct": 0.3,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 39,
+    "totalShift": 2,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/cheuk-yin-cheung"
+  }
+}

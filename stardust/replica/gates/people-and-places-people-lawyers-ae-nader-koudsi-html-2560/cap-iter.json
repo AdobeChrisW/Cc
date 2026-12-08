@@ -1,0 +1,326 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-07T13:18:33.089Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+      "http://localhost:8793/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+    "http://localhost:8793/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#section_main",
+      "isBody": false,
+      "leaves": 30,
+      "w2": 1300
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_main",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "content",
+        "px": 1256,
+        "via": "fixed",
+        "selector": "div.body_container > div.parCenter.parsys > div.profile.section > article.article_2colconverter",
+        "tier": 4,
+        "share": 1,
+        "section": -1,
+        "w1": 1256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 746,
+        "via": "fixed",
+        "selector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol1",
+        "tier": 5,
+        "share": 0.83,
+        "section": 0,
+        "w1": 746,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "div.profile.section > article.article_2colconverter > div.parsyscol1 > section.section_language_tab.section_language_tab_base",
+        "tier": 6,
+        "share": 0.03,
+        "section": 0,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "fixed",
+        "selector": "div.profile.section > article.article_2colconverter > div.parsyscol1 > section.section_language_tab.section_language_tab_base",
+        "tier": 6,
+        "share": 0.07,
+        "section": 0,
+        "w1": 660,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol2.div_profile_template",
+        "tier": 5,
+        "share": 0.17,
+        "section": 1,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 269,
+        "via": "fixed",
+        "selector": "div.profile.section > article.article_2colconverter > div.parsyscol2.div_profile_template > section.section_contactandpersonal",
+        "tier": 6,
+        "share": 0.17,
+        "section": 1,
+        "w1": 269,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_tkosp > div.page_container",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "other",
+        "px": 911,
+        "via": "fixed",
+        "selector": "#ul_tkosp_toolkits_list",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 911,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol1",
+        "px": 746,
+        "capSelector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol1"
+      },
+      {
+        "index": 1,
+        "selector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol2.div_profile_template",
+        "px": 390,
+        "capSelector": "div.parCenter.parsys > div.profile.section > article.article_2colconverter > div.parsyscol2.div_profile_template"
+      }
+    ],
+    "shellMaxWidth": 1300,
+    "contentMaxWidth": 1256,
+    "contentFrom": "content",
+    "maxCap": 1300,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 86
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#section_main",
+      "isBody": false,
+      "leaves": 25,
+      "w2": 1300
+    },
+    "origins": [
+      {
+        "kind": "other",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "body > section.profile-hero > div.page_container.profile-hero__inner",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "shell",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_main",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "content",
+        "px": 1256,
+        "via": "fixed",
+        "selector": "#section_main > div.profile__container > div.profile__section.section > article.profile__body",
+        "tier": 3,
+        "share": 1,
+        "section": -1,
+        "w1": 1256,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 746,
+        "via": "fixed",
+        "selector": "div.profile__container > div.profile__section.section > article.profile__body > div.profile__main",
+        "tier": 4,
+        "share": 0.8,
+        "section": 0,
+        "w1": 746,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "max-width",
+        "selector": "article.profile__body > div.profile__main > div.profile__summary > h3",
+        "tier": 6,
+        "share": 0.04,
+        "section": 0,
+        "w1": 660,
+        "maxWidth": "660px"
+      },
+      {
+        "kind": "module",
+        "px": 660,
+        "via": "max-width",
+        "selector": "div.profile__section.section > article.profile__body > div.profile__main > ul.profile-tabs",
+        "tier": 5,
+        "share": 0.08,
+        "section": 0,
+        "w1": 660,
+        "maxWidth": "660px"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "div.profile__container > div.profile__section.section > article.profile__body > aside.profile__aside",
+        "tier": 4,
+        "share": 0.2,
+        "section": 1,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 269,
+        "via": "fixed",
+        "selector": "div.profile__section.section > article.profile__body > aside.profile__aside > div.contact-card",
+        "tier": 5,
+        "share": 0.2,
+        "section": 1,
+        "w1": 269,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "body > section.login-strip > div.page_container",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "other",
+        "px": 911,
+        "via": "fixed",
+        "selector": "body > section.login-strip > div.page_container > ul.login-strip__tools",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 911,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "div.profile__container > div.profile__section.section > article.profile__body > div.profile__main",
+        "px": 746,
+        "capSelector": "div.profile__container > div.profile__section.section > article.profile__body > div.profile__main"
+      },
+      {
+        "index": 1,
+        "selector": "div.profile__container > div.profile__section.section > article.profile__body > aside.profile__aside",
+        "px": 390,
+        "capSelector": "div.profile__container > div.profile__section.section > article.profile__body > aside.profile__aside"
+      }
+    ],
+    "shellMaxWidth": 1300,
+    "contentMaxWidth": 1256,
+    "contentFrom": "content",
+    "maxCap": 1300,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 65
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1256px = build 1256px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "outer shell",
+        "detail": "live 1300px (#section_main) encloses the 1256px wrapper cap — informational, no content bound of its own",
+        "advisory": true
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "746px = 746px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "390px = 390px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-2560/cap-iter.json"
+}

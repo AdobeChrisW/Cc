@@ -1,0 +1,14 @@
+chrome-parity @ 360px, tolerance 1px
+  live:  https://www.cliffordchance.com/people_and_places/people/lawyers.html (live side from cache stardust/replica/gates/people-and-places-people-lawyers-html-360/chrome-live.json, probed 2026-12-07T12:58:51.377Z — delete the file to re-probe)
+  build: http://localhost:8796/people-and-places-people-lawyers-html-proposed.html
+
+■ header: ✓ parity — 2 paired of 2/2 texts, 2/2 icons
+  region live:  header#header_main — outermost <header>, the one with the nav / most links of 2, box 0,0 360×175; selector #header_main
+  region build: header#header_main.site-header — outermost <header>, the one with the nav / most links of 2, box 0,0 360×175; selector #header_main
+
+■ footer: ✓ parity — 12 paired of 12/12 texts, 1/1 icons
+  region live:  footer#footer_main — outermost <footer>, box 0,3206 360×731; selector #footer_main
+  region build: footer#footer_main.site-footer — outermost <footer>, box 0,3168 360×731; selector #footer_main
+  advisory     REGION OFFSET: page Δy -38px (3206→3168) — the region sits at another page y as one block (the page above is another height); the main content gate owns that height (--strict-region-offset fails it here)
+
+✓ chrome parity within tolerance, 1 advisory group(s) — run crop-compare (pass bar item 5) to confirm in pixels.

@@ -1,0 +1,4 @@
+clip-probe http://localhost:8791/home-html-proposed.html @ 360px — docH 8480, 70 text nodes, 43 controls (HTTP 200, chrome)
+  🔴 TEXT CLIPPED           ×1     in a.nav-show__menu  div.page_container > div.site-header__bar > nav.nav-show > a.nav-show__menu  "show nav bar"  cut 17px
+Clipped: 1 (text clipped 1, text hidden 0, controls hidden 0, controls clipped 0; advisory: clamped 0, collapsed 1, scroll-hidden 0, horizontal 6)
+json → stardust/replica/gates/home-html-360/clip-iter1.json

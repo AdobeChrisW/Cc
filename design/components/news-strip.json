@@ -1,0 +1,45 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "news-strip",
+  "title": "News strip",
+  "anatomy": [
+    {
+      "part": "layout",
+      "selector": "main .section.news-strip-container",
+      "description": "Home-only band above the global footer; the h2 'News' link is default content"
+    },
+    {
+      "part": "list",
+      "selector": ".news-strip-list",
+      "description": "2x2 grid at 60% width offset 30% (one column at 950px and below)"
+    },
+    {
+      "part": "item",
+      "selector": ".news-strip-list li",
+      "repeats": true,
+      "description": "One link: 24px black title, line break, grey 16px summary; black rule on the left"
+    }
+  ],
+  "properties": [
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "One row per news item",
+      "of": [
+        {
+          "name": "link",
+          "type": "link",
+          "required": true,
+          "description": "<p><a><strong>title</strong><br>summary</a></p>"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

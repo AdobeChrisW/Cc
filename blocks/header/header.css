@@ -1,273 +1,654 @@
-/* header and nav layout */
-header .nav-wrapper {
-  background-color: var(--background-color);
-  width: 100%;
-  z-index: 2;
-  position: fixed;
-}
+/* Header — lifted from the gated shared chrome (stardust/prototypes/shared/chrome.css),
+   class names kebab-cased, media queries mobile-first. Rule order follows the lift, so
+   selectors of unrelated elements interleave. */
 
-header nav {
-  box-sizing: border-box;
-  display: grid;
-  grid-template:
-    'hamburger brand tools' var(--nav-height)
-    'sections sections sections' 1fr / auto 1fr auto;
-  align-items: center;
-  gap: 0 24px;
-  margin: auto;
-  max-width: 1248px;
-  height: var(--nav-height);
-  padding: 0 24px;
-  font-family: var(--body-font-family);
-}
+/* stylelint-disable no-descending-specificity */
 
-header nav[aria-expanded='true'] {
-  grid-template:
-    'hamburger brand' var(--nav-height)
-    'sections sections' 1fr
-    'tools tools' var(--nav-height) / auto 1fr;
-  overflow-y: auto;
-  min-height: 100dvh;
-}
-
-@media (width >= 900px) {
-  header .nav-wrapper {
-    position: relative;
-  }
-
-  header nav {
-    display: flex;
-    justify-content: space-between;
-    gap: 0 32px;
-    max-width: 1264px;
-    padding: 0 32px;
-  }
-}
-
-header nav p {
-  margin: 0;
-  line-height: 1;
-}
-
-header nav a:any-link {
-  color: currentcolor;
-}
-
-/* hamburger */
-header nav .nav-hamburger {
-  grid-area: hamburger;
-  height: 22px;
-  display: flex;
-  align-items: center;
-}
-
-header nav .nav-hamburger button {
-  height: 22px;
-  margin: 0;
-  border: 0;
-  border-radius: 0;
-  padding: 0;
-  background-color: var(--background-color);
-  color: inherit;
-  overflow: initial;
-  text-overflow: initial;
-  white-space: initial;
-}
-
-header nav .nav-hamburger-icon,
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  box-sizing: border-box;
-  display: block;
-  position: relative;
-  width: 20px;
-}
-
-header nav .nav-hamburger-icon::before,
-header nav .nav-hamburger-icon::after {
-  content: '';
-  position: absolute;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon,
-header nav[aria-expanded='false'] .nav-hamburger-icon::before,
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  height: 2px;
-  border-radius: 2px;
-  background: currentcolor;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::before {
-  top: -6px;
-}
-
-header nav[aria-expanded='false'] .nav-hamburger-icon::after {
-  top: 6px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon {
-  height: 22px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::before,
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: 3px;
-  left: 1px;
-  transform: rotate(45deg);
-  transform-origin: 2px 1px;
-  width: 24px;
-  height: 2px;
-  border-radius: 2px;
-}
-
-header nav[aria-expanded='true'] .nav-hamburger-icon::after {
-  top: unset;
-  bottom: 3px;
-  transform: rotate(-45deg);
-}
-
-@media (width >= 900px) {
-  header nav .nav-hamburger {
-    display: none;
-    visibility: hidden;
-  }
-}
-
-/* brand */
-header .nav-brand {
-  grid-area: brand;
-  flex-basis: 128px;
-  font-size: var(--heading-font-size-s);
-  font-weight: 700;
-  line-height: 1;
-}
-
-header nav .nav-brand img {
-  width: 128px;
+/* the chrome host reserves --nav-height; the open site finder extends it */
+header.is-finder-open {
   height: auto;
+  min-height: var(--nav-height);
 }
 
-/* sections */
-header nav .nav-sections {
-  grid-area: sections;
-  flex: 1 1 auto;
-  display: none;
-  visibility: hidden;
+.header .site-header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 175px;
+  z-index: 10000;
 }
 
-header nav[aria-expanded='true'] .nav-sections {
+.header .site-header > .page-container {
+  height: 0;
+}
+
+.header .site-header-bar {
+  position: fixed;
+  top: 0;
   display: block;
-  visibility: visible;
-  align-self: start;
+  max-width: var(--shell);
+  width: 100%;
+  background-color: var(--c-white);
+  border-top: 1px solid var(--c-gray3);
+  border-bottom: 1px solid var(--c-gray3);
+  z-index: 2147483000;
 }
 
-header nav .nav-sections ul {
-  list-style: none;
-  padding-left: 0;
-  font-size: var(--body-font-size-s);
+.header .skip-link {
+  position: absolute;
+  top: -300px;
+  left: -1000px;
+  color: #000;
 }
 
-header nav .nav-sections ul > li {
-  font-weight: 500;
+.header .skip-link:focus {
+  top: 20px;
+  left: 20px;
+  z-index: 10;
 }
 
-header nav .nav-sections .nav-drop > button {
-  all: unset;
-  display: inline-block;
+.header .site-header-brand {
+  display: block;
   position: relative;
-  padding-right: 16px;
+  padding: 10px 80px 10px 20px;
+  font-size: 32px;
+  line-height: 16px;
+  font-weight: normal;
+}
+
+.header .site-header-brand a {
+  display: inline;
+  color: var(--c-white);
+}
+
+.header .site-header-brand picture {
+  display: inline;
+}
+
+.header .site-header-brand img {
+  display: block;
+  position: relative;
+  width: auto;
+  max-width: none;
+  height: 20px;
+  margin: 40px 0 14px;
+  padding-left: 4px;
+}
+
+/* Header search form (opened from the Search control) */
+.header .site-search {
+  display: none;
+  position: relative;
+  width: 100%;
+  max-width: var(--shell);
+  height: 38px;
+  margin: 0 auto;
+  background-color: var(--c-white);
+}
+
+.header .site-header.is-search-open .site-search {
+  display: block;
+}
+
+.header .site-search input[type="text"] {
+  display: block;
+  width: calc(100% - 144px);
+  height: 38px;
+  margin-left: 72px;
+  border: 0;
+  border-bottom: 1px solid var(--c-gray3);
+  font: 16px/38px var(--font-brand);
+  color: var(--c-black);
+  outline: none;
+}
+
+.header .site-search input[type="submit"] {
+  display: none;
+}
+
+/* Primary navigation — mobile drawer (base) */
+.header .nav-primary {
+  display: none;
+  position: relative;
+  inset: auto 0;
+  width: 100vw;
+  height: 89vh;
+  margin-bottom: 10px;
+  overflow: hidden auto;
+  background-color: var(--c-white);
+  border-top: 1px solid var(--c-gray3);
+  z-index: 999999;
+}
+
+.header .site-header.is-nav-open .nav-primary {
+  display: block;
+}
+
+.header .nav-primary > ul {
+  display: block;
+  position: relative;
+  width: 100vw;
+  height: 599px;
+  color: var(--c-white);
+}
+
+.header .nav-primary > ul > li {
+  display: block;
+  float: none;
+  margin-left: 0;
+  color: var(--c-white);
+}
+
+.header .nav-primary > ul > li > a {
+  display: block;
+  position: relative;
+  height: auto;
+  padding: 13px 13px 13px 24px;
+  background-color: var(--c-white);
+  color: var(--c-black);
+  font-size: 13px;
+  line-height: 34px;
+  font-weight: var(--fw-normal);
+}
+
+.header .nav-primary > ul > li > a:hover,
+.header .nav-primary > ul > li > a:focus {
+  color: var(--c-blue1);
+  transition: 0.2s;
+}
+
+.header .nav-primary > ul > li > a.is-current {
+  color: var(--c-blue1);
+}
+
+.header .nav-primary > ul > li > a.is-active {
+  background-color: var(--c-gray4);
+  color: var(--c-blue1);
+}
+
+.header .nav-primary svg.chev {
+  display: block;
+  position: absolute;
+  top: 50%;
+  right: 30px;
+  margin-top: -4px;
+  transition: all 0.5s ease;
+}
+
+.header .nav-primary a.is-active > svg.chev {
+  transform: rotate(180deg);
+}
+
+.header .nav-primary a.is-active > svg.chev path {
+  fill: var(--c-blue1);
+}
+
+.header .nav-primary > ul > li.nav-search {
+  display: none;
+  width: 25px;
+  margin-top: -5px;
+}
+
+.header .nav-primary > ul > li.nav-search > a {
+  color: var(--c-white);
+  width: 20px;
+  height: 20px;
+  padding-top: 1px;
+}
+
+.header .nav-primary > ul > li.nav-search > a svg {
+  display: inline;
+  vertical-align: baseline;
+}
+
+.header .nav-primary > ul > li.nav-search > a:hover svg path {
+  fill: var(--c-blue1);
+  transition: 0.2s;
+}
+
+/* Mega-menu panel (hover / focus at desktop). Group widths, column counts, equal heights and
+   the right-to-left group order are the values the source's menu script writes inline. */
+.header .mega {
+  display: none;
+  position: absolute;
+  right: -30px;
+  width: 1300px;
+  height: auto;
+  padding: 32px 0 0;
+  overflow: hidden;
+  background-color: var(--c-white);
+  border-top: 1px solid var(--c-gray3);
+  border-bottom: 1px solid var(--c-gray3);
+  align-items: flex-start;
+}
+
+.header .mega-intro {
+  order: 0;
+  position: relative;
+  width: 270px;
+  margin: -10px auto 0 0;
+  padding: 10px 10px 10px 72px;
+  color: var(--c-black);
+  font-size: var(--fs-h3);
+  line-height: var(--lh-m);
+}
+
+.header .mega-intro-3col {
+  width: calc(20% - 35px);
+}
+
+.header .mega-group {
+  position: relative;
+  box-sizing: content-box;
+  width: var(--gw, 172px);
+  padding-left: 24px;
+  margin: 0 12px 64px 0;
+  border-left: 1px solid #ebebeb;
+  color: #000;
+}
+
+.header .mega a {
+  display: block;
+  margin-bottom: 16px;
+  color: var(--c-black);
+  font-size: 13px;
+  line-height: var(--lh-l);
+}
+
+.header .mega-group > a {
+  width: 148px;
+  margin-bottom: 24px;
+  font-weight: var(--fw-light);
+}
+
+.header .mega-group > ul {
+  position: relative;
+  width: var(--gw, 148px);
+  height: calc(var(--h, 252px) + 16px);
+  columns: var(--cols, 1);
+  column-gap: 24px;
+  column-fill: auto;
+  margin-bottom: -16px;
+}
+
+.header .mega-group-1 > ul {
+  width: 148px;
+  height: var(--h, 252px);
+  margin-bottom: 0;
+}
+
+.header .mega-group-4 > ul {
+  column-gap: 48px;
+}
+
+.header .mega-group > ul > li {
+  break-inside: avoid;
+}
+
+.header .mega-group > ul > li.col-break {
+  break-before: column;
+}
+
+.header .mega-group > ul > li > a {
+  color: var(--c-gray2);
+  font-weight: var(--fw-normal);
+}
+
+.header .mega .nav-visit-item {
+  display: none;
+}
+
+/* Label-less group (live: client-portal/unsubscribe-form): an empty column, 16px rule. */
+.header .mega-group-empty > a {
+  height: 0;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+.header .mega-group-empty > ul {
+  height: 0;
+  margin-bottom: 0;
+}
+
+.header .mega-find label {
+  display: block;
+  margin: 8px 0 26px;
+  font-size: 13px;
+  line-height: var(--lh-l);
+  font-weight: 550;
+  color: var(--c-black);
+}
+
+.header .mega-find form {
+  position: relative;
+  width: 260px;
+}
+
+.header .mega-find input[type="text"] {
+  display: block;
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 56px 0 24px;
+  border: 1px solid var(--c-gray3);
+  border-radius: 50px;
+  font: 13px var(--font-brand);
+  color: var(--c-black);
+  outline: none;
+}
+
+.header .mega-find input[type="text"]::placeholder {
+  color: var(--c-black);
+}
+
+.header .mega-find input[type="submit"] {
+  position: absolute;
+  bottom: 0;
+  right: 8px;
+  width: 48px;
+  height: 48px;
+  border: 0;
+  font-size: 0;
+  cursor: pointer;
+  background: transparent url('../../icons/cc-search.svg') center / 20px 20px no-repeat;
+}
+
+.header .mega-find .mega-find-label-submit {
+  display: none;
+}
+
+/* Client Portal intro: resource-centre toolkit list */
+.header .mega-tools p {
+  width: 270px;
+  margin: 10px 0 32px;
+  font-size: var(--fs-b2);
+  line-height: var(--lh-l);
+  color: var(--c-gray2);
+}
+
+.header .mega-tools li {
+  margin-bottom: 16px;
+  font-size: 13px;
+  color: var(--c-black);
+}
+
+.header .mega-tools a {
+  display: block;
+  margin: 0;
+  line-height: 24px;
+  color: var(--c-black);
+}
+
+.header .mega-tools a svg {
+  position: relative;
+  top: 3px;
+  left: 5px;
+  margin-right: 17px;
+}
+
+.header .mega .nav-visit {
+  display: block;
+  width: 150px;
+  height: 48px;
+  box-sizing: border-box;
+  margin: 35px 0 48px 24px;
+  padding: 14px 14px 14px 32px;
+  border: 1px solid var(--c-black);
+  border-radius: 50px;
+  color: var(--c-black);
+  font-size: 12px;
+  line-height: 150%;
+}
+
+/* Mobile toggles (base) */
+.header .nav-show .nav-show-search {
+  display: block;
+  position: absolute;
+  top: 40px;
+  right: 72px;
+  width: 20px;
+  height: 20px;
+  padding-top: 12px;
+  overflow: hidden;
+  z-index: 2;
+  color: #000;
+}
+
+.header .nav-show .nav-show-menu {
+  position: absolute;
+  top: 53px;
+  right: 24px;
+  width: 20px;
+  height: 0;
+  padding-top: 19px;
+  overflow: hidden;
+
+  /* the source hides the label below a 0-height box; here it is bottom-aligned inside the
+     19px icon box and pushed out sideways, so nothing is cut vertically */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  white-space: nowrap;
+  text-indent: 40px;
+  z-index: 9;
+  color: #000;
+  background: url('../../icons/cc-menu.svg') 0 -2px / 20px 20px no-repeat;
+}
+
+.header .site-header.is-nav-open .nav-show-menu {
+  background-image: url('../../icons/cc-close.svg');
+}
+
+/* Site search finder (opened by the header Search control; in flow under the header).
+   A margin, not padding, so the finder's box starts under the bar; flow-root keeps it from collapsing out. */
+.header {
+  display: flow-root;
+}
+
+.header > .page-container {
+  margin-top: var(--nav-height);
+}
+
+.header .site-finder {
+  display: none;
+}
+
+.header .site-finder.is-open {
+  display: block;
+  max-width: var(--shell);
+  height: auto;
+  margin: 0 10px;
+  padding: 32px 0;
+  clear: both;
+  overflow: visible;
+  background-color: var(--c-white);
+}
+
+.header .site-finder form {
+  display: block;
+  position: relative;
+  max-width: 1150px;
+  margin: 0 20px;
+  font-family: var(--font-brand);
+  font-weight: var(--fw-normal);
+}
+
+.header .site-finder form::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+.header .site-finder fieldset {
+  float: none;
+  position: relative;
+  width: auto;
+  margin-bottom: 16px;
+  border: 0;
+}
+
+.header .site-finder legend,
+.header .site-finder .finder-label {
+  display: none;
+}
+
+.header .site-finder .finder-sector-label {
+  position: absolute;
+  opacity: 0;
+}
+
+.header .site-finder select {
+  display: block;
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+  padding: 0 24px;
+  border: 1px solid var(--c-gray3);
+  border-radius: 50px;
+  appearance: none;
+  background: var(--c-white) url('../../icons/cc-chev.svg') right 24px center no-repeat;
+  font: 13px var(--font-brand);
+  color: var(--c-gray2);
+  outline: none;
+}
+
+.header .site-finder input.finder-query {
+  display: block;
+  float: left;
+  width: calc(100% - 53px);
+  height: 48px;
+  box-sizing: border-box;
+  border: 1px solid var(--c-gray3);
+  border-right: 0;
+  border-radius: 50px 0 0 50px;
+  text-indent: 24px;
+  font: 13px var(--font-brand);
+  color: var(--c-black);
+  outline: none;
+}
+
+.header .site-finder input.finder-query::placeholder {
+  color: var(--c-black);
+}
+
+.header .site-finder input[type="submit"] {
+  display: block;
+  float: left;
+  width: 50px;
+  height: 48px;
+  box-sizing: border-box;
+  border: 1px solid var(--c-gray3);
+  border-left: 0;
+  border-radius: 0 50px 50px 0;
+  font-size: 0;
+  background: var(--c-white) url('../../icons/cc-search.svg') left 8px center no-repeat;
   cursor: pointer;
 }
 
-header nav .nav-sections .nav-drop > button::after {
-  content: '';
-  position: absolute;
-  top: 0.5em;
-  right: 2px;
-  transform: rotate(135deg);
-  width: 6px;
-  height: 6px;
-  border: 2px solid currentcolor;
-  border-radius: 0 1px 0 0;
-  border-width: 2px 2px 0 0;
-}
-
-header nav .nav-sections .nav-drop > button[aria-expanded='true']::after {
-  top: unset;
-  bottom: 0.5em;
-  transform: rotate(315deg);
-}
-
-header nav .nav-sections .nav-drop > button:focus-visible {
-  outline: 2px solid currentcolor;
-  outline-offset: 2px;
-}
-
-header nav .nav-sections ul > li > ul {
-  margin-top: 0;
-}
-
-header nav .nav-sections ul > li > ul > li {
-  font-weight: 400;
-}
-
-header nav .nav-sections .nav-drop > button[aria-expanded='false'] + ul {
-  display: none;
-}
-
-@media (width >= 900px) {
-  header nav .nav-sections {
-    display: block;
-    visibility: visible;
-    white-space: nowrap;
+@media (width > 540px) {
+  .header .site-finder.is-open {
+    height: 48px;
   }
 
-  header nav .nav-sections ul {
+  .header .site-finder form::after {
+    content: none;
+  }
+
+  .header .site-finder fieldset {
+    float: left;
+    margin-bottom: 0;
+  }
+
+  .header .site-finder select {
+    width: 270px;
+    border-right: 0;
+    border-radius: 50px 0 0 50px;
+  }
+
+  .header .site-finder input.finder-query {
+    width: calc(100% - 270px - 48px - 2px);
+    border-radius: 0;
+  }
+}
+
+@media (width >= 1000px) {
+  .header .nav-primary {
+    display: block;
+    position: absolute;
+    inset: 115px 30px 0 40px;
+    width: auto;
+    height: auto;
+    margin-bottom: 0;
+    overflow: visible;
+    background-color: transparent;
+    border-top: 0;
+    z-index: 99999;
+  }
+
+  .header .nav-primary > ul {
+    width: auto;
+    height: auto;
+  }
+
+  .header .nav-primary > ul > li {
+    float: left;
+    margin-left: 32px;
+  }
+
+  .header .nav-primary > ul > li > a {
+    position: static;
+    height: 59px;
+    padding: 0;
+    background-color: transparent;
+    font-size: 16px;
+    line-height: 16px;
+  }
+
+  .header .nav-primary svg.chev {
+    display: none;
+  }
+
+  .header .nav-primary > ul > li.nav-search {
+    display: block;
+  }
+
+  /* the header script adds the source's own state class (selected-hover) on pointer enter */
+  .header .nav-primary > ul > li.selected-hover > .mega,
+  .header .nav-primary > ul > li:focus-within > .mega {
     display: flex;
-    gap: 24px;
+  }
+}
+
+@media (width > 1000px) {
+  .header .site-finder.is-open {
+    margin: 0 20px;
+  }
+
+  .header .site-header-brand {
+    padding-left: 0;
+  }
+
+  .header .site-header-brand img {
+    height: 31px;
+    margin: 46px 0 77px;
+    padding-left: 72px;
+  }
+
+  .header .nav-show .nav-show-search,
+  .header .nav-show .nav-show-menu {
+    display: none;
+  }
+}
+
+@media (width > 1200px) {
+  .header .site-finder form {
+    margin: 0 auto;
+  }
+}
+
+@media (width > 1300px) {
+  .header .site-finder.is-open {
     margin: 0;
   }
-
-  header nav .nav-sections .default-content-wrapper > ul > li {
-    flex: 0 1 auto;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul {
-    display: none;
-    position: relative;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > button[aria-expanded='true'] + ul {
-    display: block;
-    position: absolute;
-    left: -24px;
-    width: 200px;
-    top: 150%;
-    padding: 16px;
-    background-color: var(--light-color);
-    white-space: initial;
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul::before {
-    content: '';
-    position: absolute;
-    top: -8px;
-    left: 16px;
-    width: 0;
-    height: 0;
-    border-left: 8px solid transparent;
-    border-right: 8px solid transparent;
-    border-bottom: 8px solid var(--light-color);
-  }
-
-  header nav .nav-sections .default-content-wrapper > ul > li > ul > li {
-    padding: 8px 0;
-  }
-}
-
-/* tools */
-header nav .nav-tools {
-  grid-area: tools;
 }

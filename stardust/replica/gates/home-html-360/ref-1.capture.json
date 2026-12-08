@@ -1,0 +1,29 @@
+{
+  "writtenBy": "skills/replica/scripts/stitch-shot.mjs",
+  "url": "https://www.cliffordchance.com/home.html",
+  "width": 360,
+  "vh": 900,
+  "height": 8479,
+  "chunks": 10,
+  "denialCheck": "ok",
+  "freeze": "applied",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 5,
+    "intervals": 3,
+    "chains": 2,
+    "delays": [
+      5000,
+      8000,
+      86400000
+    ]
+  },
+  "at": "2026-12-07T12:00:30.232Z"
+}

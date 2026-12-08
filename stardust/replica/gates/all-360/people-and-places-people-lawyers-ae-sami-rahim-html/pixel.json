@@ -1,0 +1,146 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-sami-rahim-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-sami-rahim-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3689,
+    "mode": "overlap"
+  },
+  "heightDelta": 1,
+  "differingPixels": 6011,
+  "pct": 0.45,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-sami-rahim-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.44,
+  "textBoxes": 79,
+  "textPixels": 312102,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.5
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 0
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.4
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 1.2
+    },
+    {
+      "y0": 3500,
+      "y1": 3689,
+      "pct": 0.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.09,
+    "differingPixels": 1249,
+    "compared": {
+      "width": 360,
+      "height": 3690,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2610,
+        "shift": -1,
+        "cumulative": -1
+      }
+    ],
+    "maxOffset": 1,
+    "totalShift": 1,
+    "insertedRows": 0,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.5,
+        "unaligned": 0.5
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 1.4
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0,
+        "unaligned": 1.2
+      },
+      {
+        "y0": 3500,
+        "y1": 3690,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-sami-rahim-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 37,
+    "totalShift": 1,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/sami-rahim"
+  }
+}

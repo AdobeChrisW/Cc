@@ -1,0 +1,247 @@
+{
+ "_provenance": {
+  "writtenBy": "skills/replica/scripts/source-spec.mjs",
+  "writtenAt": "2026-12-07T12:58:39.899Z",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+  "width": 1440,
+  "main": "#section_main",
+  "locale": "en-US"
+ },
+ "page": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+  "width": 1440,
+  "viewport": 1440,
+  "docHeight": 3173,
+  "scrollWidth": 1440,
+  "root": "#section_main",
+  "rootFallback": false,
+  "records": [
+   "scroll",
+   "shape"
+  ],
+  "rootWrapsChrome": false,
+  "tier": "chrome"
+ },
+ "tokens": {
+  "fonts": [
+   {
+    "stack": "CliffordChanceVariableVF",
+    "n": 41
+   },
+   {
+    "stack": "\"Fira Code\", \"Source Code Pro\", monospace",
+    "n": 5
+   }
+  ],
+  "loadedFaces": [
+   "CliffordChanceVariableVF normal normal"
+  ],
+  "textStyles": [
+   {
+    "key": "16/16 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 20,
+    "roles": {
+     "link": 20
+    },
+    "sample": "People & places"
+   },
+   {
+    "key": "16/24 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 24,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 8,
+    "roles": {
+     "link": 7,
+     "p": 1
+    },
+    "sample": "Relevant experience"
+   },
+   {
+    "key": "24/36 400 CliffordChanceVariableVF",
+    "fontSize": 24,
+    "lineHeight": 36,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 5,
+    "roles": {
+     "h5": 5
+    },
+    "sample": "Clifford Chance advises the Joint Lead Managers on The Republic of Türkiye's Re…"
+   },
+   {
+    "key": "13/19.5 400 Fira Code uppercase",
+    "fontSize": 13,
+    "lineHeight": 19.5,
+    "fontWeight": "400",
+    "fontFamily": "Fira Code",
+    "textTransform": "uppercase",
+    "n": 5,
+    "roles": {
+     "time": 5
+    },
+    "sample": "9 July 2026"
+   },
+   {
+    "key": "13/19.5 400 CliffordChanceVariableVF",
+    "fontSize": 13,
+    "lineHeight": 19.5,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 4,
+    "roles": {
+     "link": 2,
+     "li": 2
+    },
+    "sample": "Clifford Chance, Dubai"
+   },
+   {
+    "key": "32/38.4 400 CliffordChanceVariableVF",
+    "fontSize": 32,
+    "lineHeight": 38.4,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 2,
+    "roles": {
+     "h3": 2
+    },
+    "sample": "Nader Koudsi is an English-qualified lawyer at Clifford Chance LLP’s Dubai offi…"
+   },
+   {
+    "key": "16/18 400 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 18,
+    "fontWeight": "400",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "link": 1
+    },
+    "sample": "View all news and client work featuring Nader Koudsi"
+   },
+   {
+    "key": "16/16 550 CliffordChanceVariableVF",
+    "fontSize": 16,
+    "lineHeight": 16,
+    "fontWeight": "550",
+    "fontFamily": "CliffordChanceVariableVF",
+    "textTransform": "none",
+    "n": 1,
+    "roles": {
+     "h2": 1
+    },
+    "sample": "Contact details"
+   }
+  ],
+  "colours": [
+   {
+    "color": "rgb(255, 255, 255)",
+    "n": 14
+   },
+   {
+    "color": "rgb(4, 1, 0)",
+    "n": 12
+   },
+   {
+    "color": "rgb(0, 0, 0)",
+    "n": 11
+   },
+   {
+    "color": "rgb(102, 102, 102)",
+    "n": 5
+   },
+   {
+    "color": "rgb(64, 83, 252)",
+    "n": 3
+   },
+   {
+    "color": "rgb(68, 83, 244)",
+    "n": 1
+   }
+  ],
+  "container": {
+   "left": 152,
+   "right": 172,
+   "content": 1116,
+   "leftCommon": {
+    "x": 152,
+    "n": 19
+   }
+  }
+ },
+ "truncated": {
+  "text": 0,
+  "image": 0
+ },
+ "sections": [
+  {"i":0,"region":"header","y":0,"h":175,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"header#header_main","firstText":"People & places"},
+  {"i":1,"region":"main","y":565,"h":2264,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"div.profile.section","firstText":"Nader Koudsi is an English-qualified lawyer at Clifford Cha…"},
+  {"i":2,"region":"footer","y":2829,"h":344,"background":"none","paddingTop":0,"paddingBottom":0,"selectorHint":"footer#footer_main","firstText":"Sitemap"}
+ ],
+ "nodes": [
+  {"section":0,"region":"header","kind":"image","tag":"img","role":"h1","text":"Clifford Chance","x":70,"y":57,"w":328,"h":31,"fit":"fill","shape":{"pos":"50% 50%"},"natural":[2846,345],"src":"https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png","href":"https://www.cliffordchance.com","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"People & places","x":142,"y":116,"w":113,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(68, 83, 244)","lines":1,"href":"https://www.cliffordchance.com/people_and_places.html?_charset_=UTF-8&fname=&lname=&tags=all&tags=all&office=all&query=&x=0&y=0#partners","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Expertise","x":287,"y":116,"w":67,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/expertise.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Insights","x":386,"y":116,"w":55,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/insights.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Briefings","x":473,"y":116,"w":62,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/briefings.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Innovation","x":568,"y":116,"w":77,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/innovation-hub/innovation.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"About us","x":677,"y":116,"w":65,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/about_us.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Careers","x":774,"y":116,"w":54,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/careers.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Client Portal","x":861,"y":116,"w":88,"h":59,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":1,"href":"https://www.cliffordchance.com/client-portal.html","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"control","tag":"a","role":"link","text":"Search","x":980,"y":111,"w":20,"h":21,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"#","scroll":"fixed 0"},
+  {"section":0,"region":"header","kind":"image","tag":"svg","role":"link","text":"","x":980,"y":112,"w":20,"h":20,"fit":"fill","shape":{"pos":"50% 50%"},"href":"#","scroll":"fixed 0"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"Nader Koudsi is an English-qualified lawyer at Clifford Chance LLP’s Dubai offi…","x":152,"y":595,"w":660,"h":499,"fontFamily":"CliffordChanceVariableVF","fontSize":32,"lineHeight":38.4,"fontWeight":"400","letterSpacing":0.64,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":13},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Relevant experience","x":152,"y":1198,"w":144,"h":24,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(64, 83, 252)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Publications & insights","x":328,"y":1198,"w":161,"h":24,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(0, 0, 0)","lines":1,"href":"#"},
+  {"section":1,"region":"main","kind":"text","tag":"h3","role":"h3","text":"News and client work","x":152,"y":1321,"w":716,"h":38,"fontFamily":"CliffordChanceVariableVF","fontSize":32,"lineHeight":38.4,"fontWeight":"400","letterSpacing":0.64,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Clifford Chance advises the Joint Lead Managers on The Republic of Türkiye's Re…","x":152,"y":1407,"w":716,"h":120,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":3,"href":"https://www.cliffordchance.com/news/news/2026/07/clifford-chance-advises-the-joint-lead-managers-on-the-republic-of-turkiye-regulation.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"The success of the issuance was evidenced by the strong response from investors…","x":152,"y":1527,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2026/07/clifford-chance-advises-the-joint-lead-managers-on-the-republic-of-turkiye-regulation.html"},
+  {"section":1,"region":"main","kind":"text","tag":"time","role":null,"text":"9 July 2026","x":152,"y":1602,"w":72,"h":20,"fontFamily":"Fira Code","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Clifford Chance advises Emirates NBD Bank PJSC on first-of-a-kind issue of US$5…","x":152,"y":1670,"w":716,"h":84,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2024/11/clifford-chance-advises-emirates-nbd-bank.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"ENBD intends to allocate an amount equal to the net proceeds of the SLL Notes t…","x":152,"y":1754,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2024/11/clifford-chance-advises-emirates-nbd-bank.html"},
+  {"section":1,"region":"main","kind":"text","tag":"time","role":null,"text":"27 November 2024","x":152,"y":1829,"w":104,"h":20,"fontFamily":"Fira Code","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Clifford Chance advises on debut international issuance of US$750 million senio…","x":152,"y":1896,"w":716,"h":120,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":3,"href":"https://www.cliffordchance.com/news/news/2024/10/clifford-chance-advises-on-debut-international-issuance.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Global law firm Clifford Chance has advised the Joint Global Coordinators and t…","x":152,"y":2016,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2024/10/clifford-chance-advises-on-debut-international-issuance.html"},
+  {"section":1,"region":"main","kind":"text","tag":"time","role":null,"text":"24 October 2024","x":152,"y":2091,"w":98,"h":20,"fontFamily":"Fira Code","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Clifford Chance advises Emirates NBD Capital and Standard Chartered Bank in rel…","x":152,"y":2159,"w":716,"h":120,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":3,"href":"https://www.cliffordchance.com/news/news/2024/08/clifford-chance-advises-emirates-nbd-capital-and-standard-charte.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"Albaraka Türk is the first interest-free Islamic bank established in Türkiye an…","x":152,"y":2279,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2024/08/clifford-chance-advises-emirates-nbd-capital-and-standard-charte.html"},
+  {"section":1,"region":"main","kind":"text","tag":"time","role":null,"text":"27 August 2024","x":152,"y":2354,"w":91,"h":20,"fontFamily":"Fira Code","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"text","tag":"h5","role":"h5","text":"Clifford Chance advises Saudi Electricity Company on the dual-Series internatio…","x":152,"y":2421,"w":716,"h":156,"fontFamily":"CliffordChanceVariableVF","fontSize":24,"lineHeight":36,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(4, 1, 0)","lines":4,"href":"https://www.cliffordchance.com/news/news/2024/02/clifford-chance-advises-saudi-electricity-company-on-the-dual-se.html"},
+  {"section":1,"region":"main","kind":"text","tag":"p","role":"link","text":"The SEC group is the Kingdom of Saudi Arabia's (the \"KSA\") leading producer of …","x":152,"y":2577,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":2,"href":"https://www.cliffordchance.com/news/news/2024/02/clifford-chance-advises-saudi-electricity-company-on-the-dual-se.html"},
+  {"section":1,"region":"main","kind":"text","tag":"time","role":null,"text":"19 February 2024","x":152,"y":2652,"w":104,"h":20,"fontFamily":"Fira Code","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"uppercase","textAlign":"start","color":"rgb(102, 102, 102)","lines":1},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"View all news and client work featuring Nader Koudsi","x":152,"y":2721,"w":716,"h":48,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":18,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"center","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/news/news&query=/content/cliffordchance/people_and_places/people/lawyers/ae/nader-koudsi&sort=Date&date=10y&_charset_=UTF-8"},
+  {"section":1,"region":"main","kind":"text","tag":"h2","role":"h2","text":"Contact details","x":1039,"y":615,"w":169,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"550","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"li","role":null,"text":"","x":1039,"y":663,"w":229,"h":36,"bg":true,"fit":"auto","src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2219%22%20viewBox%3D%220%200%2016%2019%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M8.00209…"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Clifford Chance, Dubai","x":1073,"y":664,"w":130,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 83, 252)","lines":1,"href":"https://www.cliffordchance.com/people_and_places/people/offices/dubai.html"},
+  {"section":1,"region":"main","kind":"image","tag":"li","role":null,"text":"","x":1039,"y":699,"w":229,"h":36,"bg":true,"fit":"auto","src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2216%22%20height%3D%2216%22%20viewBox%3D%220%200%2016%2016%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M14.9307…"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"+97145032735","x":1039,"y":699,"w":229,"h":36,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":1,"region":"main","kind":"image","tag":"li","role":null,"text":"","x":1039,"y":734,"w":229,"h":36,"bg":true,"fit":"auto","src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%2214%22%20viewBox%3D%220%200%2018%2014%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M1.6155%…"},
+  {"section":1,"region":"main","kind":"control","tag":"a","role":"link","text":"Email me","x":1073,"y":735,"w":53,"h":16,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(64, 83, 252)","lines":1,"href":"mailto:nader.koudsi@cliffordchance.com"},
+  {"section":1,"region":"main","kind":"image","tag":"li","role":null,"text":"","x":1039,"y":770,"w":229,"h":20,"bg":true,"fit":"auto","src":"data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2218%22%20height%3D%2218%22%20viewBox%3D%220%200%2018%2018%22%20fill%3D%22none%22%3E%3Cpath%20d%3D%22M9%2018C…"},
+  {"section":1,"region":"main","kind":"text","tag":"li","role":null,"text":"Speaks English and Arabic","x":1039,"y":770,"w":229,"h":20,"fontFamily":"CliffordChanceVariableVF","fontSize":13,"lineHeight":19.5,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(0, 0, 0)","lines":1},
+  {"section":2,"region":"footer","kind":"image","tag":"svg","role":null,"text":"","x":142,"y":2877,"w":67,"h":50,"fit":"fill","shape":{"pos":"50% 50%"}},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Sitemap","x":620,"y":2876,"w":59,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/sitemap.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Accessibility","x":620,"y":2916,"w":89,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/accessibility.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Alumni Network","x":620,"y":2956,"w":118,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/alumni_network.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Attorney advertising","x":620,"y":2996,"w":146,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/attorney-advertising.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Complaints","x":620,"y":3036,"w":82,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/complaints.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Contact us","x":620,"y":3076,"w":77,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/contact.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Illegal use of our name","x":870,"y":2876,"w":158,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Legal Statements","x":870,"y":2916,"w":122,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Modern Slavery Act","x":870,"y":2956,"w":140,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Privacy","x":870,"y":2996,"w":52,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/privacy_statement.html"},
+  {"section":2,"region":"footer","kind":"control","tag":"a","role":"link","text":"Subscribe","x":870,"y":3036,"w":71,"h":18,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":16,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1,"href":"https://www.cliffordchance.com/Legal_statements/subscribe.html"},
+  {"section":2,"region":"footer","kind":"text","tag":"p","role":null,"text":"© 2026 Clifford Chance","x":1110,"y":2877,"w":170,"h":24,"fontFamily":"CliffordChanceVariableVF","fontSize":16,"lineHeight":24,"fontWeight":"400","letterSpacing":0,"textTransform":"none","textAlign":"start","color":"rgb(255, 255, 255)","lines":1}
+ ]
+}

@@ -1,0 +1,5484 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:18:45.931Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+  "at": "2026-12-07T18:18:45.852Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4162,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 70,
+    "y": 1,
+    "w": 1300,
+    "h": 174,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 70,
+    "y": 57,
+    "w": 1220,
+    "h": 31,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 70,
+    "y": 57,
+    "w": 328,
+    "h": 31,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_0 > a.selected",
+    "x": 142,
+    "y": 116,
+    "w": 113,
+    "h": 59,
+    "text": "people & places",
+    "href": "/people_and_places.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_1 > a",
+    "x": 287,
+    "y": 116,
+    "w": 67,
+    "h": 59,
+    "text": "expertise",
+    "href": "/expertise.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_2 > a",
+    "x": 386,
+    "y": 116,
+    "w": 55,
+    "h": 59,
+    "text": "insights",
+    "href": "/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_3 > a",
+    "x": 473,
+    "y": 116,
+    "w": 62,
+    "h": 59,
+    "text": "briefings",
+    "href": "/briefings.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_4 > a",
+    "x": 568,
+    "y": 116,
+    "w": 77,
+    "h": 59,
+    "text": "innovation",
+    "href": "/innovation-hub/innovation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_5 > a",
+    "x": 677,
+    "y": 116,
+    "w": 65,
+    "h": 59,
+    "text": "about us",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_6 > a",
+    "x": 774,
+    "y": 116,
+    "w": 54,
+    "h": 59,
+    "text": "careers",
+    "href": "/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_7 > a",
+    "x": 861,
+    "y": 116,
+    "w": 88,
+    "h": 59,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#li_search_2020 > a",
+    "x": 980,
+    "y": 111,
+    "w": 20,
+    "h": 21,
+    "text": "search",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 766,
+    "y": 175,
+    "w": 504,
+    "h": 420,
+    "text": "inaamul laher",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 142,
+    "y": 239,
+    "w": 710,
+    "h": 53,
+    "level": 2,
+    "text": "inaamul laher"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 142,
+    "y": 300,
+    "w": 700,
+    "h": 31,
+    "level": 3,
+    "text": "partner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > h3",
+    "x": 152,
+    "y": 595,
+    "w": 660,
+    "h": 115,
+    "level": 3,
+    "text": "inaamul laher is based in abu dhabi and leads our middle east transactional construction practice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 152,
+    "y": 774,
+    "w": 660,
+    "h": 72,
+    "text": "He advises sponsors, financial investors, lenders and government entities on the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 152,
+    "y": 870,
+    "w": 660,
+    "h": 72,
+    "text": "Inaamul has acted on, and continues to be involved in, some of the highest profi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 152,
+    "y": 1006,
+    "w": 144,
+    "h": 24,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li > a.section_publicationsandinsights",
+    "x": 328,
+    "y": 1006,
+    "w": 161,
+    "h": 24,
+    "text": "publications & insights",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1089,
+    "w": 660,
+    "h": 24,
+    "text": "Engie-led sponsor consortium on 500MW wind IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1137,
+    "w": 660,
+    "h": 48,
+    "text": "Sponsors on the EPC contract and process technology for a greenfield ammonia pla"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1209,
+    "w": 660,
+    "h": 24,
+    "text": "Elia on the construction of the world's first artificial renewable energy island"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1257,
+    "w": 660,
+    "h": 24,
+    "text": "AMEA Power on 500MW Abydos solar PV IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1305,
+    "w": 660,
+    "h": 24,
+    "text": "AMEA Power on 500MW Amunet wind IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1353,
+    "w": 660,
+    "h": 48,
+    "text": "Procuring entity on the innovative collaborative contracting arrangements for th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1425,
+    "w": 660,
+    "h": 24,
+    "text": "TAQA on its acquisition of a controlling stake in Masdar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1473,
+    "w": 660,
+    "h": 48,
+    "text": "Borouge on the EPC and process technology agreements for a major polyolefins com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1545,
+    "w": 660,
+    "h": 48,
+    "text": "Qiddiya Investment Company on the construction and ride contracts for the Six Fl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1617,
+    "w": 660,
+    "h": 48,
+    "text": "Globeleq and its consortium partners on the LTSA for the 450MW gas fired Temane "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1689,
+    "w": 660,
+    "h": 48,
+    "text": "National oil company on the EPC and licensing arrangements for two major offshor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1761,
+    "w": 660,
+    "h": 24,
+    "text": "Lenders on the 2GW Al Dhafra solar PV IPP in Abu Dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1809,
+    "w": 660,
+    "h": 48,
+    "text": "Marubeni and TAQA on the EPC, O&M and LTSA for the Aramco Tanajib steam and coge"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1881,
+    "w": 660,
+    "h": 48,
+    "text": "Marafiq/Duqm Power Company on the EPC contract and LTSA for an integrated combin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 1953,
+    "w": 660,
+    "h": 48,
+    "text": "Masdar on the EPC and O&M contracts for the 200MW Baynouna Solar PV project in J"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2025,
+    "w": 660,
+    "h": 48,
+    "text": "Marubeni-led sponsor consortium on the EPC and O&M contracts for the Shuqaiq 3 I"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2097,
+    "w": 660,
+    "h": 24,
+    "text": "KEPCO on the EPC and turbine maintenance contracts for the Fujeij Wind IPP in Jo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2145,
+    "w": 660,
+    "h": 48,
+    "text": "State Oil Company of Azerbaijan Republic on its revamps of the Heydar Aliyev oil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2217,
+    "w": 660,
+    "h": 48,
+    "text": "a consortium of Danish infrastructure funds on their acquisition from Orsted of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2289,
+    "w": 660,
+    "h": 48,
+    "text": "RWE (as lead sponsor) on the procurement strategy and construction contracts for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 152,
+    "y": 2361,
+    "w": 660,
+    "h": 48,
+    "text": "the lenders on the EPC and O&M contracts for the Mersin, Bilkent and Gaziantep H"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 152,
+    "y": 2454,
+    "w": 716,
+    "h": 38,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 152,
+    "y": 2541,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhab",
+    "href": "/news/news/2026/11/clifford-chance-advises-on-financing-of-26gw-taweelah-c-power-plant-in-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 152,
+    "y": 2541,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 152,
+    "y": 2700,
+    "w": 104,
+    "h": 20,
+    "text": "24 November 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 152,
+    "y": 2767,
+    "w": 716,
+    "h": 132,
+    "text": "advising aldar and mubadala joint venture on acquisition of masdar city square c",
+    "href": "/news/news/2026/09/aldar-mubadala-joint-venture-acquisition-masdar-city-square-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 152,
+    "y": 2767,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "advising aldar and mubadala joint venture on acquisition of masdar city square complex in abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 152,
+    "y": 2926,
+    "w": 91,
+    "h": 20,
+    "text": "1 October 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 152,
+    "y": 2994,
+    "w": 716,
+    "h": 168,
+    "text": "clifford chance advises lenders on multi-billion dollar financing of the world's",
+    "href": "/news/news/2026/07/clifford-chance-advises-lenders-on-multi-billion-dollar-financing.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 152,
+    "y": 2994,
+    "w": 716,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises lenders on multi-billion dollar financing of the world's first 24/7 gigascale solar pv and batte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 152,
+    "y": 3189,
+    "w": 78,
+    "h": 20,
+    "text": "13 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 152,
+    "y": 3256,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises aldar and mubadala joint venture on acquisition of the l",
+    "href": "/news/news/2026/05/clifford-chance-advises-aldar-and-mubadala-joint-venture-on-acquisition-of-the-link-at-masdar-city-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 152,
+    "y": 3256,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises aldar and mubadala joint venture on acquisition of the link at masdar city, abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 152,
+    "y": 3415,
+    "w": 72,
+    "h": 20,
+    "text": "18 May 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 152,
+    "y": 3483,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery sto",
+    "href": "/news/news/2026/04/clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 152,
+    "y": 3483,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery storage project in egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 152,
+    "y": 3642,
+    "w": 85,
+    "h": 20,
+    "text": "15 April 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > a#a_morenews",
+    "x": 152,
+    "y": 3710,
+    "w": 716,
+    "h": 48,
+    "text": "view all news and client work featuring inaamul laher",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 1039,
+    "y": 615,
+    "w": 169,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1073,
+    "y": 664,
+    "w": 158,
+    "h": 16,
+    "text": "clifford chance, abu dhabi",
+    "href": "/people_and_places/people/offices/abu_dhabi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 1039,
+    "y": 699,
+    "w": 229,
+    "h": 36,
+    "text": "+97126132433"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1073,
+    "y": 735,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "inaamul.laher@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.li_sharing_linkedin > a",
+    "x": 1073,
+    "y": 771,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/in/inaamullaher/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.utils_black",
+    "x": 1073,
+    "y": 806,
+    "w": 37,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > span.pageColour_text",
+    "x": 1073,
+    "y": 806,
+    "w": 194,
+    "h": 153,
+    "text": ", , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1113,
+    "y": 806,
+    "w": 128,
+    "h": 16,
+    "text": "chemicals & materials",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 826,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 826,
+    "w": 180,
+    "h": 36,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 865,
+    "w": 79,
+    "h": 16,
+    "text": "infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 865,
+    "w": 154,
+    "h": 36,
+    "text": "networks & interconnectors",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1170,
+    "y": 884,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 884,
+    "w": 178,
+    "h": 36,
+    "text": "real estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1114,
+    "y": 904,
+    "w": 65,
+    "h": 16,
+    "text": "real_estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 904,
+    "w": 194,
+    "h": 36,
+    "text": "renewables & storage",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > span.pageColour_text > a",
+    "x": 1073,
+    "y": 923,
+    "w": 134,
+    "h": 36,
+    "text": "transportation infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_careersandqualifications.section_language_tab > h1",
+    "x": 1039,
+    "y": 1017,
+    "w": 229,
+    "h": 21,
+    "level": 1,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 1043,
+    "y": 1070,
+    "w": 225,
+    "h": 63,
+    "text": "St Edmund Hall, University of Oxford (BA Jurisprudence) 2007"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 1043,
+    "y": 1133,
+    "w": 225,
+    "h": 44,
+    "text": "Trainee Solicitor, Linklaters 2009"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 1043,
+    "y": 1176,
+    "w": 225,
+    "h": 63,
+    "text": "Admitted as solicitor in England & Wales 2011"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 1043,
+    "y": 1239,
+    "w": 225,
+    "h": 44,
+    "text": "Joined Clifford Chance 2013"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 1043,
+    "y": 1283,
+    "w": 225,
+    "h": 20,
+    "text": "Partner since May 2023"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_awardsandcitations.section_language_tab > h1",
+    "x": 1039,
+    "y": 1366,
+    "w": 229,
+    "h": 22,
+    "level": 1,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 1039,
+    "y": 1420,
+    "w": 249,
+    "h": 104,
+    "text": "Inaamul Laher is identified in the Next Generation Partners."
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.div_awards_container > ul > li",
+    "x": 1288,
+    "y": 1420,
+    "w": 249,
+    "h": 121,
+    "text": "'Laher is a key port of call for government entities, lenders, and sponsors'."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a.selected",
+    "x": 1080,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1100,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1120,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1140,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1160,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1180,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1200,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_awardsandcitations > li > a",
+    "x": 1220,
+    "y": 1613,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 1237,
+    "y": 0,
+    "w": 61,
+    "h": 137,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 1237,
+    "y": 114,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Client Portal",
+    "x": 142,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Toolkit",
+    "x": 339,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "financial markets toolkit",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Insights",
+    "x": 536,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "talking tech insights",
+    "href": "/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Blogs",
+    "x": 732,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "blogs",
+    "href": "/insights/resources/blogs.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 1065,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 1029,
+    "y": -180,
+    "w": 269,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 1029,
+    "y": -108,
+    "w": 269,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 1101,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 1072,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 1212,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/partners/ae/inaamul-laher.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 620,
+    "y": 3865,
+    "w": 59,
+    "h": 18,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 620,
+    "y": 3905,
+    "w": 89,
+    "h": 18,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 620,
+    "y": 3945,
+    "w": 118,
+    "h": 18,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 620,
+    "y": 3985,
+    "w": 146,
+    "h": 18,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 620,
+    "y": 4025,
+    "w": 82,
+    "h": 18,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 620,
+    "y": 4065,
+    "w": 77,
+    "h": 18,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 870,
+    "y": 3865,
+    "w": 158,
+    "h": 18,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 870,
+    "y": 3905,
+    "w": 122,
+    "h": 18,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 870,
+    "y": 3945,
+    "w": 140,
+    "h": 18,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 870,
+    "y": 3985,
+    "w": 52,
+    "h": 18,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 870,
+    "y": 4025,
+    "w": 71,
+    "h": 18,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 1110,
+    "y": 3866,
+    "w": 170,
+    "h": 24,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 13,
+    "textNodes": 127,
+    "controls": 60,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "li#li_search_2020",
+     "path": "nav.nav_primary > ul.nav_primary_ul_level_1 > li#li_search_2020 > a",
+     "text": "search",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.div_awards_container",
+     "path": "section.section_awardsandcitations.section_language_tab > div.div_awards_container > ul > li",
+     "text": "'laher is a key port of call for government entities, lender",
+     "cutMin": 139,
+     "cutMax": 139
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.div_awards_container",
+     "path": "div.div_awards_container > ul > li > b",
+     "text": "legal 500 emea 2026, construction (including disputes) – uni",
+     "cutMin": 151,
+     "cutMax": 151
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/inaamul-laher",
+  "at": "2026-12-07T18:18:44.342Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4161,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 70,
+    "y": 57,
+    "w": 1220,
+    "h": 31,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 70,
+    "y": 57,
+    "w": 328,
+    "h": 31,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.is-current.has-panel",
+    "x": 142,
+    "y": 116,
+    "w": 113,
+    "h": 59,
+    "text": "people & places",
+    "href": "/people_and_places.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 287,
+    "y": 116,
+    "w": 67,
+    "h": 59,
+    "text": "expertise",
+    "href": "/expertise.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 386,
+    "y": 116,
+    "w": 55,
+    "h": 59,
+    "text": "insights",
+    "href": "/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 473,
+    "y": 116,
+    "w": 62,
+    "h": 59,
+    "text": "briefings",
+    "href": "/briefings.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 568,
+    "y": 116,
+    "w": 77,
+    "h": 59,
+    "text": "innovation",
+    "href": "/innovation-hub/innovation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 677,
+    "y": 116,
+    "w": 65,
+    "h": 59,
+    "text": "about us",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 774,
+    "y": 116,
+    "w": 54,
+    "h": 59,
+    "text": "careers",
+    "href": "/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 861,
+    "y": 116,
+    "w": 88,
+    "h": 59,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.nav-search > a",
+    "x": 980,
+    "y": 111,
+    "w": 20,
+    "h": 21,
+    "text": "search",
+    "href": "/people-and-places/people/lawyers/ae/inaamul-laher"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 70,
+    "y": 175,
+    "w": 1300,
+    "h": 340,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 766,
+    "y": 175,
+    "w": 504,
+    "h": 420,
+    "text": "inaamul laher",
+    "file": "media_11bc46eb25b612e8323406d0648aeb3a72"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#inaamul-laher",
+    "x": 142,
+    "y": 239,
+    "w": 710,
+    "h": 53,
+    "level": 1,
+    "text": "inaamul laher"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#partner",
+    "x": 142,
+    "y": 300,
+    "w": 700,
+    "h": 31,
+    "level": 3,
+    "text": "partner"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > h3#inaamul-laher-is-based-in-abu-dhabi-and-leads-our-middle-east-transactional-construction-practice",
+    "x": 152,
+    "y": 595,
+    "w": 660,
+    "h": 115,
+    "level": 3,
+    "text": "inaamul laher is based in abu dhabi and leads our middle east transactional construction practice."
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 152,
+    "y": 774,
+    "w": 660,
+    "h": 72,
+    "text": "He advises sponsors, financial investors, lenders and government entities on the"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 152,
+    "y": 870,
+    "w": 660,
+    "h": 72,
+    "text": "Inaamul has acted on, and continues to be involved in, some of the highest profi"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 152,
+    "y": 1006,
+    "w": 144,
+    "h": 24,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/inaamul-laher"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 328,
+    "y": 1006,
+    "w": 161,
+    "h": 24,
+    "text": "publications & insights",
+    "href": "/people-and-places/people/lawyers/ae/inaamul-laher"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1089,
+    "w": 660,
+    "h": 24,
+    "text": "Engie-led sponsor consortium on 500MW wind IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1137,
+    "w": 660,
+    "h": 48,
+    "text": "Sponsors on the EPC contract and process technology for a greenfield ammonia pla"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1209,
+    "w": 660,
+    "h": 24,
+    "text": "Elia on the construction of the world's first artificial renewable energy island"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1257,
+    "w": 660,
+    "h": 24,
+    "text": "AMEA Power on 500MW Abydos solar PV IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1305,
+    "w": 660,
+    "h": 24,
+    "text": "AMEA Power on 500MW Amunet wind IPP in Egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1353,
+    "w": 660,
+    "h": 48,
+    "text": "Procuring entity on the innovative collaborative contracting arrangements for th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1425,
+    "w": 660,
+    "h": 24,
+    "text": "TAQA on its acquisition of a controlling stake in Masdar"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1473,
+    "w": 660,
+    "h": 48,
+    "text": "Borouge on the EPC and process technology agreements for a major polyolefins com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1545,
+    "w": 660,
+    "h": 48,
+    "text": "Qiddiya Investment Company on the construction and ride contracts for the Six Fl"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1617,
+    "w": 660,
+    "h": 48,
+    "text": "Globeleq and its consortium partners on the LTSA for the 450MW gas fired Temane "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1689,
+    "w": 660,
+    "h": 48,
+    "text": "National oil company on the EPC and licensing arrangements for two major offshor"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1761,
+    "w": 660,
+    "h": 24,
+    "text": "Lenders on the 2GW Al Dhafra solar PV IPP in Abu Dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1809,
+    "w": 660,
+    "h": 48,
+    "text": "Marubeni and TAQA on the EPC, O&M and LTSA for the Aramco Tanajib steam and coge"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1881,
+    "w": 660,
+    "h": 48,
+    "text": "Marafiq/Duqm Power Company on the EPC contract and LTSA for an integrated combin"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 1953,
+    "w": 660,
+    "h": 48,
+    "text": "Masdar on the EPC and O&M contracts for the 200MW Baynouna Solar PV project in J"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2025,
+    "w": 660,
+    "h": 48,
+    "text": "Marubeni-led sponsor consortium on the EPC and O&M contracts for the Shuqaiq 3 I"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2097,
+    "w": 660,
+    "h": 24,
+    "text": "KEPCO on the EPC and turbine maintenance contracts for the Fujeij Wind IPP in Jo"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2145,
+    "w": 660,
+    "h": 48,
+    "text": "State Oil Company of Azerbaijan Republic on its revamps of the Heydar Aliyev oil"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2217,
+    "w": 660,
+    "h": 48,
+    "text": "a consortium of Danish infrastructure funds on their acquisition from Orsted of "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2289,
+    "w": 660,
+    "h": 48,
+    "text": "RWE (as lead sponsor) on the procurement strategy and construction contracts for"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 152,
+    "y": 2361,
+    "w": 660,
+    "h": 48,
+    "text": "the lenders on the EPC and O&M contracts for the Mersin, Bilkent and Gaziantep H"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 152,
+    "y": 2454,
+    "w": 716,
+    "h": 38,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 152,
+    "y": 2541,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhab",
+    "href": "/news/news/2026/11/clifford-chance-advises-on-financing-of-26gw-taweelah-c-power-plant-in-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-on-financing-of-26gw-taweelah-c-power-plant-in-abu-dhabi",
+    "x": 152,
+    "y": 2541,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 152,
+    "y": 2700,
+    "w": 104,
+    "h": 20,
+    "text": "24 November 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 152,
+    "y": 2767,
+    "w": 716,
+    "h": 132,
+    "text": "advising aldar and mubadala joint venture on acquisition of masdar city square c",
+    "href": "/news/news/2026/09/aldar-mubadala-joint-venture-acquisition-masdar-city-square-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#advising-aldar-and-mubadala-joint-venture-on-acquisition-of-masdar-city-square-complex-in-abu-dhabi",
+    "x": 152,
+    "y": 2767,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "advising aldar and mubadala joint venture on acquisition of masdar city square complex in abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 152,
+    "y": 2926,
+    "w": 91,
+    "h": 20,
+    "text": "1 October 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 152,
+    "y": 2994,
+    "w": 716,
+    "h": 168,
+    "text": "clifford chance advises lenders on multi-billion dollar financing of the world's",
+    "href": "/news/news/2026/07/clifford-chance-advises-lenders-on-multi-billion-dollar-financing.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-lenders-on-multi-billion-dollar-financing-of-the-worlds-first-247-gigascale-solar-pv-and-battery-storage-project-in-abu-dhabi",
+    "x": 152,
+    "y": 2994,
+    "w": 716,
+    "h": 120,
+    "level": 5,
+    "text": "clifford chance advises lenders on multi-billion dollar financing of the world's first 24/7 gigascale solar pv and batte"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 152,
+    "y": 3189,
+    "w": 78,
+    "h": 20,
+    "text": "13 July 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 152,
+    "y": 3256,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises aldar and mubadala joint venture on acquisition of the l",
+    "href": "/news/news/2026/05/clifford-chance-advises-aldar-and-mubadala-joint-venture-on-acquisition-of-the-link-at-masdar-city-abu-dhabi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-aldar-and-mubadala-joint-venture-on-acquisition-of-the-link-at-masdar-city-abu-dhabi",
+    "x": 152,
+    "y": 3256,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises aldar and mubadala joint venture on acquisition of the link at masdar city, abu dhabi"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 152,
+    "y": 3415,
+    "w": 72,
+    "h": 20,
+    "text": "18 May 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 152,
+    "y": 3483,
+    "w": 716,
+    "h": 132,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery sto",
+    "href": "/news/news/2026/04/clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-amea-power-on-award-winning-abydos-solar-and-battery-storage-project-in-egypt",
+    "x": 152,
+    "y": 3483,
+    "w": 716,
+    "h": 84,
+    "level": 5,
+    "text": "clifford chance advises amea power on award-winning abydos solar and battery storage project in egypt"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 152,
+    "y": 3642,
+    "w": 85,
+    "h": 20,
+    "text": "15 April 2026"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-more > p > a",
+    "x": 152,
+    "y": 3709,
+    "w": 716,
+    "h": 48,
+    "text": "view all news and client work featuring inaamul laher",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 1039,
+    "y": 615,
+    "w": 169,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 1073,
+    "y": 664,
+    "w": 158,
+    "h": 16,
+    "text": "clifford chance, abu dhabi",
+    "href": "/people_and_places/people/offices/abu_dhabi.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 1039,
+    "y": 699,
+    "w": 229,
+    "h": 36,
+    "text": "+97126132433"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 1073,
+    "y": 735,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "inaamul.laher@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-linkedin > a",
+    "x": 1073,
+    "y": 771,
+    "w": 50,
+    "h": 16,
+    "text": "linkedin",
+    "href": "/in/inaamullaher/"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-label",
+    "x": 1073,
+    "y": 806,
+    "w": 40,
+    "h": 16,
+    "text": "Sector"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value",
+    "x": 1073,
+    "y": 806,
+    "w": 194,
+    "h": 153,
+    "text": ", , , , , , , , ,"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1113,
+    "y": 806,
+    "w": 128,
+    "h": 16,
+    "text": "chemicals & materials",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 826,
+    "w": 111,
+    "h": 16,
+    "text": "energy & resources",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 826,
+    "w": 180,
+    "h": 36,
+    "text": "industrials, transport & mobility",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 865,
+    "w": 79,
+    "h": 16,
+    "text": "infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 865,
+    "w": 154,
+    "h": 36,
+    "text": "networks & interconnectors",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1170,
+    "y": 884,
+    "w": 51,
+    "h": 16,
+    "text": "oil & gas",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 884,
+    "w": 178,
+    "h": 36,
+    "text": "real estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1114,
+    "y": 904,
+    "w": 65,
+    "h": 16,
+    "text": "real_estate",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 904,
+    "w": 194,
+    "h": 36,
+    "text": "renewables & storage",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.contact-card-item-labelled.contact-card-item-sector > span.contact-card-value > a",
+    "x": 1073,
+    "y": 923,
+    "w": 134,
+    "h": 36,
+    "text": "transportation infrastructure",
+    "href": "/search-2019.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-careers > div.contact-details-section-heading > h2#career--qualifications",
+    "x": 1069,
+    "y": 1017,
+    "w": 166,
+    "h": 21,
+    "level": 2,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 1043,
+    "y": 1070,
+    "w": 225,
+    "h": 63,
+    "text": "St Edmund Hall, University of Oxford (BA Jurisprudence) 2007"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 1043,
+    "y": 1133,
+    "w": 225,
+    "h": 44,
+    "text": "Trainee Solicitor, Linklaters 2009"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 1043,
+    "y": 1176,
+    "w": 225,
+    "h": 63,
+    "text": "Admitted as solicitor in England & Wales 2011"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 1043,
+    "y": 1239,
+    "w": 225,
+    "h": 44,
+    "text": "Joined Clifford Chance 2013"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 1043,
+    "y": 1283,
+    "w": 225,
+    "h": 20,
+    "text": "Partner since May 2023"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-heading > h2#awards-and-citations",
+    "x": 1067,
+    "y": 1365,
+    "w": 154,
+    "h": 21,
+    "level": 2,
+    "text": "awards and citations"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list.contact-details-slides > ul > li",
+    "x": 1039,
+    "y": 1418,
+    "w": 249,
+    "h": 155,
+    "text": "Inaamul Laher is identified in the Next Generation Partners."
+   },
+   {
+    "kind": "text",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list.contact-details-slides > ul > li",
+    "x": 1288,
+    "y": 1418,
+    "w": 249,
+    "h": 155,
+    "text": "'Laher is a key port of call for government entities, lenders, and sponsors'."
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button.selected",
+    "x": 1080,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1100,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1120,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1140,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1160,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1180,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1200,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-dots > button",
+    "x": 1220,
+    "y": 1611,
+    "w": 8,
+    "h": 8,
+    "text": "award section list icons"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 1237,
+    "y": 0,
+    "w": 61,
+    "h": 137,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 1237,
+    "y": 114,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/inaamul-laher"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 142,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 339,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "financial markets toolkit",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 536,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "talking tech insights",
+    "href": "/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 732,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "blogs",
+    "href": "/insights/resources/blogs.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -392,
+    "w": 340,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -304,
+    "w": 340,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -216,
+    "w": 340,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 1006,
+    "y": -175,
+    "w": 340,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 3864,
+    "w": 59,
+    "h": 18,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 3904,
+    "w": 89,
+    "h": 18,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 3944,
+    "w": 118,
+    "h": 18,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 3984,
+    "w": 146,
+    "h": 18,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 4024,
+    "w": 82,
+    "h": 18,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 4064,
+    "w": 77,
+    "h": 18,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 3864,
+    "w": 158,
+    "h": 18,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 3904,
+    "w": 122,
+    "h": 18,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 3944,
+    "w": 140,
+    "h": 18,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 3984,
+    "w": 52,
+    "h": 18,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 4024,
+    "w": 71,
+    "h": 18,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 1110,
+    "y": 3865,
+    "w": 170,
+    "h": 24,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 2,
+    "offPage": 13,
+    "textNodes": 125,
+    "controls": 57,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+     "text": "'laher is a key port of call for government entities, lender",
+     "cutMin": 47,
+     "cutMax": 47
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "path": "div.contact-details-section-list.contact-details-slides > ul > li > strong",
+     "text": "legal 500 emea 2026, construction (including disputes) – uni",
+     "cutMin": 59,
+     "cutMax": 59
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 47,
+     "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+     "text": "'laher is a key port of call for government entities, lender",
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "rect": {
+      "l": 1288,
+      "t": 1418,
+      "r": 1455,
+      "b": 1434,
+      "w": 167,
+      "h": 16
+     },
+     "clip": {
+      "l": 1039,
+      "t": 1418,
+      "r": 1268,
+      "b": 1573,
+      "w": 229,
+      "h": 155
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 59,
+     "path": "div.contact-details-section-list.contact-details-slides > ul > li > strong",
+     "text": "legal 500 emea 2026, construction (including disputes) – uni",
+     "clipper": "div.contact-details-section-list.contact-details-slides",
+     "rect": {
+      "l": 1288,
+      "t": 1482,
+      "r": 1499,
+      "b": 1498,
+      "w": 211,
+      "h": 16
+     },
+     "clip": {
+      "l": 1039,
+      "t": 1418,
+      "r": 1268,
+      "b": 1573,
+      "w": 229,
+      "h": 155
+     },
+     "lines": 3
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 21,
+    "linkHidden": 0,
+    "button": 8,
+    "buttonHidden": 0,
+    "text": 37,
+    "textHidden": 1,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"inaamul laher\" (y 239) has no origin heading",
+   "text": "inaamul laher"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"partner\" (y 300) has no origin heading",
+   "text": "partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"inaamul laher is based in abu dhabi and leads our middle east transactional construction practice.\" (y 595) has no origin heading",
+   "text": "inaamul laher is based in abu dhabi and leads our middle east transactional construction practice."
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 615) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"career & qualifications\" (y 1017) has no origin heading",
+   "text": "career & qualifications"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"awards and citations\" (y 1365) has no origin heading",
+   "text": "awards and citations"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 2454) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publications & insights\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "publications & insights"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhab\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises on financing of 2.6gw taweelah c power plant in abu dhab"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"advising aldar and mubadala joint venture on acquisition of masdar city square c\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "advising aldar and mubadala joint venture on acquisition of masdar city square c"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises lenders on multi-billion dollar financing of the world's\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises lenders on multi-billion dollar financing of the world's"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises aldar and mubadala joint venture on acquisition of the l\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises aldar and mubadala joint venture on acquisition of the l"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises amea power on award-winning abydos solar and battery sto\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises amea power on award-winning abydos solar and battery sto"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"view all news and client work featuring inaamul laher\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "view all news and client work featuring inaamul laher"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, abu dhabi\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, abu dhabi"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"linkedin\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "linkedin"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"chemicals & materials\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "chemicals & materials"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"energy & resources\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "energy & resources"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"industrials, transport & mobility\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "industrials, transport & mobility"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"infrastructure\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "infrastructure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"networks & interconnectors\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "networks & interconnectors"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"oil & gas\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "oil & gas"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"real estate\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "real estate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"real_estate\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "real_estate"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"renewables & storage\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "renewables & storage"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"transportation infrastructure\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "transportation infrastructure"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×8 \"award section list icons\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 8,
+   "text": "award section list icons"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 37 served visible (+1 clipped away)",
+   "band": 0,
+   "origin": 0,
+   "eds": 37,
+   "hidden": 1
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 29,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 30,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 142,
+    "y": 115,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 287,
+    "y": 115,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 386,
+    "y": 115,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 115,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 568,
+    "y": 115,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 677,
+    "y": 115,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 774,
+    "y": 115,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 115,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 239,
+    "w": 278,
+    "h": 51
+   },
+   {
+    "x": 142,
+    "y": 301,
+    "w": 79,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 595,
+    "w": 605,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 633,
+    "w": 521,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 672,
+    "w": 330,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 777,
+    "w": 569,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 801,
+    "w": 630,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 825,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 873,
+    "w": 628,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 897,
+    "w": 658,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 921,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 1009,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 328,
+    "y": 1009,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1092,
+    "w": 430,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1140,
+    "w": 625,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1164,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1212,
+    "w": 615,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1260,
+    "w": 389,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1308,
+    "w": 370,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1356,
+    "w": 623,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1380,
+    "w": 358,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1428,
+    "w": 391,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1476,
+    "w": 631,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1500,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1548,
+    "w": 606,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1572,
+    "w": 195,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1620,
+    "w": 590,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1644,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1692,
+    "w": 623,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1716,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1764,
+    "w": 399,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1812,
+    "w": 585,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1836,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1884,
+    "w": 565,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1908,
+    "w": 390,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1956,
+    "w": 604,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1980,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2028,
+    "w": 630,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2052,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2100,
+    "w": 617,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2148,
+    "w": 633,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2172,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2220,
+    "w": 607,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2244,
+    "w": 528,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2292,
+    "w": 612,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2316,
+    "w": 339,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2364,
+    "w": 637,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2388,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2454,
+    "w": 320,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 2545,
+    "w": 693,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2581,
+    "w": 200,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2628,
+    "w": 696,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2652,
+    "w": 518,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2701,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 2771,
+    "w": 640,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2807,
+    "w": 451,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2854,
+    "w": 689,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2878,
+    "w": 457,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2927,
+    "w": 91,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 2998,
+    "w": 704,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3034,
+    "w": 707,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3070,
+    "w": 140,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3117,
+    "w": 688,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3141,
+    "w": 500,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3190,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3260,
+    "w": 649,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3296,
+    "w": 523,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3343,
+    "w": 711,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3367,
+    "w": 424,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3416,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3487,
+    "w": 687,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3523,
+    "w": 441,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3570,
+    "w": 690,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3594,
+    "w": 476,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3643,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 319,
+    "y": 3726,
+    "w": 382,
+    "h": 18
+   },
+   {
+    "x": 1039,
+    "y": 614,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 1073,
+    "y": 664,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 700,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 735,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 771,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 806,
+    "w": 37,
+    "h": 16
+   },
+   {
+    "x": 1113,
+    "y": 806,
+    "w": 128,
+    "h": 16
+   },
+   {
+    "x": 1240,
+    "y": 806,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 826,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 1184,
+    "y": 826,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1190,
+    "y": 826,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 845,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 1190,
+    "y": 845,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 865,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 1152,
+    "y": 865,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1158,
+    "y": 865,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 884,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 1165,
+    "y": 884,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1170,
+    "y": 884,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1221,
+    "y": 884,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1227,
+    "y": 884,
+    "w": 24,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 904,
+    "w": 36,
+    "h": 16
+   },
+   {
+    "x": 1109,
+    "y": 904,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1114,
+    "y": 904,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 1179,
+    "y": 904,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1185,
+    "y": 904,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 923,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 1116,
+    "y": 923,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1121,
+    "y": 923,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 943,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 1069,
+    "y": 1018,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 1061,
+    "y": 1071,
+    "w": 169,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1090,
+    "w": 187,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1134,
+    "w": 188,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1177,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1197,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1240,
+    "w": 162,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1284,
+    "w": 136,
+    "h": 16
+   },
+   {
+    "x": 1067,
+    "y": 1368,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 1039,
+    "y": 1420,
+    "w": 225,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1437,
+    "w": 126,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1467,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1486,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1506,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1420,
+    "w": 167,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1437,
+    "w": 199,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1454,
+    "w": 61,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1484,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1503,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1523,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 113,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 166,
+    "y": -353,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 363,
+    "y": -353,
+    "w": 125,
+    "h": 18
+   },
+   {
+    "x": 363,
+    "y": -329,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 560,
+    "y": -353,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 560,
+    "y": -329,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 756,
+    "y": -353,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 1065,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 1097,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 1101,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 1072,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 1212,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 620,
+    "y": 3865,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3905,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3945,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3985,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 4025,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 4065,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3865,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3905,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3945,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3985,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 4025,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 1110,
+    "y": 3869,
+    "w": 169,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 142,
+    "y": 115,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 287,
+    "y": 115,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 386,
+    "y": 115,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 115,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 568,
+    "y": 115,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 677,
+    "y": 115,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 774,
+    "y": 115,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 115,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 980,
+    "y": 134,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 239,
+    "w": 278,
+    "h": 51
+   },
+   {
+    "x": 142,
+    "y": 301,
+    "w": 79,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 595,
+    "w": 605,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 633,
+    "w": 521,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 672,
+    "w": 330,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 777,
+    "w": 569,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 801,
+    "w": 630,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 825,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 873,
+    "w": 628,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 897,
+    "w": 658,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 921,
+    "w": 355,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 1009,
+    "w": 144,
+    "h": 18
+   },
+   {
+    "x": 328,
+    "y": 1009,
+    "w": 161,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1092,
+    "w": 430,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1140,
+    "w": 625,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1164,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1212,
+    "w": 615,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1260,
+    "w": 389,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1308,
+    "w": 370,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1356,
+    "w": 623,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1380,
+    "w": 358,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1428,
+    "w": 391,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1476,
+    "w": 631,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1500,
+    "w": 93,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1548,
+    "w": 606,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1572,
+    "w": 195,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1620,
+    "w": 590,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1644,
+    "w": 215,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1692,
+    "w": 623,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1716,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1764,
+    "w": 399,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1812,
+    "w": 585,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1836,
+    "w": 135,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1884,
+    "w": 565,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1908,
+    "w": 390,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1956,
+    "w": 604,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 1980,
+    "w": 49,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2028,
+    "w": 630,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2052,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2100,
+    "w": 617,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2148,
+    "w": 633,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2172,
+    "w": 227,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2220,
+    "w": 607,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2244,
+    "w": 528,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2292,
+    "w": 612,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2316,
+    "w": 339,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2364,
+    "w": 637,
+    "h": 18
+   },
+   {
+    "x": 172,
+    "y": 2388,
+    "w": 156,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2454,
+    "w": 320,
+    "h": 37
+   },
+   {
+    "x": 152,
+    "y": 2545,
+    "w": 693,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2581,
+    "w": 200,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2628,
+    "w": 696,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2652,
+    "w": 518,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2701,
+    "w": 104,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 2771,
+    "w": 640,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2807,
+    "w": 451,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 2854,
+    "w": 689,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2878,
+    "w": 457,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 2927,
+    "w": 91,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 2998,
+    "w": 704,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3034,
+    "w": 707,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3070,
+    "w": 140,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3117,
+    "w": 688,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3141,
+    "w": 500,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3190,
+    "w": 78,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3260,
+    "w": 649,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3296,
+    "w": 523,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3343,
+    "w": 711,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3367,
+    "w": 424,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3416,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 152,
+    "y": 3487,
+    "w": 687,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3523,
+    "w": 441,
+    "h": 28
+   },
+   {
+    "x": 152,
+    "y": 3570,
+    "w": 690,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3594,
+    "w": 476,
+    "h": 18
+   },
+   {
+    "x": 152,
+    "y": 3643,
+    "w": 85,
+    "h": 17
+   },
+   {
+    "x": 319,
+    "y": 3725,
+    "w": 382,
+    "h": 18
+   },
+   {
+    "x": 1039,
+    "y": 614,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 1073,
+    "y": 664,
+    "w": 158,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 700,
+    "w": 81,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 735,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 771,
+    "w": 50,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 806,
+    "w": 40,
+    "h": 16
+   },
+   {
+    "x": 1113,
+    "y": 806,
+    "w": 128,
+    "h": 16
+   },
+   {
+    "x": 1240,
+    "y": 806,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 826,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 1184,
+    "y": 826,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1190,
+    "y": 826,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 845,
+    "w": 117,
+    "h": 16
+   },
+   {
+    "x": 1190,
+    "y": 845,
+    "w": 3,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 865,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 1152,
+    "y": 865,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1158,
+    "y": 865,
+    "w": 69,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 884,
+    "w": 92,
+    "h": 16
+   },
+   {
+    "x": 1165,
+    "y": 884,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1170,
+    "y": 884,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1221,
+    "y": 884,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1227,
+    "y": 884,
+    "w": 24,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 904,
+    "w": 36,
+    "h": 16
+   },
+   {
+    "x": 1109,
+    "y": 904,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1114,
+    "y": 904,
+    "w": 65,
+    "h": 16
+   },
+   {
+    "x": 1179,
+    "y": 904,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1185,
+    "y": 904,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 923,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 1116,
+    "y": 923,
+    "w": 5,
+    "h": 16
+   },
+   {
+    "x": 1121,
+    "y": 923,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 1073,
+    "y": 943,
+    "w": 79,
+    "h": 16
+   },
+   {
+    "x": 1069,
+    "y": 1018,
+    "w": 166,
+    "h": 18
+   },
+   {
+    "x": 1061,
+    "y": 1071,
+    "w": 169,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1090,
+    "w": 187,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1134,
+    "w": 188,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1177,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1197,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1240,
+    "w": 162,
+    "h": 16
+   },
+   {
+    "x": 1061,
+    "y": 1284,
+    "w": 136,
+    "h": 16
+   },
+   {
+    "x": 1067,
+    "y": 1366,
+    "w": 154,
+    "h": 18
+   },
+   {
+    "x": 1039,
+    "y": 1418,
+    "w": 225,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1435,
+    "w": 123,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1465,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1484,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 1039,
+    "y": 1504,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1418,
+    "w": 167,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1435,
+    "w": 199,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1452,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1482,
+    "w": 211,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1501,
+    "w": 198,
+    "h": 16
+   },
+   {
+    "x": 1288,
+    "y": 1521,
+    "w": 51,
+    "h": 16
+   },
+   {
+    "x": 1246,
+    "y": 113,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 158,
+    "y": -360,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 355,
+    "y": -360,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 355,
+    "y": -336,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 552,
+    "y": -360,
+    "w": 75,
+    "h": 16
+   },
+   {
+    "x": 552,
+    "y": -336,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 748,
+    "y": -360,
+    "w": 34,
+    "h": 16
+   },
+   {
+    "x": 1006,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 1006,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 1019,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 620,
+    "y": 3864,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3904,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3944,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 3984,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 4024,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 4064,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3864,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3904,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3944,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 3984,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 4024,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 1110,
+    "y": 3868,
+    "w": 169,
+    "h": 18
+   }
+  ]
+ }
+}

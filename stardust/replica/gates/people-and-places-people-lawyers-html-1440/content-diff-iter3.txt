@@ -1,0 +1,59 @@
+
+Content diff @ 1440px (profile "generic", roots: #section_main, header, footer)
+root "#section_main"
+  source: 420 text nodes — 3 headings, 4 eyebrows, 218 CTAs, 195 body; 40 img
+  build: 420 text nodes — 3 headings, 4 eyebrows, 218 CTAs, 195 body; 40 img
+  editable texts (outermost h*/p/ul/ol): source 256 / build 256
+  attributes (placeholder/aria-label/title): source 142 / build 121; icons: source 0 / build 0
+root "header"
+  source: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 2 img
+  build: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 32 / build 32
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: 39 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 39
+  🟡 MISSING TITLE [#section_main]: source <a> title="A" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="B" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="C" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="D" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="E" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="F" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="G" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="H" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="I" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="J" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="K" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="L" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="M" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="N" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="O" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="P" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Q" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="R" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="S" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="T" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="U" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="V" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="W" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="X" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Y" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Z" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Fahad Abuhimed" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Fahad Abuhimed" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Max Alles" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Max Alles" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <section> aria-label="Find a person results" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr Fahad Abuhimed" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr Fahad Abuhimed" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr. Max Alles" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr. Max Alles" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

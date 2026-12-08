@@ -1,0 +1,524 @@
+[live-session] waiting to pace live navigations to www.cliffordchance.com (3750 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 3241 ms
+
+Visual diff @ 1440px (profile "generic") — screenshots in stardust/replica/gates/home-html-1440/vdiff-iter4/
+
+build red flags (advisory): 
+  • HEADING FACE ×9: "CliffordChanceVariableVF" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1399,
+  "textLen": 2872,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "328x31",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "m-and-a-trends-2026-homepage.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thought-leadeshi-web-banner-opt-2-2520x840_indigo.jpeg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tl-gpu-infrastructure-2520x840.jpeg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "healthcare_2520%20x%20840.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "perspectives_homepage_banner_2520x840px.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel_left.png",
+    "natural": "76x76",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "carousel_right.png",
+    "natural": "76x76",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow_up.png",
+    "natural": "74x30",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "trade-tensions-and-supply-chain-resilience-_534%20x%20282_07.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eu-pay-transparencies-534x282.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "the-nato-summitin-ankara-534x282.jpeg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mitigating-risk-534x282.jpg",
+    "natural": "801x423",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thought-leadership-insights.jpg",
+    "natural": "1063x600",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "antitrust_534%20x%20282.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Logo-X_Corp.png",
+    "natural": "80x82",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hublinkedin.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hubemail.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hubbacktotop.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Creating advantage for your busi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "44px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We combine deep legal and commer",
+    "color": "rgb(102, 102, 102)",
+    "fontSize": "16px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Thought Leadership",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Trade tensions and supply chain ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EU Pay Transparency Directive an",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Overview of defence-related deal",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Managing political risk in a vol",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A global view on group action li",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What’s on the antitrust horizon?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "textandlink",
+    "width": 1300,
+    "left": 70
+   },
+   {
+    "sel": "article_container",
+    "width": 1300,
+    "left": 70
+   },
+   {
+    "sel": "article_container",
+    "width": 1300,
+    "left": 1370
+   }
+  ]
+ },
+ "build": {
+  "viewport": 1440,
+  "blankRender": false,
+  "mainHeight": 1399,
+  "textLen": 2872,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "328x31",
+    "fit": "fill",
+    "stretched": true,
+    "failedToLoad": false
+   },
+   {
+    "src": "m-and-a-trends-2026-homepage.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thought-leadeshi-web-banner-opt-2-2520x840_indigo.jpeg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "tl-gpu-infrastructure-2520x840.jpeg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "healthcare_2520_x_840.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "perspectives_homepage_banner_2520x840px.jpg",
+    "natural": "2520x840",
+    "rendered": "1300x647",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "arrow_up.png",
+    "natural": "74x30",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "trade-tensions-and-supply-chain-resilience-_534_x_282_07.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "eu-pay-transparencies-534x282.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "the-nato-summitin-ankara-534x282.jpeg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "mitigating-risk-534x282.jpg",
+    "natural": "801x423",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "thought-leadership-insights.jpg",
+    "natural": "1063x600",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "antitrust_534_x_282.jpg",
+    "natural": "534x282",
+    "rendered": "369x245",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "Logo-X_Corp.png",
+    "natural": "80x82",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hublinkedin.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hubemail.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "hubbacktotop.png",
+    "natural": "80x80",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h1",
+    "text": "Creating advantage for your busi",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "44px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "We combine deep legal and commer",
+    "color": "rgb(102, 102, 102)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Thought Leadership",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Trade tensions and supply chain ",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "EU Pay Transparency Directive an",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Overview of defence-related deal",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Managing political risk in a vol",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "A global view on group action li",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "What’s on the antitrust horizon?",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "intro",
+    "width": 1300,
+    "left": 70
+   },
+   {
+    "sel": "tl__group",
+    "width": 1300,
+    "left": 70
+   },
+   {
+    "sel": "tl__group",
+    "width": 1300,
+    "left": 1370
+   }
+  ]
+ }
+}

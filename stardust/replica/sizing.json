@@ -1,0 +1,111 @@
+{
+  "containerMaxWidth": "1300px",
+  "probeWidth": 2560,
+  "shellMaxWidth": "1300px",
+  "caps": [
+    {
+      "kind": "shell",
+      "px": 1300,
+      "via": "max-width",
+      "selector": "#main_content",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 1300,
+      "via": "fixed",
+      "selector": "div.div_carousel_container_carrier > div.parsyscarousel.parsys > div.imagetextblock > article.article_container.article_imagetextblock",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 806,
+      "via": "fixed",
+      "selector": "div.parsysmain.responsivegrid > div.aem-Grid.aem-Grid--12 > div.textandlink.aem-GridColumn > div.main_content_text_link-div.marintobottom-aboutus",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 656,
+      "via": "fixed",
+      "selector": "div.aem-Grid.aem-Grid--12 > div.textandlink.aem-GridColumn > div.main_content_text_link-div.marintobottom-aboutus > div.main_content_text-div",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 608,
+      "via": "fixed",
+      "selector": "div.main_content_text_link-div.marintobottom-aboutus > div.main_content_text-div > div.main_content_text-layout > h2.main_content_text-h2",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 369,
+      "via": "fixed",
+      "selector": "div.parsyscarousel.parsys > div.imagetextblock > article.article_container.article_imagetextblock > article.showingdescription_yes.article_no_parallax",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 345,
+      "via": "fixed",
+      "selector": "article.article_container.article_imagetextblock > article.showingdescription_yes.article_no_parallax > div.showingdescription_yes.ccos-unprotected > h2",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 324,
+      "via": "fixed",
+      "selector": "article.showingdescription_yes.article_no_parallax > div.showingdescription_yes.ccos-unprotected > h2 > span",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    },
+    {
+      "kind": "module",
+      "px": 281,
+      "via": "fixed",
+      "selector": "article.showingdescription_yes.article_no_parallax > div.showingdescription_yes.ccos-unprotected > h2 > span",
+      "pages": [
+        "https://www.cliffordchance.com/home.html"
+      ]
+    }
+  ],
+  "modules": [
+    {
+      "url": "https://www.cliffordchance.com/home.html",
+      "section": 0,
+      "selector": "#main_content > div.parsysmain.responsivegrid > div.aem-Grid.aem-Grid--12 > div.textandlink.aem-GridColumn",
+      "px": 806
+    },
+    {
+      "url": "https://www.cliffordchance.com/home.html",
+      "section": 1,
+      "selector": "#main_content > div.parsysmain.responsivegrid > div.aem-Grid.aem-Grid--12 > div.carouselContainer.aem-GridColumn",
+      "px": 1300
+    }
+  ],
+  "capRegister": [],
+  "capProvenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-07T12:12:21.471Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cliffordchance.com/home.html"
+    ]
+  }
+}

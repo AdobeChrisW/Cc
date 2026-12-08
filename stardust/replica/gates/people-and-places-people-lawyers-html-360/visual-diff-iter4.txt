@@ -1,0 +1,1555 @@
+[live-session] waiting to pace live navigations to www.cliffordchance.com (1000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 782 ms
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/people-and-places-people-lawyers-html-360/vdiff-iter4/
+
+build red flags (advisory): 
+  • HEADING FACE ×41: "CliffordChanceVariableVF" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+  • FLUSH-LEFT TEXT: <p> "Results 1-10 of 726" sits at left 10px (no padding). Left-anchored text at the viewport edge — likely a dropped max-width / centering container.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2732,
+  "textLen": 2031,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "169x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "people-and-places-2520x680.jpg",
+    "natural": "2520x680",
+    "rendered": "1300x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "People Directory",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Please use the form to the right",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Find a person",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "24px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Yusuke Abe Managing Partner, Tok",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Robin Abraham Partner, Executive",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr\n                             ",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Julian Acratopulo Partner, Co-He",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Charles Adams Global Managing Pa",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Aysh Ahmed Chaudhry Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Imogen Ainsworth Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Abdullah Alajlan Partner, Head o",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Alwaleed Albazaie Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sultan Alfayez Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Wim Aerts Senior Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Adrien Albinet Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Haifa AlDamegh Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Saad Aldileym Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "John Alexander Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Khaled Alkahtani Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr.\n                            ",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ahmad AlSadhan Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Steffen Amelung Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Harald Amer Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Astrid A. Kepper Senior Associat",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Suhail AbaAlkhayl Associate",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ghulam Abbas Payroll Manager",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sabir Abdullahi Lawyer",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ryokei Abe Qualified Lawyer",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr. Andrea Abele Transaction Law",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Bobby Abraham Global Head – HR R",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Arifa Abrahim (She/Her) Associat",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Shavi Abrol Client Questionnaire",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Yara Abushanan Associate",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "David Adams Gbl Head of Lgl Ed. ",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sophie Allen Practise Assistant",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Maria Arnone Brand, Communicatio",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Laurent Auquier General Manager,",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dilan Ayyildiz BD Manager",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Brittany B.C. Freling Advocaat-s",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Bart B.H. Stuyfzand Advocaat-sta",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Mohammed Bahelmi Consultant",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Julia Bainbridge Business Manage",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Helen Basil Global Head of Exter",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Results 1-10\n               ",
+    "left": 10
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "searchfieldswrapper",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "atozheading",
+    "width": 280,
+    "left": 20
+   },
+   {
+    "sel": "header_results",
+    "width": 685,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "article_result",
+    "width": 340,
+    "left": 10
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 2732,
+  "textLen": 2021,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "169x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "people-and-places-2520x680.jpg",
+    "natural": "2520x680",
+    "rendered": "1300x340",
+    "fit": "cover",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "785050-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "006217-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "628191-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "006591-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "004776-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "927976-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "909563-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "628230-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "628192-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "628264-half.png",
+    "natural": "1200x1000",
+    "rendered": "168x140",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "0x0",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h2",
+    "text": "People Directory",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Please use the form to the right",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Find a person",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "24px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Yusuke Abe Managing Partner, Tok",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Robin Abraham Partner, Executive",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr Fahad Abuhimed Managing Partn",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Julian Acratopulo Partner, Co-He",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Charles Adams Global Managing Pa",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Aysh Ahmed Chaudhry Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Imogen Ainsworth Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Abdullah Alajlan Partner, Head o",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Alwaleed Albazaie Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sultan Alfayez Partner",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Wim Aerts Senior Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Adrien Albinet Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Haifa AlDamegh Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Saad Aldileym Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "John Alexander Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Khaled Alkahtani Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr. Max Alles Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ahmad AlSadhan Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Steffen Amelung Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Harald Amer Counsel",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Astrid A. Kepper Senior Associat",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Suhail AbaAlkhayl Associate",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ghulam Abbas Payroll Manager",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sabir Abdullahi Lawyer",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Ryokei Abe Qualified Lawyer",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dr. Andrea Abele Transaction Law",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Bobby Abraham Global Head – HR R",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Arifa Abrahim (She/Her) Associat",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Shavi Abrol Client Questionnaire",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Yara Abushanan Associate",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "David Adams Gbl Head of Lgl Ed. ",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Sophie Allen Practise Assistant",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Maria Arnone Brand, Communicatio",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Laurent Auquier General Manager,",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Dilan Ayyildiz BD Manager",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Brittany B.C. Freling Advocaat-s",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Bart B.H. Stuyfzand Advocaat-sta",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Mohammed Bahelmi Consultant",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Julia Bainbridge Business Manage",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h1",
+    "text": "Helen Basil Global Head of Exter",
+    "color": "rgb(128, 127, 131)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [],
+  "flushText": [
+   {
+    "tag": "p",
+    "text": "Results 1-10 of 726",
+    "left": 10
+   }
+  ],
+  "contentBoxes": [
+   {
+    "sel": "atoz",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "results__head",
+    "width": 685,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   },
+   {
+    "sel": "person",
+    "width": 340,
+    "left": 10
+   }
+  ]
+ }
+}

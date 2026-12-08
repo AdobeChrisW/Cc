@@ -1,0 +1,3546 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-12-07T15:26:41Z",
+    "stardustVersion": "0.55.0"
+  },
+  "site": {
+    "originUrl": "https://www.cliffordchance.com",
+    "deployUrl": null,
+    "extractedAt": "2026-12-07T11:23:53.936Z",
+    "pageCap": null,
+    "totalDiscovered": 100,
+    "crawled": 100,
+    "captureGaps": []
+  },
+  "direction": null,
+  "handsOff": true,
+  "flow": "replica",
+  "flowChosenAt": "2026-12-07T11:23:53.936Z",
+  "flowSource": "user-phrase",
+  "pages": [
+    {
+      "slug": "home-html",
+      "url": "https://www.cliffordchance.com/home.html",
+      "title": "Clifford Chance | Global Law Firm",
+      "type": "landing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:13.953Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T12:55:34Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/home-html.json",
+      "prototypePath": "stardust/prototypes/home-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "people-and-places-people-lawyers-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+      "title": "People",
+      "type": "listing",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:16.074Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:52:28Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-html.json",
+      "prototypePath": "stardust/prototypes/people-and-places-people-lawyers-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "people-and-places-people-partners-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:16.650Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:22.111Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-au-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/au.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:23.947Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-au-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-be-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/be.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:25.316Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-be-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-br-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/br.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:29.842Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-br-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cn-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/cn.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:32.122Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-cn-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cz-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/cz.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:33.046Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-cz-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-de-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/de.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:38.183Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:14Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-de-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-es-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/es.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:39.881Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-es-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-fr-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/fr.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:02:41.069Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-fr-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-gb-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/gb.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:18:00.387Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-gb-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-it-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/it.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:18:15.448Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-it-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-jp-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/jp.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:18:30.495Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-jp-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-lu-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/lu.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:03:55.878Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-lu-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ma-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ma.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:03.851Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ma-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-nl-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:11.783Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:37Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-nl-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-pl-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/pl.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:19.870Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-pl-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ro-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ro.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:27.879Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ro-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ru-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ru.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:36.125Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ru-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sa-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/sa.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:04:43.693Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-sa-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sg-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/sg.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:18:45.318Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-sg-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-tr-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/tr.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:18:52.924Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-tr-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-us-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/us.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:00.383Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-us-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-ae-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/ae.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:05:51.503Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:45Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ae-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-au-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/au.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:06:06.767Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-au-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-be-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/be.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:06:21.619Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-be-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-br-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/br.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:06:36.890Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-br-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-cn-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/cn.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:06:51.811Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-cn-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-cz-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/cz.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:07:06.990Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-cz-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-de-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/de.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:07:22.196Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-de-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-es-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/es.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:07:36.862Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-es-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-fr-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/fr.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:07:51.654Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:51Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-fr-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-gb-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/gb.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:08:06.845Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-gb-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-it-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/it.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:08:21.791Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-it-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-jp-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/jp.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:08:36.927Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-jp-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-lu-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/lu.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:08:51.720Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-lu-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-ma-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/ma.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:09:06.912Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ma-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-nl-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/nl.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:09:21.935Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-nl-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-pl-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/pl.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:09:36.759Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-pl-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-ro-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/ro.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:09:51.614Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:23:57Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ro-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-ru-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/ru.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:10:07.183Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:24:03Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-ru-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-sg-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/sg.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:10:21.874Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:24:03Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-sg-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-tr-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/tr.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:10:36.825Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:24:03Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-tr-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-partners-us-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/partners/us.html",
+      "title": "People",
+      "type": "listing",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:10:51.707Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:24:03Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-partners-us-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+      "title": "Ahmed Shafiek",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:11:06.194Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ahmed-shafiek-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/angad-chaturvedi.html",
+      "title": "Angad Chaturvedi",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:11:20.894Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-angad-chaturvedi-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/emma_milne.html",
+      "title": "Emma Milne",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:11:35.925Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-emma-milne-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html",
+      "title": "Gareth Dray",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:11:51.141Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gareth-dray-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ilaria-ribis.html",
+      "title": "Ilaria Ribis",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:12:06.096Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ilaria-ribis-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/james-dadford.html",
+      "title": "James Dadford",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:12:21.238Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-james-dadford-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/massimiliano-valli.html",
+      "title": "Massimiliano Valli",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:12:36.134Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-massimiliano-valli-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+      "title": "Nader Koudsi",
+      "type": "profile",
+      "status": "approved",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:12:50.795Z"
+        },
+        {
+          "status": "approved",
+          "at": "2026-12-07T13:26:56Z",
+          "approvedBy": "hands-off"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nader-koudsi-html.json",
+      "prototypePath": "stardust/prototypes/people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.html",
+      "migratedPath": null
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/oonagh-mccullagh.html",
+      "title": "Oonagh McCullagh",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:13:06.079Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:04Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-oonagh-mccullagh-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/paul-langley.html",
+      "title": "Paul Langley",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:13:21.049Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-paul-langley-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/prachi-trivedi.html",
+      "title": "Prachi Trivedi",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:13:36.049Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-prachi-trivedi-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/rachael-petersen.html",
+      "title": "Rachael Petersen",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:13:50.857Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-rachael-petersen-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sima-al-baterni.html",
+      "title": "Sima Al Baterni",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:14:06.183Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sima-al-baterni-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/suzanne-dand.html",
+      "title": "Suzanne Dand",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:14:20.914Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-suzanne-dand-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/vany-attarian.html",
+      "title": "Vany Attarian",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:14:36.159Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-vany-attarian-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gibbs-johnson.html",
+      "title": "Gibbs Johnson",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:14:51.257Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gibbs-johnson-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicholas-chan.html",
+      "title": "Nicholas Chan",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:15:05.975Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:12Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nicholas-chan-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/noor-alkooheji.html",
+      "title": "Noor AlKooheji",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:15:20.966Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-noor-alkooheji-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html",
+      "title": "Kimberly Ng",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:15:36.095Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-kimberly-ng-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tosin-murana.html",
+      "title": "Tosin Murana",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:15:51.056Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tosin-murana-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gavin_goodwin.html",
+      "title": "Gavin Goodwin",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:16:06.557Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-gavin-goodwin-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adrian-low.html",
+      "title": "Adrian Low",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:16:20.827Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-adrian-low-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tom-lloyd.html",
+      "title": "Tom Lloyd",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:16:36.065Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tom-lloyd-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sher-khan.html",
+      "title": "Sher Khan",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:16:51.336Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sher-khan-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html",
+      "title": "Greg Jehle",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:06.695Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:17Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-greg-jehle-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html",
+      "title": "Callum Gribbin",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:14.247Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-callum-gribbin-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+      "title": "Inaamul Laher",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:22.873Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-inaamul-laher-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+      "title": "Stephen Chance",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:29.768Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-stephen-chance-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+      "title": "Damon Dae-Il Kim",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:37.306Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-damon-dae-il-kim-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html",
+      "title": "Jonathan Roux",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:44.639Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-jonathan-roux-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+      "title": "Mhairi Cruickshank",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:52.170Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-mhairi-cruickshank-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html",
+      "title": "Josh Morrison",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:19:59.767Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-josh-morrison-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html",
+      "title": "Aishah Bashir",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:07.188Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:25Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-aishah-bashir-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+      "title": "Tanvi Pahwa",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:14.635Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-tanvi-pahwa-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html",
+      "title": "Sami Rahim",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:21.957Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sami-rahim-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html",
+      "title": "Stavros Paterakis",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:29.411Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-stavros-paterakis-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html",
+      "title": "Sophie Larsen",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:36.828Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-sophie-larsen-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+      "title": "Victoria St-Amour",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:44.568Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-victoria-st-amour-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html",
+      "title": "Nicole Buncher",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:52.029Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nicole-buncher-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html",
+      "title": "Marya Manna",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:20:59.703Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-marya-manna-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html",
+      "title": "Saby Mahmud",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:07.243Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:30Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-saby-mahmud-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html",
+      "title": "Marius Fritz",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:14.702Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-marius-fritz-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+      "title": "Cheuk yin Cheung",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:22.101Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-cheuk-yin-cheung-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html",
+      "title": "Belinda Brady",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:29.637Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-belinda-brady-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html",
+      "title": "Terrence Moloney",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:37.411Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-terrence-moloney-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html",
+      "title": "Serena Chang",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:44.663Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-serena-chang-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+      "title": "Maya Al Qazaz",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:52.132Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-maya-al-qazaz-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html",
+      "title": "Nabeela Afifi",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:21:59.427Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-nabeela-afifi-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html",
+      "title": "Pearl Mahaga",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:07.124Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:36Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-pearl-mahaga-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html",
+      "title": "Alekhya Prakash",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:14.636Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-alekhya-prakash-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html",
+      "title": "Adil Tirmizey",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:22.046Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-adil-tirmizey-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+      "title": "Ibrahim Hassan",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:29.691Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-ibrahim-hassan-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html",
+      "title": "Daniel Corban",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:37.126Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-daniel-corban-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+      "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html",
+      "title": "Matthew Judkins",
+      "type": "profile",
+      "status": "directed",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-12-07T11:22:44.758Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-12-07T15:26:41Z"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/people-and-places-people-lawyers-ae-matthew-judkins-html.json",
+      "prototypePath": null,
+      "migratedPath": null,
+      "representative": "people-and-places-people-lawyers-ae-nader-koudsi-html"
+    }
+  ],
+  "migrate": {
+    "at": "2026-12-07T15:26:41Z",
+    "outputDir": "stardust/migrated/",
+    "selfContained": true,
+    "pageMap": [
+      {
+        "sourceUrl": "/home.html",
+        "outputPath": "home.html",
+        "slug": "home-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers.html",
+        "outputPath": "people_and_places/people/lawyers.html",
+        "slug": "people-and-places-people-lawyers-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners.html",
+        "outputPath": "people_and_places/people/partners.html",
+        "slug": "people-and-places-people-partners-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae.html",
+        "outputPath": "people_and_places/people/lawyers/ae.html",
+        "slug": "people-and-places-people-lawyers-ae-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/au.html",
+        "outputPath": "people_and_places/people/lawyers/au.html",
+        "slug": "people-and-places-people-lawyers-au-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/be.html",
+        "outputPath": "people_and_places/people/lawyers/be.html",
+        "slug": "people-and-places-people-lawyers-be-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/br.html",
+        "outputPath": "people_and_places/people/lawyers/br.html",
+        "slug": "people-and-places-people-lawyers-br-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/cn.html",
+        "outputPath": "people_and_places/people/lawyers/cn.html",
+        "slug": "people-and-places-people-lawyers-cn-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/cz.html",
+        "outputPath": "people_and_places/people/lawyers/cz.html",
+        "slug": "people-and-places-people-lawyers-cz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/de.html",
+        "outputPath": "people_and_places/people/lawyers/de.html",
+        "slug": "people-and-places-people-lawyers-de-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/es.html",
+        "outputPath": "people_and_places/people/lawyers/es.html",
+        "slug": "people-and-places-people-lawyers-es-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/fr.html",
+        "outputPath": "people_and_places/people/lawyers/fr.html",
+        "slug": "people-and-places-people-lawyers-fr-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/gb.html",
+        "outputPath": "people_and_places/people/lawyers/gb.html",
+        "slug": "people-and-places-people-lawyers-gb-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/it.html",
+        "outputPath": "people_and_places/people/lawyers/it.html",
+        "slug": "people-and-places-people-lawyers-it-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/jp.html",
+        "outputPath": "people_and_places/people/lawyers/jp.html",
+        "slug": "people-and-places-people-lawyers-jp-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/lu.html",
+        "outputPath": "people_and_places/people/lawyers/lu.html",
+        "slug": "people-and-places-people-lawyers-lu-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ma.html",
+        "outputPath": "people_and_places/people/lawyers/ma.html",
+        "slug": "people-and-places-people-lawyers-ma-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/nl.html",
+        "outputPath": "people_and_places/people/lawyers/nl.html",
+        "slug": "people-and-places-people-lawyers-nl-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/pl.html",
+        "outputPath": "people_and_places/people/lawyers/pl.html",
+        "slug": "people-and-places-people-lawyers-pl-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ro.html",
+        "outputPath": "people_and_places/people/lawyers/ro.html",
+        "slug": "people-and-places-people-lawyers-ro-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ru.html",
+        "outputPath": "people_and_places/people/lawyers/ru.html",
+        "slug": "people-and-places-people-lawyers-ru-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/sa.html",
+        "outputPath": "people_and_places/people/lawyers/sa.html",
+        "slug": "people-and-places-people-lawyers-sa-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/sg.html",
+        "outputPath": "people_and_places/people/lawyers/sg.html",
+        "slug": "people-and-places-people-lawyers-sg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/tr.html",
+        "outputPath": "people_and_places/people/lawyers/tr.html",
+        "slug": "people-and-places-people-lawyers-tr-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/us.html",
+        "outputPath": "people_and_places/people/lawyers/us.html",
+        "slug": "people-and-places-people-lawyers-us-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/ae.html",
+        "outputPath": "people_and_places/people/partners/ae.html",
+        "slug": "people-and-places-people-partners-ae-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/au.html",
+        "outputPath": "people_and_places/people/partners/au.html",
+        "slug": "people-and-places-people-partners-au-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/be.html",
+        "outputPath": "people_and_places/people/partners/be.html",
+        "slug": "people-and-places-people-partners-be-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/br.html",
+        "outputPath": "people_and_places/people/partners/br.html",
+        "slug": "people-and-places-people-partners-br-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/cn.html",
+        "outputPath": "people_and_places/people/partners/cn.html",
+        "slug": "people-and-places-people-partners-cn-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/cz.html",
+        "outputPath": "people_and_places/people/partners/cz.html",
+        "slug": "people-and-places-people-partners-cz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/de.html",
+        "outputPath": "people_and_places/people/partners/de.html",
+        "slug": "people-and-places-people-partners-de-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/es.html",
+        "outputPath": "people_and_places/people/partners/es.html",
+        "slug": "people-and-places-people-partners-es-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/fr.html",
+        "outputPath": "people_and_places/people/partners/fr.html",
+        "slug": "people-and-places-people-partners-fr-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/gb.html",
+        "outputPath": "people_and_places/people/partners/gb.html",
+        "slug": "people-and-places-people-partners-gb-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/it.html",
+        "outputPath": "people_and_places/people/partners/it.html",
+        "slug": "people-and-places-people-partners-it-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/jp.html",
+        "outputPath": "people_and_places/people/partners/jp.html",
+        "slug": "people-and-places-people-partners-jp-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/lu.html",
+        "outputPath": "people_and_places/people/partners/lu.html",
+        "slug": "people-and-places-people-partners-lu-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/ma.html",
+        "outputPath": "people_and_places/people/partners/ma.html",
+        "slug": "people-and-places-people-partners-ma-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/nl.html",
+        "outputPath": "people_and_places/people/partners/nl.html",
+        "slug": "people-and-places-people-partners-nl-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/pl.html",
+        "outputPath": "people_and_places/people/partners/pl.html",
+        "slug": "people-and-places-people-partners-pl-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/ro.html",
+        "outputPath": "people_and_places/people/partners/ro.html",
+        "slug": "people-and-places-people-partners-ro-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/ru.html",
+        "outputPath": "people_and_places/people/partners/ru.html",
+        "slug": "people-and-places-people-partners-ru-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/sg.html",
+        "outputPath": "people_and_places/people/partners/sg.html",
+        "slug": "people-and-places-people-partners-sg-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/tr.html",
+        "outputPath": "people_and_places/people/partners/tr.html",
+        "slug": "people-and-places-people-partners-tr-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/partners/us.html",
+        "outputPath": "people_and_places/people/partners/us.html",
+        "slug": "people-and-places-people-partners-us-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "outputPath": "people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/angad-chaturvedi.html",
+        "outputPath": "people_and_places/people/lawyers/ae/angad-chaturvedi.html",
+        "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/emma_milne.html",
+        "outputPath": "people_and_places/people/lawyers/ae/emma_milne.html",
+        "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/gareth-dray.html",
+        "outputPath": "people_and_places/people/lawyers/ae/gareth-dray.html",
+        "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/ilaria-ribis.html",
+        "outputPath": "people_and_places/people/lawyers/ae/ilaria-ribis.html",
+        "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/james-dadford.html",
+        "outputPath": "people_and_places/people/lawyers/ae/james-dadford.html",
+        "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/massimiliano-valli.html",
+        "outputPath": "people_and_places/people/lawyers/ae/massimiliano-valli.html",
+        "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "outputPath": "people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/oonagh-mccullagh.html",
+        "outputPath": "people_and_places/people/lawyers/ae/oonagh-mccullagh.html",
+        "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/paul-langley.html",
+        "outputPath": "people_and_places/people/lawyers/ae/paul-langley.html",
+        "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/prachi-trivedi.html",
+        "outputPath": "people_and_places/people/lawyers/ae/prachi-trivedi.html",
+        "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/rachael-petersen.html",
+        "outputPath": "people_and_places/people/lawyers/ae/rachael-petersen.html",
+        "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/sima-al-baterni.html",
+        "outputPath": "people_and_places/people/lawyers/ae/sima-al-baterni.html",
+        "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/suzanne-dand.html",
+        "outputPath": "people_and_places/people/lawyers/ae/suzanne-dand.html",
+        "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/vany-attarian.html",
+        "outputPath": "people_and_places/people/lawyers/ae/vany-attarian.html",
+        "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/gibbs-johnson.html",
+        "outputPath": "people_and_places/people/lawyers/ae/gibbs-johnson.html",
+        "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/nicholas-chan.html",
+        "outputPath": "people_and_places/people/lawyers/ae/nicholas-chan.html",
+        "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/noor-alkooheji.html",
+        "outputPath": "people_and_places/people/lawyers/ae/noor-alkooheji.html",
+        "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/kimberly-ng.html",
+        "outputPath": "people_and_places/people/lawyers/ae/kimberly-ng.html",
+        "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/tosin-murana.html",
+        "outputPath": "people_and_places/people/lawyers/ae/tosin-murana.html",
+        "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/gavin_goodwin.html",
+        "outputPath": "people_and_places/people/lawyers/ae/gavin_goodwin.html",
+        "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/adrian-low.html",
+        "outputPath": "people_and_places/people/lawyers/ae/adrian-low.html",
+        "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/tom-lloyd.html",
+        "outputPath": "people_and_places/people/lawyers/ae/tom-lloyd.html",
+        "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/sher-khan.html",
+        "outputPath": "people_and_places/people/lawyers/ae/sher-khan.html",
+        "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/greg-jehle.html",
+        "outputPath": "people_and_places/people/lawyers/ae/greg-jehle.html",
+        "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/callum-gribbin.html",
+        "outputPath": "people_and_places/people/lawyers/ae/callum-gribbin.html",
+        "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "outputPath": "people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "outputPath": "people_and_places/people/lawyers/ae/stephen-chance.html",
+        "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+        "outputPath": "people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+        "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/jonathan-roux.html",
+        "outputPath": "people_and_places/people/lawyers/ae/jonathan-roux.html",
+        "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+        "outputPath": "people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+        "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/josh-morrison.html",
+        "outputPath": "people_and_places/people/lawyers/ae/josh-morrison.html",
+        "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/aishah-bashir.html",
+        "outputPath": "people_and_places/people/lawyers/ae/aishah-bashir.html",
+        "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+        "outputPath": "people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+        "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/sami-rahim.html",
+        "outputPath": "people_and_places/people/lawyers/ae/sami-rahim.html",
+        "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/stavros-paterakis.html",
+        "outputPath": "people_and_places/people/lawyers/ae/stavros-paterakis.html",
+        "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/sophie-larsen.html",
+        "outputPath": "people_and_places/people/lawyers/ae/sophie-larsen.html",
+        "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+        "outputPath": "people_and_places/people/lawyers/ae/victoria-st-amour.html",
+        "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/nicole-buncher.html",
+        "outputPath": "people_and_places/people/lawyers/ae/nicole-buncher.html",
+        "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/marya-manna.html",
+        "outputPath": "people_and_places/people/lawyers/ae/marya-manna.html",
+        "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/saby-mahmud.html",
+        "outputPath": "people_and_places/people/lawyers/ae/saby-mahmud.html",
+        "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/marius-fritz.html",
+        "outputPath": "people_and_places/people/lawyers/ae/marius-fritz.html",
+        "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+        "outputPath": "people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+        "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/belinda-brady.html",
+        "outputPath": "people_and_places/people/lawyers/ae/belinda-brady.html",
+        "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/terrence-moloney.html",
+        "outputPath": "people_and_places/people/lawyers/ae/terrence-moloney.html",
+        "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/serena-chang.html",
+        "outputPath": "people_and_places/people/lawyers/ae/serena-chang.html",
+        "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+        "outputPath": "people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+        "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/nabeela-afifi.html",
+        "outputPath": "people_and_places/people/lawyers/ae/nabeela-afifi.html",
+        "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/pearl-mahaga.html",
+        "outputPath": "people_and_places/people/lawyers/ae/pearl-mahaga.html",
+        "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/alekhya-prakash.html",
+        "outputPath": "people_and_places/people/lawyers/ae/alekhya-prakash.html",
+        "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/adil-tirmizey.html",
+        "outputPath": "people_and_places/people/lawyers/ae/adil-tirmizey.html",
+        "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+        "outputPath": "people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+        "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/daniel-corban.html",
+        "outputPath": "people_and_places/people/lawyers/ae/daniel-corban.html",
+        "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+        "outputPathDefault": null
+      },
+      {
+        "sourceUrl": "/people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "outputPath": "people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+        "outputPathDefault": null
+      }
+    ],
+    "totalAssetsBundled": 96,
+    "bundledAssets": [
+      "fonts/CliffordChanceVariable-ItalicVF.woff2",
+      "fonts/CliffordChanceVariableVF.woff2",
+      "home-html-proposed.css",
+      "home-html-proposed.js",
+      "img/007672-half.png",
+      "img/620164-half.png",
+      "img/620541-half.png",
+      "img/620613-half.png",
+      "img/622222-half.png",
+      "img/622368-half.png",
+      "img/622667-half.png",
+      "img/623556-half.png",
+      "img/624245-half.png",
+      "img/624483-half.png",
+      "img/624847-half.png",
+      "img/624964-half.png",
+      "img/625096-half.png",
+      "img/625153-half.png",
+      "img/625690-half.png",
+      "img/625735-half.png",
+      "img/626000-half.png",
+      "img/626058-half.png",
+      "img/626718-half.png",
+      "img/626984-half.png",
+      "img/627684-half.png",
+      "img/628097-half.png",
+      "img/628465-half.png",
+      "img/629195-half.png",
+      "img/629228-half.png",
+      "img/629784-half.png",
+      "img/630588-half.png",
+      "img/632120-half.png",
+      "img/632176-half.png",
+      "img/632331-half.png",
+      "img/632569-half.png",
+      "img/903089-half.png",
+      "img/907029-half.png",
+      "img/907577-half.png",
+      "img/910981-half.png",
+      "img/916131-half.png",
+      "img/921894-half.png",
+      "img/925479-half.png",
+      "img/925555-half.png",
+      "img/926039-half.png",
+      "img/927079-half.png",
+      "img/927094-half.png",
+      "img/929459-half.png",
+      "img/929800-half.png",
+      "img/930952-half.png",
+      "img/931686-half.png",
+      "img/932759-half.png",
+      "img/932944-half.png",
+      "img/934706-half.png",
+      "img/936735-half.png",
+      "img/938404-half.png",
+      "img/CC_Logo_Main.png",
+      "img/Logo-X_Corp.png",
+      "img/antitrust_534_x_282.jpg",
+      "img/arrow_up.png",
+      "img/article_circle.png",
+      "img/blurred_bg_10.jpg",
+      "img/blurred_bg_7.jpg",
+      "img/eu-pay-transparencies-534x282.jpg",
+      "img/healthcare_2520_x_840.jpg",
+      "img/hub_nav_arrow_down.png",
+      "img/hubbacktotop.png",
+      "img/hubemail.png",
+      "img/hublinkedin.png",
+      "img/m-and-a-trends-2026-homepage.jpg",
+      "img/mitigating-risk-534x282.jpg",
+      "img/people-and-places-2520x680.jpg",
+      "img/people/004776-half.png",
+      "img/people/006217-half.png",
+      "img/people/006591-half.png",
+      "img/people/628191-half.png",
+      "img/people/628192-half.png",
+      "img/people/628230-half.png",
+      "img/people/628264-half.png",
+      "img/people/785050-half.png",
+      "img/people/909563-half.png",
+      "img/people/927976-half.png",
+      "img/perspectives_homepage_banner_2520x840px.jpg",
+      "img/search_submit_briefings.png",
+      "img/the-nato-summitin-ankara-534x282.jpeg",
+      "img/thought-leadership-insights.jpg",
+      "img/thought-leadeshi-web-banner-opt-2-2520x840_indigo.jpeg",
+      "img/tl-gpu-infrastructure-2520x840.jpeg",
+      "img/trade-tensions-and-supply-chain-resilience-_534_x_282_07.jpg",
+      "img/white_bg.jpg",
+      "people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.css",
+      "people-and-places-people-lawyers-ae-nader-koudsi-html-proposed.js",
+      "people-and-places-people-lawyers-html-proposed.css",
+      "people-and-places-people-lawyers-html-proposed.js",
+      "shared/base.css",
+      "shared/chrome.css",
+      "shared/chrome.js"
+    ],
+    "pages": [
+      {
+        "slug": "home-html",
+        "file": "stardust/migrated/home.html",
+        "assetsBundled": 25
+      },
+      {
+        "slug": "people-and-places-people-lawyers-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers.html",
+        "assetsBundled": 21
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "assetsBundled": 8
+      },
+      {
+        "slug": "people-and-places-people-partners-html",
+        "file": "stardust/migrated/people_and_places/people/partners.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-au-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/au.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-be-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/be.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-br-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/br.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-cn-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/cn.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-cz-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/cz.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-de-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/de.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-es-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/es.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-lawyers-fr-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/fr.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-gb-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/gb.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-it-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/it.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-jp-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/jp.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-lu-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/lu.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ma-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ma.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-nl-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/nl.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-pl-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/pl.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ro-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ro.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ru-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ru.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-sa-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/sa.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-sg-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/sg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-tr-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/tr.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-us-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/us.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-ae-html",
+        "file": "stardust/migrated/people_and_places/people/partners/ae.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-au-html",
+        "file": "stardust/migrated/people_and_places/people/partners/au.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-partners-be-html",
+        "file": "stardust/migrated/people_and_places/people/partners/be.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-br-html",
+        "file": "stardust/migrated/people_and_places/people/partners/br.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-cn-html",
+        "file": "stardust/migrated/people_and_places/people/partners/cn.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-cz-html",
+        "file": "stardust/migrated/people_and_places/people/partners/cz.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-de-html",
+        "file": "stardust/migrated/people_and_places/people/partners/de.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-es-html",
+        "file": "stardust/migrated/people_and_places/people/partners/es.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-fr-html",
+        "file": "stardust/migrated/people_and_places/people/partners/fr.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-gb-html",
+        "file": "stardust/migrated/people_and_places/people/partners/gb.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-partners-it-html",
+        "file": "stardust/migrated/people_and_places/people/partners/it.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-jp-html",
+        "file": "stardust/migrated/people_and_places/people/partners/jp.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-lu-html",
+        "file": "stardust/migrated/people_and_places/people/partners/lu.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-ma-html",
+        "file": "stardust/migrated/people_and_places/people/partners/ma.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-nl-html",
+        "file": "stardust/migrated/people_and_places/people/partners/nl.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-pl-html",
+        "file": "stardust/migrated/people_and_places/people/partners/pl.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-ro-html",
+        "file": "stardust/migrated/people_and_places/people/partners/ro.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-ru-html",
+        "file": "stardust/migrated/people_and_places/people/partners/ru.html",
+        "assetsBundled": 4
+      },
+      {
+        "slug": "people-and-places-people-partners-sg-html",
+        "file": "stardust/migrated/people_and_places/people/partners/sg.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-tr-html",
+        "file": "stardust/migrated/people_and_places/people/partners/tr.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-partners-us-html",
+        "file": "stardust/migrated/people_and_places/people/partners/us.html",
+        "assetsBundled": 1
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/angad-chaturvedi.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/emma_milne.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/gareth-dray.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/ilaria-ribis.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/james-dadford.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/massimiliano-valli.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/oonagh-mccullagh.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/paul-langley.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/prachi-trivedi.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/rachael-petersen.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/sima-al-baterni.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/suzanne-dand.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/vany-attarian.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/gibbs-johnson.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/nicholas-chan.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/noor-alkooheji.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/kimberly-ng.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/tosin-murana.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/gavin_goodwin.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/adrian-low.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/tom-lloyd.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/sher-khan.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/greg-jehle.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/callum-gribbin.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/jonathan-roux.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/josh-morrison.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/aishah-bashir.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/sami-rahim.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/stavros-paterakis.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/sophie-larsen.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/nicole-buncher.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/marya-manna.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/saby-mahmud.html",
+        "assetsBundled": 6
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/marius-fritz.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/belinda-brady.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/terrence-moloney.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/serena-chang.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/nabeela-afifi.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/pearl-mahaga.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/alekhya-prakash.html",
+        "assetsBundled": 11
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/adil-tirmizey.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/daniel-corban.html",
+        "assetsBundled": 7
+      },
+      {
+        "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+        "file": "stardust/migrated/people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "assetsBundled": 7
+      }
+    ],
+    "missingAssets": [],
+    "cleanedAssets": [],
+    "lastRun": {
+      "at": "2026-12-07T15:26:41Z",
+      "rendered": [
+        "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+        "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+        "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+        "people-and-places-people-lawyers-ae-daniel-corban-html",
+        "people-and-places-people-lawyers-ae-matthew-judkins-html"
+      ],
+      "unchanged": [],
+      "refused": [],
+      "passthrough": []
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+ "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/greg-jehle",
+ "at": "2026-12-07T18:18:07.490Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 0,
+  "offPage": 1,
+  "textNodes": 78,
+  "controls": 39,
+  "total": 0
+ },
+ "groups": [],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 0,
+   "offPage": 1,
+   "textNodes": 80,
+   "controls": 42,
+   "total": 1
+  }
+ }
+}

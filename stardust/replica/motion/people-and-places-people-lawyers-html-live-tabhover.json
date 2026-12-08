@@ -1,0 +1,224 @@
+{
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+  "width": 1440,
+  "headerTimeline": [
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 1200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 627,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 1727,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 1200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 800,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 500,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 300,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 200,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 150,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 120,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 90,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 60,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 30,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    },
+    {
+      "y": 0,
+      "cls": "",
+      "position": "absolute",
+      "height": "175px",
+      "transform": "none",
+      "transition": "all",
+      "mainPadTop": "0px",
+      "bodyPadTop": "175px",
+      "headerCount": 6
+    }
+  ],
+  "widgetSamples": [],
+  "hoverSamples": [
+    {
+      "sel": "#lawyersTab",
+      "changed": [
+        "self.color",
+        "self.background"
+      ],
+      "before": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(0, 0, 0)",
+          "background": "rgb(235, 235, 235)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      },
+      "after": {
+        "self": {
+          "transform": "none",
+          "color": "rgb(255, 255, 255)",
+          "background": "rgb(153, 153, 153)",
+          "boxShadow": "none",
+          "opacity": "1",
+          "transition": "all"
+        },
+        "subs": []
+      }
+    }
+  ],
+  "media": {
+    "videos": [],
+    "idleClassMutations": [],
+    "idleClassMutationCount": 0
+  },
+  "events": {
+    "animations": [],
+    "transitions": [],
+    "classMutations": []
+  }
+}

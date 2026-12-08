@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/emma_milne.html",
+  "reference": {
+    "dir": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-emma-milne-html",
+    "capturedAt": "2026-12-07T15:56:58.863Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "reused stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-emma-milne-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T17:58:24.538Z"
+}

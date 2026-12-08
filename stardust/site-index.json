@@ -1,0 +1,1946 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout site-index.mjs",
+    "writtenAt": "2026-12-07T22:20:00.909Z"
+  },
+  "pages": [
+    {
+      "path": "/home",
+      "slug": "home-html",
+      "file": "content/home.html",
+      "blocks": [
+        {
+          "name": "hero-carousel",
+          "variants": []
+        },
+        {
+          "name": "insight-cards",
+          "variants": []
+        },
+        {
+          "name": "news-strip",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/adil-tirmizey",
+      "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+      "file": "content/people-and-places/people/lawyers/ae/adil-tirmizey.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/adrian-low",
+      "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+      "file": "content/people-and-places/people/lawyers/ae/adrian-low.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+      "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+      "file": "content/people-and-places/people/lawyers/ae/ahmed-shafiek.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/aishah-bashir",
+      "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+      "file": "content/people-and-places/people/lawyers/ae/aishah-bashir.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/alekhya-prakash",
+      "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+      "file": "content/people-and-places/people/lawyers/ae/alekhya-prakash.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+      "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+      "file": "content/people-and-places/people/lawyers/ae/angad-chaturvedi.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/belinda-brady",
+      "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+      "file": "content/people-and-places/people/lawyers/ae/belinda-brady.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/callum-gribbin",
+      "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+      "file": "content/people-and-places/people/lawyers/ae/callum-gribbin.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+      "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+      "file": "content/people-and-places/people/lawyers/ae/cheuk-yin-cheung.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+      "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+      "file": "content/people-and-places/people/lawyers/ae/damon-dae-il-kim.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/daniel-corban",
+      "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+      "file": "content/people-and-places/people/lawyers/ae/daniel-corban.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/emma-milne",
+      "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+      "file": "content/people-and-places/people/lawyers/ae/emma-milne.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/gareth-dray",
+      "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+      "file": "content/people-and-places/people/lawyers/ae/gareth-dray.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/gavin-goodwin",
+      "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+      "file": "content/people-and-places/people/lawyers/ae/gavin-goodwin.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/gibbs-johnson",
+      "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+      "file": "content/people-and-places/people/lawyers/ae/gibbs-johnson.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/greg-jehle",
+      "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+      "file": "content/people-and-places/people/lawyers/ae/greg-jehle.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+      "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+      "file": "content/people-and-places/people/lawyers/ae/ibrahim-hassan.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/ilaria-ribis",
+      "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+      "file": "content/people-and-places/people/lawyers/ae/ilaria-ribis.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/inaamul-laher",
+      "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+      "file": "content/people-and-places/people/lawyers/ae/inaamul-laher.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/james-dadford",
+      "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+      "file": "content/people-and-places/people/lawyers/ae/james-dadford.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/jonathan-roux",
+      "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+      "file": "content/people-and-places/people/lawyers/ae/jonathan-roux.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/josh-morrison",
+      "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+      "file": "content/people-and-places/people/lawyers/ae/josh-morrison.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/kimberly-ng",
+      "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+      "file": "content/people-and-places/people/lawyers/ae/kimberly-ng.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/marius-fritz",
+      "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+      "file": "content/people-and-places/people/lawyers/ae/marius-fritz.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/marya-manna",
+      "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+      "file": "content/people-and-places/people/lawyers/ae/marya-manna.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/massimiliano-valli",
+      "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+      "file": "content/people-and-places/people/lawyers/ae/massimiliano-valli.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/matthew-judkins",
+      "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+      "file": "content/people-and-places/people/lawyers/ae/matthew-judkins.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+      "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+      "file": "content/people-and-places/people/lawyers/ae/maya-al-qazaz.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+      "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+      "file": "content/people-and-places/people/lawyers/ae/mhairi-cruickshank.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/nabeela-afifi",
+      "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+      "file": "content/people-and-places/people/lawyers/ae/nabeela-afifi.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/nader-koudsi",
+      "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "file": "content/people-and-places/people/lawyers/ae/nader-koudsi.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/nicholas-chan",
+      "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+      "file": "content/people-and-places/people/lawyers/ae/nicholas-chan.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/nicole-buncher",
+      "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+      "file": "content/people-and-places/people/lawyers/ae/nicole-buncher.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/noor-alkooheji",
+      "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+      "file": "content/people-and-places/people/lawyers/ae/noor-alkooheji.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+      "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+      "file": "content/people-and-places/people/lawyers/ae/oonagh-mccullagh.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/paul-langley",
+      "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+      "file": "content/people-and-places/people/lawyers/ae/paul-langley.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/pearl-mahaga",
+      "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+      "file": "content/people-and-places/people/lawyers/ae/pearl-mahaga.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/prachi-trivedi",
+      "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+      "file": "content/people-and-places/people/lawyers/ae/prachi-trivedi.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/rachael-petersen",
+      "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+      "file": "content/people-and-places/people/lawyers/ae/rachael-petersen.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/saby-mahmud",
+      "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+      "file": "content/people-and-places/people/lawyers/ae/saby-mahmud.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/sami-rahim",
+      "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+      "file": "content/people-and-places/people/lawyers/ae/sami-rahim.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/serena-chang",
+      "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+      "file": "content/people-and-places/people/lawyers/ae/serena-chang.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/sher-khan",
+      "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+      "file": "content/people-and-places/people/lawyers/ae/sher-khan.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/sima-al-baterni",
+      "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+      "file": "content/people-and-places/people/lawyers/ae/sima-al-baterni.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/sophie-larsen",
+      "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+      "file": "content/people-and-places/people/lawyers/ae/sophie-larsen.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/stavros-paterakis",
+      "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+      "file": "content/people-and-places/people/lawyers/ae/stavros-paterakis.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/stephen-chance",
+      "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+      "file": "content/people-and-places/people/lawyers/ae/stephen-chance.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/suzanne-dand",
+      "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+      "file": "content/people-and-places/people/lawyers/ae/suzanne-dand.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+      "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+      "file": "content/people-and-places/people/lawyers/ae/tanvi-pahwa.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/terrence-moloney",
+      "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+      "file": "content/people-and-places/people/lawyers/ae/terrence-moloney.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/tom-lloyd",
+      "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+      "file": "content/people-and-places/people/lawyers/ae/tom-lloyd.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/tosin-murana",
+      "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+      "file": "content/people-and-places/people/lawyers/ae/tosin-murana.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/vany-attarian",
+      "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+      "file": "content/people-and-places/people/lawyers/ae/vany-attarian.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae/victoria-st-amour",
+      "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+      "file": "content/people-and-places/people/lawyers/ae/victoria-st-amour.html",
+      "blocks": [
+        {
+          "name": "profile-header",
+          "variants": []
+        },
+        {
+          "name": "news-cards",
+          "variants": []
+        },
+        {
+          "name": "contact-details",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ae",
+      "slug": "people-and-places-people-lawyers-ae-html",
+      "file": "content/people-and-places/people/lawyers/ae.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/au",
+      "slug": "people-and-places-people-lawyers-au-html",
+      "file": "content/people-and-places/people/lawyers/au.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/be",
+      "slug": "people-and-places-people-lawyers-be-html",
+      "file": "content/people-and-places/people/lawyers/be.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/br",
+      "slug": "people-and-places-people-lawyers-br-html",
+      "file": "content/people-and-places/people/lawyers/br.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/cn",
+      "slug": "people-and-places-people-lawyers-cn-html",
+      "file": "content/people-and-places/people/lawyers/cn.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/cz",
+      "slug": "people-and-places-people-lawyers-cz-html",
+      "file": "content/people-and-places/people/lawyers/cz.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/de",
+      "slug": "people-and-places-people-lawyers-de-html",
+      "file": "content/people-and-places/people/lawyers/de.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/es",
+      "slug": "people-and-places-people-lawyers-es-html",
+      "file": "content/people-and-places/people/lawyers/es.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/fr",
+      "slug": "people-and-places-people-lawyers-fr-html",
+      "file": "content/people-and-places/people/lawyers/fr.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/gb",
+      "slug": "people-and-places-people-lawyers-gb-html",
+      "file": "content/people-and-places/people/lawyers/gb.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/it",
+      "slug": "people-and-places-people-lawyers-it-html",
+      "file": "content/people-and-places/people/lawyers/it.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/jp",
+      "slug": "people-and-places-people-lawyers-jp-html",
+      "file": "content/people-and-places/people/lawyers/jp.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/lu",
+      "slug": "people-and-places-people-lawyers-lu-html",
+      "file": "content/people-and-places/people/lawyers/lu.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ma",
+      "slug": "people-and-places-people-lawyers-ma-html",
+      "file": "content/people-and-places/people/lawyers/ma.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/nl",
+      "slug": "people-and-places-people-lawyers-nl-html",
+      "file": "content/people-and-places/people/lawyers/nl.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/pl",
+      "slug": "people-and-places-people-lawyers-pl-html",
+      "file": "content/people-and-places/people/lawyers/pl.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ro",
+      "slug": "people-and-places-people-lawyers-ro-html",
+      "file": "content/people-and-places/people/lawyers/ro.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/ru",
+      "slug": "people-and-places-people-lawyers-ru-html",
+      "file": "content/people-and-places/people/lawyers/ru.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/sa",
+      "slug": "people-and-places-people-lawyers-sa-html",
+      "file": "content/people-and-places/people/lawyers/sa.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/sg",
+      "slug": "people-and-places-people-lawyers-sg-html",
+      "file": "content/people-and-places/people/lawyers/sg.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/tr",
+      "slug": "people-and-places-people-lawyers-tr-html",
+      "file": "content/people-and-places/people/lawyers/tr.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers/us",
+      "slug": "people-and-places-people-lawyers-us-html",
+      "file": "content/people-and-places/people/lawyers/us.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/lawyers",
+      "slug": "people-and-places-people-lawyers-html",
+      "file": "content/people-and-places/people/lawyers.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/ae",
+      "slug": "people-and-places-people-partners-ae-html",
+      "file": "content/people-and-places/people/partners/ae.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/au",
+      "slug": "people-and-places-people-partners-au-html",
+      "file": "content/people-and-places/people/partners/au.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/be",
+      "slug": "people-and-places-people-partners-be-html",
+      "file": "content/people-and-places/people/partners/be.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/br",
+      "slug": "people-and-places-people-partners-br-html",
+      "file": "content/people-and-places/people/partners/br.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/cn",
+      "slug": "people-and-places-people-partners-cn-html",
+      "file": "content/people-and-places/people/partners/cn.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/cz",
+      "slug": "people-and-places-people-partners-cz-html",
+      "file": "content/people-and-places/people/partners/cz.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/de",
+      "slug": "people-and-places-people-partners-de-html",
+      "file": "content/people-and-places/people/partners/de.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/es",
+      "slug": "people-and-places-people-partners-es-html",
+      "file": "content/people-and-places/people/partners/es.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/fr",
+      "slug": "people-and-places-people-partners-fr-html",
+      "file": "content/people-and-places/people/partners/fr.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/gb",
+      "slug": "people-and-places-people-partners-gb-html",
+      "file": "content/people-and-places/people/partners/gb.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/it",
+      "slug": "people-and-places-people-partners-it-html",
+      "file": "content/people-and-places/people/partners/it.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/jp",
+      "slug": "people-and-places-people-partners-jp-html",
+      "file": "content/people-and-places/people/partners/jp.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/lu",
+      "slug": "people-and-places-people-partners-lu-html",
+      "file": "content/people-and-places/people/partners/lu.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/ma",
+      "slug": "people-and-places-people-partners-ma-html",
+      "file": "content/people-and-places/people/partners/ma.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/nl",
+      "slug": "people-and-places-people-partners-nl-html",
+      "file": "content/people-and-places/people/partners/nl.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/pl",
+      "slug": "people-and-places-people-partners-pl-html",
+      "file": "content/people-and-places/people/partners/pl.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/ro",
+      "slug": "people-and-places-people-partners-ro-html",
+      "file": "content/people-and-places/people/partners/ro.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/ru",
+      "slug": "people-and-places-people-partners-ru-html",
+      "file": "content/people-and-places/people/partners/ru.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/sg",
+      "slug": "people-and-places-people-partners-sg-html",
+      "file": "content/people-and-places/people/partners/sg.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/tr",
+      "slug": "people-and-places-people-partners-tr-html",
+      "file": "content/people-and-places/people/partners/tr.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners/us",
+      "slug": "people-and-places-people-partners-us-html",
+      "file": "content/people-and-places/people/partners/us.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/people-and-places/people/partners",
+      "slug": "people-and-places-people-partners-html",
+      "file": "content/people-and-places/people/partners.html",
+      "blocks": [
+        {
+          "name": "people-finder",
+          "variants": []
+        }
+      ]
+    }
+  ],
+  "other": [
+    {
+      "path": "/footer",
+      "slug": null,
+      "file": "content/footer.html",
+      "kind": "chrome",
+      "blocks": []
+    },
+    {
+      "path": "/",
+      "slug": null,
+      "file": "content/index.html",
+      "kind": "document",
+      "blocks": [
+        {
+          "name": "hero-carousel",
+          "variants": []
+        },
+        {
+          "name": "insight-cards",
+          "variants": []
+        },
+        {
+          "name": "news-strip",
+          "variants": []
+        }
+      ]
+    },
+    {
+      "path": "/nav",
+      "slug": null,
+      "file": "content/nav.html",
+      "kind": "chrome",
+      "blocks": []
+    }
+  ],
+  "blocks": {
+    "cards": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "columns": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "contact-details": {
+      "pages": [
+        "/people-and-places/people/lawyers/ae/adil-tirmizey",
+        "/people-and-places/people/lawyers/ae/adrian-low",
+        "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+        "/people-and-places/people/lawyers/ae/aishah-bashir",
+        "/people-and-places/people/lawyers/ae/alekhya-prakash",
+        "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+        "/people-and-places/people/lawyers/ae/belinda-brady",
+        "/people-and-places/people/lawyers/ae/callum-gribbin",
+        "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+        "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+        "/people-and-places/people/lawyers/ae/daniel-corban",
+        "/people-and-places/people/lawyers/ae/emma-milne",
+        "/people-and-places/people/lawyers/ae/gareth-dray",
+        "/people-and-places/people/lawyers/ae/gavin-goodwin",
+        "/people-and-places/people/lawyers/ae/gibbs-johnson",
+        "/people-and-places/people/lawyers/ae/greg-jehle",
+        "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+        "/people-and-places/people/lawyers/ae/ilaria-ribis",
+        "/people-and-places/people/lawyers/ae/inaamul-laher",
+        "/people-and-places/people/lawyers/ae/james-dadford",
+        "/people-and-places/people/lawyers/ae/jonathan-roux",
+        "/people-and-places/people/lawyers/ae/josh-morrison",
+        "/people-and-places/people/lawyers/ae/kimberly-ng",
+        "/people-and-places/people/lawyers/ae/marius-fritz",
+        "/people-and-places/people/lawyers/ae/marya-manna",
+        "/people-and-places/people/lawyers/ae/massimiliano-valli",
+        "/people-and-places/people/lawyers/ae/matthew-judkins",
+        "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+        "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+        "/people-and-places/people/lawyers/ae/nabeela-afifi",
+        "/people-and-places/people/lawyers/ae/nader-koudsi",
+        "/people-and-places/people/lawyers/ae/nicholas-chan",
+        "/people-and-places/people/lawyers/ae/nicole-buncher",
+        "/people-and-places/people/lawyers/ae/noor-alkooheji",
+        "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+        "/people-and-places/people/lawyers/ae/paul-langley",
+        "/people-and-places/people/lawyers/ae/pearl-mahaga",
+        "/people-and-places/people/lawyers/ae/prachi-trivedi",
+        "/people-and-places/people/lawyers/ae/rachael-petersen",
+        "/people-and-places/people/lawyers/ae/saby-mahmud",
+        "/people-and-places/people/lawyers/ae/sami-rahim",
+        "/people-and-places/people/lawyers/ae/serena-chang",
+        "/people-and-places/people/lawyers/ae/sher-khan",
+        "/people-and-places/people/lawyers/ae/sima-al-baterni",
+        "/people-and-places/people/lawyers/ae/sophie-larsen",
+        "/people-and-places/people/lawyers/ae/stavros-paterakis",
+        "/people-and-places/people/lawyers/ae/stephen-chance",
+        "/people-and-places/people/lawyers/ae/suzanne-dand",
+        "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+        "/people-and-places/people/lawyers/ae/terrence-moloney",
+        "/people-and-places/people/lawyers/ae/tom-lloyd",
+        "/people-and-places/people/lawyers/ae/tosin-murana",
+        "/people-and-places/people/lawyers/ae/vany-attarian",
+        "/people-and-places/people/lawyers/ae/victoria-st-amour"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "footer": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "fragment": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "header": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "hero-carousel": {
+      "pages": [
+        "/home",
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "insight-cards": {
+      "pages": [
+        "/home",
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "news-cards": {
+      "pages": [
+        "/people-and-places/people/lawyers/ae/adil-tirmizey",
+        "/people-and-places/people/lawyers/ae/adrian-low",
+        "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+        "/people-and-places/people/lawyers/ae/aishah-bashir",
+        "/people-and-places/people/lawyers/ae/alekhya-prakash",
+        "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+        "/people-and-places/people/lawyers/ae/belinda-brady",
+        "/people-and-places/people/lawyers/ae/callum-gribbin",
+        "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+        "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+        "/people-and-places/people/lawyers/ae/daniel-corban",
+        "/people-and-places/people/lawyers/ae/emma-milne",
+        "/people-and-places/people/lawyers/ae/gareth-dray",
+        "/people-and-places/people/lawyers/ae/gavin-goodwin",
+        "/people-and-places/people/lawyers/ae/gibbs-johnson",
+        "/people-and-places/people/lawyers/ae/greg-jehle",
+        "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+        "/people-and-places/people/lawyers/ae/ilaria-ribis",
+        "/people-and-places/people/lawyers/ae/inaamul-laher",
+        "/people-and-places/people/lawyers/ae/james-dadford",
+        "/people-and-places/people/lawyers/ae/jonathan-roux",
+        "/people-and-places/people/lawyers/ae/josh-morrison",
+        "/people-and-places/people/lawyers/ae/kimberly-ng",
+        "/people-and-places/people/lawyers/ae/marius-fritz",
+        "/people-and-places/people/lawyers/ae/marya-manna",
+        "/people-and-places/people/lawyers/ae/massimiliano-valli",
+        "/people-and-places/people/lawyers/ae/matthew-judkins",
+        "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+        "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+        "/people-and-places/people/lawyers/ae/nabeela-afifi",
+        "/people-and-places/people/lawyers/ae/nader-koudsi",
+        "/people-and-places/people/lawyers/ae/nicholas-chan",
+        "/people-and-places/people/lawyers/ae/nicole-buncher",
+        "/people-and-places/people/lawyers/ae/noor-alkooheji",
+        "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+        "/people-and-places/people/lawyers/ae/paul-langley",
+        "/people-and-places/people/lawyers/ae/pearl-mahaga",
+        "/people-and-places/people/lawyers/ae/prachi-trivedi",
+        "/people-and-places/people/lawyers/ae/rachael-petersen",
+        "/people-and-places/people/lawyers/ae/saby-mahmud",
+        "/people-and-places/people/lawyers/ae/sami-rahim",
+        "/people-and-places/people/lawyers/ae/serena-chang",
+        "/people-and-places/people/lawyers/ae/sher-khan",
+        "/people-and-places/people/lawyers/ae/sima-al-baterni",
+        "/people-and-places/people/lawyers/ae/sophie-larsen",
+        "/people-and-places/people/lawyers/ae/stavros-paterakis",
+        "/people-and-places/people/lawyers/ae/stephen-chance",
+        "/people-and-places/people/lawyers/ae/suzanne-dand",
+        "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+        "/people-and-places/people/lawyers/ae/terrence-moloney",
+        "/people-and-places/people/lawyers/ae/tom-lloyd",
+        "/people-and-places/people/lawyers/ae/tosin-murana",
+        "/people-and-places/people/lawyers/ae/vany-attarian",
+        "/people-and-places/people/lawyers/ae/victoria-st-amour"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "news-strip": {
+      "pages": [
+        "/home",
+        "/"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "people-finder": {
+      "pages": [
+        "/people-and-places/people/lawyers/ae",
+        "/people-and-places/people/lawyers/au",
+        "/people-and-places/people/lawyers/be",
+        "/people-and-places/people/lawyers/br",
+        "/people-and-places/people/lawyers/cn",
+        "/people-and-places/people/lawyers/cz",
+        "/people-and-places/people/lawyers/de",
+        "/people-and-places/people/lawyers/es",
+        "/people-and-places/people/lawyers/fr",
+        "/people-and-places/people/lawyers/gb",
+        "/people-and-places/people/lawyers/it",
+        "/people-and-places/people/lawyers/jp",
+        "/people-and-places/people/lawyers/lu",
+        "/people-and-places/people/lawyers/ma",
+        "/people-and-places/people/lawyers/nl",
+        "/people-and-places/people/lawyers/pl",
+        "/people-and-places/people/lawyers/ro",
+        "/people-and-places/people/lawyers/ru",
+        "/people-and-places/people/lawyers/sa",
+        "/people-and-places/people/lawyers/sg",
+        "/people-and-places/people/lawyers/tr",
+        "/people-and-places/people/lawyers/us",
+        "/people-and-places/people/lawyers",
+        "/people-and-places/people/partners/ae",
+        "/people-and-places/people/partners/au",
+        "/people-and-places/people/partners/be",
+        "/people-and-places/people/partners/br",
+        "/people-and-places/people/partners/cn",
+        "/people-and-places/people/partners/cz",
+        "/people-and-places/people/partners/de",
+        "/people-and-places/people/partners/es",
+        "/people-and-places/people/partners/fr",
+        "/people-and-places/people/partners/gb",
+        "/people-and-places/people/partners/it",
+        "/people-and-places/people/partners/jp",
+        "/people-and-places/people/partners/lu",
+        "/people-and-places/people/partners/ma",
+        "/people-and-places/people/partners/nl",
+        "/people-and-places/people/partners/pl",
+        "/people-and-places/people/partners/ro",
+        "/people-and-places/people/partners/ru",
+        "/people-and-places/people/partners/sg",
+        "/people-and-places/people/partners/tr",
+        "/people-and-places/people/partners/us",
+        "/people-and-places/people/partners"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "profile-header": {
+      "pages": [
+        "/people-and-places/people/lawyers/ae/adil-tirmizey",
+        "/people-and-places/people/lawyers/ae/adrian-low",
+        "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+        "/people-and-places/people/lawyers/ae/aishah-bashir",
+        "/people-and-places/people/lawyers/ae/alekhya-prakash",
+        "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+        "/people-and-places/people/lawyers/ae/belinda-brady",
+        "/people-and-places/people/lawyers/ae/callum-gribbin",
+        "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+        "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+        "/people-and-places/people/lawyers/ae/daniel-corban",
+        "/people-and-places/people/lawyers/ae/emma-milne",
+        "/people-and-places/people/lawyers/ae/gareth-dray",
+        "/people-and-places/people/lawyers/ae/gavin-goodwin",
+        "/people-and-places/people/lawyers/ae/gibbs-johnson",
+        "/people-and-places/people/lawyers/ae/greg-jehle",
+        "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+        "/people-and-places/people/lawyers/ae/ilaria-ribis",
+        "/people-and-places/people/lawyers/ae/inaamul-laher",
+        "/people-and-places/people/lawyers/ae/james-dadford",
+        "/people-and-places/people/lawyers/ae/jonathan-roux",
+        "/people-and-places/people/lawyers/ae/josh-morrison",
+        "/people-and-places/people/lawyers/ae/kimberly-ng",
+        "/people-and-places/people/lawyers/ae/marius-fritz",
+        "/people-and-places/people/lawyers/ae/marya-manna",
+        "/people-and-places/people/lawyers/ae/massimiliano-valli",
+        "/people-and-places/people/lawyers/ae/matthew-judkins",
+        "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+        "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+        "/people-and-places/people/lawyers/ae/nabeela-afifi",
+        "/people-and-places/people/lawyers/ae/nader-koudsi",
+        "/people-and-places/people/lawyers/ae/nicholas-chan",
+        "/people-and-places/people/lawyers/ae/nicole-buncher",
+        "/people-and-places/people/lawyers/ae/noor-alkooheji",
+        "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+        "/people-and-places/people/lawyers/ae/paul-langley",
+        "/people-and-places/people/lawyers/ae/pearl-mahaga",
+        "/people-and-places/people/lawyers/ae/prachi-trivedi",
+        "/people-and-places/people/lawyers/ae/rachael-petersen",
+        "/people-and-places/people/lawyers/ae/saby-mahmud",
+        "/people-and-places/people/lawyers/ae/sami-rahim",
+        "/people-and-places/people/lawyers/ae/serena-chang",
+        "/people-and-places/people/lawyers/ae/sher-khan",
+        "/people-and-places/people/lawyers/ae/sima-al-baterni",
+        "/people-and-places/people/lawyers/ae/sophie-larsen",
+        "/people-and-places/people/lawyers/ae/stavros-paterakis",
+        "/people-and-places/people/lawyers/ae/stephen-chance",
+        "/people-and-places/people/lawyers/ae/suzanne-dand",
+        "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+        "/people-and-places/people/lawyers/ae/terrence-moloney",
+        "/people-and-places/people/lawyers/ae/tom-lloyd",
+        "/people-and-places/people/lawyers/ae/tosin-murana",
+        "/people-and-places/people/lawyers/ae/vany-attarian",
+        "/people-and-places/people/lawyers/ae/victoria-st-amour"
+      ],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    },
+    "widget": {
+      "pages": [],
+      "variants": {},
+      "undocumented": [],
+      "debt": [],
+      "debtOffRegister": [],
+      "contract": true,
+      "documented": false
+    }
+  },
+  "repo": {
+    "hlxIgnoresStardust": true,
+    "npmDeps": [
+      {
+        "script": "lint:tokens",
+        "command": "node stardust/scripts/stardust/design-tokens.mjs check"
+      },
+      {
+        "script": "lint:breakpoints",
+        "command": "node stardust/scripts/replica/breakpoint-lint.mjs"
+      }
+    ],
+    "workflows": []
+  }
+}

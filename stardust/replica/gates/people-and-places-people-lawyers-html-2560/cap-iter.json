@@ -1,0 +1,320 @@
+{
+  "_provenance": {
+    "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+    "writtenAt": "2026-12-07T13:33:15.271Z",
+    "baseWidth": 1440,
+    "urls": [
+      "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+      "http://localhost:8792/people-and-places-people-lawyers-html-proposed.html"
+    ],
+    "probeWidth": 2560,
+    "probeNote": "from stardust/replica/sizing.json",
+    "tolerance": 20
+  },
+  "urls": [
+    "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+    "http://localhost:8792/people-and-places-people-lawyers-html-proposed.html"
+  ],
+  "probeNote": "from stardust/replica/sizing.json",
+  "live": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#section_main",
+      "isBody": false,
+      "leaves": 133,
+      "w2": 1300
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_main",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "#aside_main",
+        "tier": 4,
+        "share": 0.24,
+        "section": 0,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 280,
+        "via": "fixed",
+        "selector": "div > div.searchFieldsBox > div.atozwrapper > ul.browse-people.cf",
+        "tier": 9,
+        "share": 0.2,
+        "section": 0,
+        "w1": 280,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 685,
+        "via": "fixed",
+        "selector": "#section_results",
+        "tier": 4,
+        "share": 0.76,
+        "section": 1,
+        "w1": 685,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 310,
+        "via": "fixed",
+        "selector": "#menu > li",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 310,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 270,
+        "via": "fixed",
+        "selector": "#menu > li",
+        "tier": 6,
+        "share": 0.02,
+        "section": 1,
+        "w1": 270,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 530,
+        "via": "fixed",
+        "selector": "article.article_result > h1 > a > span.pageColour_text.utils_regular",
+        "tier": 10,
+        "share": 0.01,
+        "section": 1,
+        "w1": 530,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 460,
+        "via": "fixed",
+        "selector": "#peopledirectory1 > div.resultListFooter",
+        "tier": 7,
+        "share": 0.07,
+        "section": 1,
+        "w1": 460,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_tkosp > div.page_container",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "other",
+        "px": 911,
+        "via": "fixed",
+        "selector": "#ul_tkosp_toolkits_list",
+        "tier": 6,
+        "share": 0,
+        "section": -1,
+        "w1": 911,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#aside_main",
+        "px": 390,
+        "capSelector": "#aside_main"
+      },
+      {
+        "index": 1,
+        "selector": "#section_results",
+        "px": 685,
+        "capSelector": "#section_results"
+      }
+    ],
+    "shellMaxWidth": 1300,
+    "contentMaxWidth": 1300,
+    "contentFrom": "shell",
+    "maxCap": 1300,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 105
+  },
+  "build": {
+    "baseWidth": 1440,
+    "probeWidth": 2560,
+    "root": {
+      "selector": "#section_main",
+      "isBody": false,
+      "leaves": 133,
+      "w2": 1300
+    },
+    "origins": [
+      {
+        "kind": "shell",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "#section_main",
+        "tier": 0,
+        "share": 1,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "module",
+        "px": 390,
+        "via": "fixed",
+        "selector": "#aside_main",
+        "tier": 2,
+        "share": 0.24,
+        "section": 0,
+        "w1": 390,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 280,
+        "via": "fixed",
+        "selector": "#peoplesearchform > div.atoz > ul",
+        "tier": 5,
+        "share": 0.2,
+        "section": 0,
+        "w1": 280,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 685,
+        "via": "fixed",
+        "selector": "#section_results",
+        "tier": 2,
+        "share": 0.76,
+        "section": 1,
+        "w1": 685,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 310,
+        "via": "fixed",
+        "selector": "#menu > li",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 310,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 270,
+        "via": "fixed",
+        "selector": "#menu > li",
+        "tier": 4,
+        "share": 0.02,
+        "section": 1,
+        "w1": 270,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "module",
+        "px": 530,
+        "via": "fixed",
+        "selector": "article.person > h1.person__name > a > span",
+        "tier": 8,
+        "share": 0.01,
+        "section": 1,
+        "w1": 530,
+        "maxWidth": "none"
+      },
+      {
+        "kind": "other",
+        "px": 1300,
+        "via": "max-width",
+        "selector": "body > section.login-strip > div.page_container",
+        "tier": 4,
+        "share": 0,
+        "section": -1,
+        "w1": 1300,
+        "maxWidth": "1300px"
+      },
+      {
+        "kind": "other",
+        "px": 911,
+        "via": "fixed",
+        "selector": "body > section.login-strip > div.page_container > ul.login-strip__tools",
+        "tier": 5,
+        "share": 0,
+        "section": -1,
+        "w1": 911,
+        "maxWidth": "none"
+      }
+    ],
+    "modules": [
+      {
+        "index": 0,
+        "selector": "#aside_main",
+        "px": 390,
+        "capSelector": "#aside_main"
+      },
+      {
+        "index": 1,
+        "selector": "#section_results",
+        "px": 685,
+        "capSelector": "#section_results"
+      }
+    ],
+    "shellMaxWidth": 1300,
+    "contentMaxWidth": 1300,
+    "contentFrom": "shell",
+    "maxCap": 1300,
+    "fluid": false,
+    "probeNote": "pinned",
+    "candidates": 76
+  },
+  "compare": {
+    "probeWidth": 2560,
+    "rows": [
+      {
+        "ok": true,
+        "label": "wrapper cap",
+        "detail": "live 1300px = build 1300px (±20)",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 1/2",
+        "detail": "390px = 390px",
+        "advisory": false
+      },
+      {
+        "ok": true,
+        "label": "module 2/2",
+        "detail": "685px = 685px",
+        "advisory": false
+      }
+    ],
+    "fails": 0,
+    "pass": true
+  },
+  "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-2560/cap-iter.json"
+}

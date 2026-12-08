@@ -1,0 +1,21 @@
+[live-session] waiting to pace live navigations to www.cliffordchance.com (1000 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 609 ms
+
+Content diff @ 360px (profile "generic", roots: #section_main, header, footer)
+root "#section_main"
+  source: 86 text nodes — 6 headings, 48 eyebrows, 15 CTAs, 17 body; 0 img
+  build: 86 text nodes — 6 headings, 48 eyebrows, 15 CTAs, 17 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 10 / build 12
+  attributes (placeholder/aria-label/title): source 1 / build 1; icons: source 0 / build 0
+root "header"
+  source: 226 text nodes — 0 headings, 0 eyebrows, 216 CTAs, 10 body; 2 img
+  build: 226 text nodes — 0 headings, 0 eyebrows, 216 CTAs, 10 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 33 / build 33
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: none — content + roles match
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0

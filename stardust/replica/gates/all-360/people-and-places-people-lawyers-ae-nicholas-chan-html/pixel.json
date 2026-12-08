@@ -1,0 +1,140 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicholas-chan-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicholas-chan-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 3253,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 20607,
+  "pct": 1.76,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicholas-chan-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 2.91,
+  "textBoxes": 70,
+  "textPixels": 257673,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 4.1
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 5.9
+    },
+    {
+      "y0": 3000,
+      "y1": 3253,
+      "pct": 1.7
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.72,
+    "differingPixels": 8498,
+    "compared": {
+      "width": 360,
+      "height": 3272,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2067,
+        "shift": 19,
+        "cumulative": 19
+      },
+      {
+        "y": 2322,
+        "shift": -1,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 20,
+    "insertedRows": 19,
+    "deletedRows": 1,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 3.9,
+        "unaligned": 4.1
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0,
+        "unaligned": 5.9
+      },
+      {
+        "y0": 3000,
+        "y1": 3253,
+        "pct": 0,
+        "unaligned": 1.7
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-nicholas-chan-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 33,
+    "totalShift": 20,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/nicholas-chan"
+  }
+}

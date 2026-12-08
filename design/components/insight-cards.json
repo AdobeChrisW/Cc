@@ -1,0 +1,77 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "insight-cards",
+  "title": "Insight cards",
+  "anatomy": [
+    {
+      "part": "layout",
+      "selector": "main .section.insight-cards-container",
+      "description": "Thought Leadership band; the h2 head is default content before the block"
+    },
+    {
+      "part": "track",
+      "selector": ".insight-cards-track",
+      "description": "Pages of three cards side by side above 670px; one column below"
+    },
+    {
+      "part": "group",
+      "selector": ".insight-cards-group",
+      "repeats": true,
+      "description": "One carousel page (three cards, 20/60/30 padding)"
+    },
+    {
+      "part": "card",
+      "selector": ".insight-cards-card",
+      "repeats": true,
+      "description": "White card: 534x282 photo, 24px title, grey teaser, pill CTA pinned bottom-left"
+    },
+    {
+      "part": "arrows",
+      "selector": ".insight-cards-arrow",
+      "description": "Prev/next chevrons top-right (hidden at 670px and below)"
+    },
+    {
+      "part": "pager",
+      "selector": ".insight-cards-pager",
+      "description": "Visually hidden page links (source parity)"
+    }
+  ],
+  "properties": [
+    {
+      "name": "cards",
+      "type": "list",
+      "required": true,
+      "part": "card",
+      "description": "One row per card; grouped three per page",
+      "of": [
+        {
+          "name": "image",
+          "type": "image",
+          "required": true,
+          "description": "Row cell 1: picture"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": true,
+          "description": "Row cell 2: h2"
+        },
+        {
+          "name": "teaser",
+          "type": "text",
+          "description": "Row cell 2: paragraph"
+        },
+        {
+          "name": "cta",
+          "type": "link",
+          "description": "Row cell 2: <strong><a> paragraph; a link title extending the label becomes hidden text"
+        }
+      ]
+    }
+  ],
+  "looks": [
+    {
+      "name": "default"
+    }
+  ]
+}

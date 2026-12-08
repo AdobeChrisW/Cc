@@ -1,0 +1,1363 @@
+{
+ "url": "https://main--1b59072c--aemcoder.aem.live/home",
+ "at": "2026-12-07T19:10:51.061Z",
+ "width": 2560,
+ "status": 200,
+ "settlePasses": 2,
+ "docH": 3148,
+ "pageW": 2560,
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 11,
+  "offPage": 17,
+  "textNodes": 77,
+  "controls": 52,
+  "total": 0
+ },
+ "findings": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.hero-carousel-slide > div.hero-carousel-text > div.hero-carousel-headline > h2#the-forces-reshaping-the-global-healthcare-and-life-sciences-sectors",
+   "text": "the forces reshaping the global healthcare and life sciences",
+   "clipper": "div.hero-carousel-slide",
+   "rect": {
+    "l": 1994,
+    "t": 387,
+    "r": 2198,
+    "b": 438,
+    "w": 204,
+    "h": 51
+   },
+   "clip": {
+    "l": 1930,
+    "t": 175,
+    "r": 3230,
+    "b": 822,
+    "w": 1300,
+    "h": 647
+   },
+   "lines": 5
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "clipper": "div.hero-carousel-slide",
+   "rect": {
+    "l": 1994,
+    "t": 707,
+    "r": 2143,
+    "b": 755,
+    "w": 149,
+    "h": 48
+   },
+   "clip": {
+    "l": 1930,
+    "t": 175,
+    "r": 3230,
+    "b": 822,
+    "w": 1300,
+    "h": 647
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "clipper": "div.hero-carousel-slide",
+   "rect": {
+    "l": 2018,
+    "t": 722,
+    "r": 2119,
+    "b": 740,
+    "w": 101,
+    "h": 18
+   },
+   "clip": {
+    "l": 1930,
+    "t": 175,
+    "r": 3230,
+    "b": 822,
+    "w": 1300,
+    "h": 647
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#managing-political-risk-in-a-volatile-world",
+   "text": "managing political risk in a volatile world",
+   "clipper": "div.insight-cards-title",
+   "rect": {
+    "l": 2002,
+    "t": 1278,
+    "r": 2283,
+    "b": 1306,
+    "w": 281,
+    "h": 28
+   },
+   "clip": {
+    "l": 2002,
+    "t": 1277,
+    "r": 2347,
+    "b": 1339,
+    "w": 345,
+    "h": 62
+   },
+   "lines": 2
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-body > p",
+   "text": "a backdrop of conflicts, continued resource nationalism, as ",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2002,
+    "t": 1367,
+    "r": 2310,
+    "b": 1385,
+    "w": 308,
+    "h": 18
+   },
+   "clip": {
+    "l": 2002,
+    "t": 1245,
+    "r": 2371,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   },
+   "lines": 9
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more about managing political risk in a volatile wo",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2002,
+    "t": 1667,
+    "r": 2151,
+    "b": 1715,
+    "w": 149,
+    "h": 48
+   },
+   "clip": {
+    "l": 2002,
+    "t": 1245,
+    "r": 2371,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2026,
+    "t": 1682,
+    "r": 2127,
+    "b": 1700,
+    "w": 101,
+    "h": 18
+   },
+   "clip": {
+    "l": 2002,
+    "t": 1245,
+    "r": 2371,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   },
+   "lines": 1
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 152,
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#a-global-view-on-group-action-litigation-what-lies-ahead-in-2026",
+   "text": "a global view on group action litigation: what lies ahead in",
+   "clipper": "div.insight-cards-title",
+   "rect": {
+    "l": 2395,
+    "t": 1278,
+    "r": 2712,
+    "b": 1306,
+    "w": 316,
+    "h": 28
+   },
+   "clip": {
+    "l": 2395,
+    "t": 1277,
+    "r": 2740,
+    "b": 1371,
+    "w": 345,
+    "h": 94
+   },
+   "lines": 3
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 171,
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-body > p",
+   "text": "group and class action litigation continues to expand global",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2395,
+    "t": 1398,
+    "r": 2715,
+    "b": 1416,
+    "w": 320,
+    "h": 18
+   },
+   "clip": {
+    "l": 2395,
+    "t": 1245,
+    "r": 2764,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   },
+   "lines": 10
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more about a global view on group action litigation",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2395,
+    "t": 1667,
+    "r": 2544,
+    "b": 1715,
+    "w": 149,
+    "h": 48
+   },
+   "clip": {
+    "l": 2395,
+    "t": 1245,
+    "r": 2764,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   }
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "cut": 0,
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "clipper": "div.insight-cards-text",
+   "rect": {
+    "l": 2419,
+    "t": 1682,
+    "r": 2520,
+    "b": 1700,
+    "w": 101,
+    "h": 18
+   },
+   "clip": {
+    "l": 2395,
+    "t": 1245,
+    "r": 2764,
+    "b": 1715,
+    "w": 369,
+    "h": 470
+   },
+   "lines": 1
+  }
+ ],
+ "textBoxes": [
+  {
+   "x": 702,
+   "y": 115,
+   "w": 113,
+   "h": 18
+  },
+  {
+   "x": 847,
+   "y": 115,
+   "w": 67,
+   "h": 18
+  },
+  {
+   "x": 946,
+   "y": 115,
+   "w": 55,
+   "h": 18
+  },
+  {
+   "x": 1033,
+   "y": 115,
+   "w": 62,
+   "h": 18
+  },
+  {
+   "x": 1128,
+   "y": 115,
+   "w": 77,
+   "h": 18
+  },
+  {
+   "x": 1237,
+   "y": 115,
+   "w": 65,
+   "h": 18
+  },
+  {
+   "x": 1334,
+   "y": 115,
+   "w": 54,
+   "h": 18
+  },
+  {
+   "x": 1421,
+   "y": 115,
+   "w": 88,
+   "h": 18
+  },
+  {
+   "x": 1540,
+   "y": 134,
+   "w": 48,
+   "h": 18
+  },
+  {
+   "x": 694,
+   "y": 440,
+   "w": 367,
+   "h": 51
+  },
+  {
+   "x": 694,
+   "y": 493,
+   "w": 303,
+   "h": 51
+  },
+  {
+   "x": 694,
+   "y": 545,
+   "w": 339,
+   "h": 51
+  },
+  {
+   "x": 694,
+   "y": 598,
+   "w": 352,
+   "h": 51
+  },
+  {
+   "x": 718,
+   "y": 722,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 1994,
+   "y": 387,
+   "w": 204,
+   "h": 51
+  },
+  {
+   "x": 1994,
+   "y": 440,
+   "w": 268,
+   "h": 51
+  },
+  {
+   "x": 1994,
+   "y": 493,
+   "w": 337,
+   "h": 51
+  },
+  {
+   "x": 1994,
+   "y": 545,
+   "w": 319,
+   "h": 51
+  },
+  {
+   "x": 1994,
+   "y": 598,
+   "w": 141,
+   "h": 51
+  },
+  {
+   "x": 2018,
+   "y": 722,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 239,
+   "w": 319,
+   "h": 51
+  },
+  {
+   "x": 630,
+   "y": 811,
+   "w": 924,
+   "h": 37
+  },
+  {
+   "x": 630,
+   "y": 832,
+   "w": 1253,
+   "h": 28
+  },
+  {
+   "x": 630,
+   "y": 848,
+   "w": 250,
+   "h": 28
+  },
+  {
+   "x": 630,
+   "y": 869,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 924,
+   "w": 288,
+   "h": 37
+  },
+  {
+   "x": 702,
+   "y": 1278,
+   "w": 343,
+   "h": 28
+  },
+  {
+   "x": 702,
+   "y": 1309,
+   "w": 293,
+   "h": 28
+  },
+  {
+   "x": 702,
+   "y": 1341,
+   "w": 103,
+   "h": 28
+  },
+  {
+   "x": 702,
+   "y": 1398,
+   "w": 339,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1422,
+   "w": 343,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1446,
+   "w": 328,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1470,
+   "w": 257,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1494,
+   "w": 291,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1518,
+   "w": 297,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1542,
+   "w": 334,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1566,
+   "w": 308,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1590,
+   "w": 339,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1614,
+   "w": 253,
+   "h": 18
+  },
+  {
+   "x": 726,
+   "y": 1682,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1278,
+   "w": 324,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1309,
+   "w": 319,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1341,
+   "w": 59,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1398,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1422,
+   "w": 338,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1446,
+   "w": 321,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1470,
+   "w": 293,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1494,
+   "w": 310,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1518,
+   "w": 316,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 1542,
+   "w": 273,
+   "h": 18
+  },
+  {
+   "x": 1119,
+   "y": 1682,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1278,
+   "w": 308,
+   "h": 28
+  },
+  {
+   "x": 1489,
+   "y": 1309,
+   "w": 144,
+   "h": 28
+  },
+  {
+   "x": 1489,
+   "y": 1367,
+   "w": 344,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1391,
+   "w": 284,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1415,
+   "w": 335,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1439,
+   "w": 305,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1463,
+   "w": 281,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1487,
+   "w": 280,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1511,
+   "w": 294,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1535,
+   "w": 344,
+   "h": 18
+  },
+  {
+   "x": 1489,
+   "y": 1559,
+   "w": 74,
+   "h": 18
+  },
+  {
+   "x": 1513,
+   "y": 1682,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1278,
+   "w": 281,
+   "h": 28
+  },
+  {
+   "x": 2002,
+   "y": 1309,
+   "w": 145,
+   "h": 28
+  },
+  {
+   "x": 2002,
+   "y": 1367,
+   "w": 308,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1391,
+   "w": 322,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1415,
+   "w": 270,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1439,
+   "w": 326,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1463,
+   "w": 338,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1487,
+   "w": 330,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1511,
+   "w": 329,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1535,
+   "w": 326,
+   "h": 18
+  },
+  {
+   "x": 2002,
+   "y": 1559,
+   "w": 148,
+   "h": 18
+  },
+  {
+   "x": 2026,
+   "y": 1682,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1278,
+   "w": 316,
+   "h": 28
+  },
+  {
+   "x": 2395,
+   "y": 1309,
+   "w": 296,
+   "h": 28
+  },
+  {
+   "x": 2395,
+   "y": 1341,
+   "w": 68,
+   "h": 28
+  },
+  {
+   "x": 2395,
+   "y": 1398,
+   "w": 320,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1422,
+   "w": 315,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1446,
+   "w": 322,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1470,
+   "w": 293,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1494,
+   "w": 332,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1518,
+   "w": 336,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1542,
+   "w": 323,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1566,
+   "w": 252,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1590,
+   "w": 319,
+   "h": 18
+  },
+  {
+   "x": 2395,
+   "y": 1614,
+   "w": 131,
+   "h": 18
+  },
+  {
+   "x": 2419,
+   "y": 1682,
+   "w": 101,
+   "h": 18
+  },
+  {
+   "x": 702,
+   "y": 1856,
+   "w": 81,
+   "h": 37
+  },
+  {
+   "x": 1095,
+   "y": 1864,
+   "w": 299,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1895,
+   "w": 336,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1926,
+   "w": 223,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1957,
+   "w": 266,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 1989,
+   "w": 83,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 2046,
+   "w": 339,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2070,
+   "w": 286,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2094,
+   "w": 324,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2118,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2142,
+   "w": 316,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2166,
+   "w": 285,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2190,
+   "w": 317,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2214,
+   "w": 288,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2238,
+   "w": 297,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2262,
+   "w": 299,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2286,
+   "w": 303,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2310,
+   "w": 129,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 1864,
+   "w": 252,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 1895,
+   "w": 339,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 1926,
+   "w": 305,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 1957,
+   "w": 275,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 1989,
+   "w": 236,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 2020,
+   "w": 227,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 2077,
+   "w": 310,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2101,
+   "w": 328,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2125,
+   "w": 337,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2149,
+   "w": 335,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2173,
+   "w": 332,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2197,
+   "w": 319,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2221,
+   "w": 294,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2245,
+   "w": 311,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2269,
+   "w": 116,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2372,
+   "w": 252,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 2403,
+   "w": 298,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 2434,
+   "w": 281,
+   "h": 28
+  },
+  {
+   "x": 1095,
+   "y": 2491,
+   "w": 310,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2515,
+   "w": 296,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2539,
+   "w": 324,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2563,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 1095,
+   "y": 2587,
+   "w": 83,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2372,
+   "w": 332,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 2403,
+   "w": 264,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 2434,
+   "w": 159,
+   "h": 28
+  },
+  {
+   "x": 1485,
+   "y": 2491,
+   "w": 310,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2515,
+   "w": 329,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2539,
+   "w": 335,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2563,
+   "w": 314,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2587,
+   "w": 318,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2611,
+   "w": 328,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2635,
+   "w": 313,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2659,
+   "w": 326,
+   "h": 18
+  },
+  {
+   "x": 1485,
+   "y": 2683,
+   "w": 139,
+   "h": 18
+  },
+  {
+   "x": 1806,
+   "y": 113,
+   "w": 43,
+   "h": 18
+  },
+  {
+   "x": 718,
+   "y": -360,
+   "w": 76,
+   "h": 16
+  },
+  {
+   "x": 915,
+   "y": -360,
+   "w": 108,
+   "h": 16
+  },
+  {
+   "x": 915,
+   "y": -336,
+   "w": 39,
+   "h": 16
+  },
+  {
+   "x": 1112,
+   "y": -360,
+   "w": 75,
+   "h": 16
+  },
+  {
+   "x": 1112,
+   "y": -336,
+   "w": 45,
+   "h": 16
+  },
+  {
+   "x": 1308,
+   "y": -360,
+   "w": 34,
+   "h": 16
+  },
+  {
+   "x": 1566,
+   "y": -392,
+   "w": 62,
+   "h": 16
+  },
+  {
+   "x": 1566,
+   "y": -304,
+   "w": 59,
+   "h": 16
+  },
+  {
+   "x": 1579,
+   "y": -215,
+   "w": 88,
+   "h": 16
+  },
+  {
+   "x": 1180,
+   "y": 2851,
+   "w": 59,
+   "h": 18
+  },
+  {
+   "x": 1180,
+   "y": 2891,
+   "w": 89,
+   "h": 18
+  },
+  {
+   "x": 1180,
+   "y": 2931,
+   "w": 118,
+   "h": 18
+  },
+  {
+   "x": 1180,
+   "y": 2971,
+   "w": 146,
+   "h": 18
+  },
+  {
+   "x": 1180,
+   "y": 3011,
+   "w": 82,
+   "h": 18
+  },
+  {
+   "x": 1180,
+   "y": 3051,
+   "w": 77,
+   "h": 18
+  },
+  {
+   "x": 1430,
+   "y": 2851,
+   "w": 158,
+   "h": 18
+  },
+  {
+   "x": 1430,
+   "y": 2891,
+   "w": 122,
+   "h": 18
+  },
+  {
+   "x": 1430,
+   "y": 2931,
+   "w": 140,
+   "h": 18
+  },
+  {
+   "x": 1430,
+   "y": 2971,
+   "w": 52,
+   "h": 18
+  },
+  {
+   "x": 1430,
+   "y": 3011,
+   "w": 71,
+   "h": 18
+  },
+  {
+   "x": 1670,
+   "y": 2855,
+   "w": 169,
+   "h": 18
+  }
+ ],
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.insight-cards-text",
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-body > p",
+   "text": "a backdrop of conflicts, continued resource nationalism, as ",
+   "cutMin": 0,
+   "cutMax": 171
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.insight-cards-text",
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more about managing political risk in a volatile wo",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 2,
+   "clipper": "div.insight-cards-text",
+   "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-carousel-slide",
+   "path": "div.hero-carousel-slide > div.hero-carousel-text > div.hero-carousel-headline > h2#the-forces-reshaping-the-global-healthcare-and-life-sciences-sectors",
+   "text": "the forces reshaping the global healthcare and life sciences",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "CONTROL X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-carousel-slide",
+   "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.hero-carousel-slide",
+   "path": "div.hero-carousel-text > div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+   "text": "find out more",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.insight-cards-title",
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#managing-political-risk-in-a-volatile-world",
+   "text": "managing political risk in a volatile world",
+   "cutMin": 0,
+   "cutMax": 0
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.insight-cards-title",
+   "path": "article.insight-cards-card > div.insight-cards-text > div.insight-cards-title > h2#a-global-view-on-group-action-litigation-what-lies-ahead-in-2026",
+   "text": "a global view on group action litigation: what lies ahead in",
+   "cutMin": 152,
+   "cutMax": 152
+  }
+ ],
+ "tier": "chrome"
+}

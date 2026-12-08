@@ -1,0 +1,183 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stephen-chance-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stephen-chance-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 4668,
+    "mode": "overlap"
+  },
+  "heightDelta": -18,
+  "differingPixels": 32947,
+  "pct": 1.96,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stephen-chance-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 3.37,
+  "textBoxes": 107,
+  "textPixels": 507640,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 1
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0.6
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.4
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 1.8
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.4
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 7.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.5
+    },
+    {
+      "y0": 4500,
+      "y1": 4668,
+      "pct": 1.6
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.89,
+    "differingPixels": 15096,
+    "compared": {
+      "width": 360,
+      "height": 4689,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 2362,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2743,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 3210,
+        "shift": 20,
+        "cumulative": 20
+      },
+      {
+        "y": 3933,
+        "shift": -2,
+        "cumulative": 18
+      }
+    ],
+    "maxOffset": 20,
+    "totalShift": 24,
+    "insertedRows": 21,
+    "deletedRows": 3,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 1,
+        "unaligned": 1
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.6,
+        "unaligned": 0.6
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.2,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 4.8,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 1.2,
+        "unaligned": 7.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.2,
+        "unaligned": 2.5
+      },
+      {
+        "y0": 4500,
+        "y1": 4668,
+        "pct": 0,
+        "unaligned": 1.6
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-stephen-chance-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 47,
+    "totalShift": 24,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/stephen-chance"
+  }
+}

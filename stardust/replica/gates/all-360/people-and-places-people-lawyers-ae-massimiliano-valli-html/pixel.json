@@ -1,0 +1,214 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-massimiliano-valli-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-massimiliano-valli-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 5065,
+    "mode": "overlap"
+  },
+  "heightDelta": 2,
+  "differingPixels": 35654,
+  "pct": 1.96,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-massimiliano-valli-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 6.69,
+  "textBoxes": 115,
+  "textPixels": 499576,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.7
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 2
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 1.7
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 2.9
+    },
+    {
+      "y0": 2500,
+      "y1": 3000,
+      "pct": 2.7
+    },
+    {
+      "y0": 3000,
+      "y1": 3500,
+      "pct": 2.7
+    },
+    {
+      "y0": 3500,
+      "y1": 4000,
+      "pct": 3.1
+    },
+    {
+      "y0": 4000,
+      "y1": 4500,
+      "pct": 2.4
+    },
+    {
+      "y0": 4500,
+      "y1": 5000,
+      "pct": 1.8
+    },
+    {
+      "y0": 5000,
+      "y1": 5065,
+      "pct": 0
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.38,
+    "differingPixels": 6939,
+    "compared": {
+      "width": 360,
+      "height": 5071,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1373,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1718,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2102,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2411,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2831,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 3205,
+        "shift": -2,
+        "cumulative": -1
+      },
+      {
+        "y": 4026,
+        "shift": -2,
+        "cumulative": -3
+      },
+      {
+        "y": 4336,
+        "shift": 1,
+        "cumulative": -2
+      }
+    ],
+    "maxOffset": 3,
+    "totalShift": 10,
+    "insertedRows": 4,
+    "deletedRows": 6,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.7,
+        "unaligned": 0.7
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0.2,
+        "unaligned": 2
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 0.2,
+        "unaligned": 1.7
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0.4,
+        "unaligned": 2.9
+      },
+      {
+        "y0": 2500,
+        "y1": 3000,
+        "pct": 0.2,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3000,
+        "y1": 3500,
+        "pct": 0.8,
+        "unaligned": 2.7
+      },
+      {
+        "y0": 3500,
+        "y1": 4000,
+        "pct": 0.5,
+        "unaligned": 3.1
+      },
+      {
+        "y0": 4000,
+        "y1": 4500,
+        "pct": 0.6,
+        "unaligned": 2.4
+      },
+      {
+        "y0": 4500,
+        "y1": 5000,
+        "pct": 0.2,
+        "unaligned": 1.8
+      },
+      {
+        "y0": 5000,
+        "y1": 5067,
+        "pct": 0,
+        "unaligned": null
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-massimiliano-valli-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 51,
+    "totalShift": 10,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/massimiliano-valli"
+  }
+}

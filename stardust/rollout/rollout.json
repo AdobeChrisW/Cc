@@ -1,0 +1,41 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:rollout/inventory",
+    "writtenAt": "2026-12-07T13:57:10.325Z",
+    "stardustVersion": "0.0.0"
+  },
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cliffordchance.com/",
+    "da": {
+      "org": "aemcoder",
+      "site": "1b59072c",
+      "ref": "main"
+    },
+    "liveHost": "main--1b59072c--aemcoder.aem.live"
+  },
+  "scope": {
+    "pages": 100,
+    "discovered": 100,
+    "capped": false,
+    "pageCap": null
+  },
+  "lastRun": {
+    "at": "2026-12-07T20:39:50.228Z",
+    "pages": {
+      "total": 100,
+      "verified": 100,
+      "deployed": 0,
+      "pending": 0,
+      "contentPending": 0,
+      "stale": 0,
+      "failed": 0
+    },
+    "blocks": {
+      "total": 9,
+      "converted": 7,
+      "pending": 2
+    },
+    "verifyFailures": 0
+  }
+}

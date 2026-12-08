@@ -1,0 +1,127 @@
+{
+ "_provenance": {
+  "writtenBy": "stardust:dynamics plan",
+  "writtenAt": "2026-12-07T13:59:00.993Z",
+  "input": "stardust/current/_dynamics.json",
+  "martech": "stardust/martech"
+ },
+ "productionHosts": [
+  "www.cliffordchance.com"
+ ],
+ "consent": {
+  "cmp": {
+   "vendor": "OneTrust",
+   "src": "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+   "attrs": {
+    "data-domain-script": "4ee03e1e-f127-4127-b0b8-88a1e8b4c252"
+   },
+   "groups": "OnetrustActiveGroups",
+   "event": "OneTrustGroupsUpdated",
+   "viaTagManager": false,
+   "enabled": false
+  },
+  "model": "per-tag",
+  "categories": [],
+  "ruleSets": 0,
+  "consentMode": {
+   "pages": 0,
+   "of": 4,
+   "libraries": [
+    "tags/www.googletagmanager.com-gtm-GTM-5XF9ZL.js"
+   ]
+  }
+ },
+ "routes": [
+  {
+   "id": "adobe-launch",
+   "vendor": "Adobe Launch",
+   "src": "https://assets.adobedtm.com/launch-EN944974f5a3944dd58c5d9b6cc3d4f023.min.js",
+   "boot": null,
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  },
+  {
+   "id": "google-tag-manager",
+   "vendor": "Google Tag Manager",
+   "src": "https://www.googletagmanager.com/gtm.js?id=GTM-5XF9ZL",
+   "boot": "gtm",
+   "category": null,
+   "cmpGroups": [],
+   "enabled": false
+  }
+ ],
+ "otherTags": [
+  "analytics: Google Analytics / Ads",
+  "feedback: survey / VoC badge",
+  "marketing: ad / retargeting pixel"
+ ],
+ "tagManagers": [
+  "Adobe Launch",
+  "Google Tag Manager"
+ ],
+ "dataLayers": [
+  "dataLayer",
+  "digitalData"
+ ],
+ "tagNotes": {
+  "Google Tag Manager": {
+   "rules": [],
+   "dataElements": [],
+   "notes": [
+    {
+     "text": "Container GTM-5XF9ZL configures the GA4 measurement id G-0V3MM1V552 (gtag config); no custom event names found in the library.",
+     "from": "stardust/martech/tags/www.googletagmanager.com-gtm-GTM-5XF9ZL.js (\"G-0V3MM1V552\", 2 occurrences)"
+    }
+   ]
+  }
+ },
+ "rewrite": {
+  "rules": [
+   {
+    "id": "RL0ba150c288c74690884ff85620e0d81f",
+    "name": "Download Link",
+    "paths": [],
+    "selectors": [
+     "a[href]"
+    ]
+   },
+   {
+    "id": "RL5378f716deb4445db1075d0dc5656b18",
+    "name": "LinkClicks_ContactUs or Subscribe",
+    "paths": [],
+    "selectors": [
+     "a"
+    ]
+   },
+   {
+    "id": "RL5a56469c21694bab8997589596f76f07",
+    "name": "Contact Form Submissions",
+    "paths": [
+     "/contact.html"
+    ],
+    "selectors": []
+   }
+  ],
+  "dataElements": [
+   {
+    "name": "languageOptions",
+    "selectors": [
+     "ul.ul_language_tabs a.pageColour_bg"
+    ]
+   }
+  ],
+  "library": "Adobe Launch",
+  "dataLayer": [],
+  "dataLayerPaths": []
+ },
+ "aemMartech": null,
+ "target": {
+  "atjs": {
+   "from": "launch",
+   "extension": "adobe-target-v2"
+  },
+  "webSdk": null,
+  "enabled": false
+ }
+}

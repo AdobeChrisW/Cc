@@ -1,0 +1,90 @@
+{
+  "a": "stardust/replica/gates/wide-2560/people-and-places-people-lawyers-ae-rachael-petersen-html/origin.png",
+  "b": "stardust/replica/gates/wide-2560/people-and-places-people-lawyers-ae-rachael-petersen-html/eds.png",
+  "compared": {
+    "width": 2560,
+    "height": 1255,
+    "mode": "overlap"
+  },
+  "heightDelta": 48,
+  "differingPixels": 70370,
+  "pct": 2.19,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/wide-2560/people-and-places-people-lawyers-ae-rachael-petersen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": null,
+  "textBoxes": null,
+  "textPixels": null,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 5
+    },
+    {
+      "y0": 1000,
+      "y1": 1255,
+      "pct": 1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": false,
+    "pct": 2.19,
+    "differingPixels": 70370,
+    "compared": {
+      "width": 2560,
+      "height": 1255,
+      "mode": "overlap"
+    },
+    "steps": [],
+    "maxOffset": 0,
+    "totalShift": 0,
+    "insertedRows": 0,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 5,
+        "unaligned": 5
+      },
+      {
+        "y0": 1000,
+        "y1": 1255,
+        "pct": 1,
+        "unaligned": 1
+      }
+    ],
+    "diff": null,
+    "reason": "aligned number not lower than the unaligned one",
+    "candidate": {
+      "pct": 3.69,
+      "steps": 1,
+      "totalShift": 48
+    }
+  },
+  "offsets": {
+    "bound": null,
+    "totalShift": 0,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/rachael-petersen"
+  }
+}

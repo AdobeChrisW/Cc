@@ -1,0 +1,44 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T19:15:03.256Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 6,
+   "offPage": 9,
+   "textNodes": 125,
+   "controls": 57,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.contact-details-section-list.contact-details-slides",
+    "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+    "text": "'laher is a key port of call for government entities, lender",
+    "cutMin": 0,
+    "cutMax": 14
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 3,
+    "clipper": "div.contact-details-section-list.contact-details-slides",
+    "path": "div.contact-details-section-list.contact-details-slides > ul > li > strong",
+    "text": "legal 500 emea 2026, construction (including disputes) – uni",
+    "cutMin": 0,
+    "cutMax": 0
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

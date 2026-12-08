@@ -1,0 +1,889 @@
+{
+  "generatedAt": "2026-12-07T22:20:01.059Z",
+  "target": "aem-eds",
+  "site": {
+    "sourceUrl": "https://www.cliffordchance.com/",
+    "liveHost": "main--1b59072c--aemcoder.aem.live"
+  },
+  "stageCount": {
+    "identified": 100,
+    "prototyped": 100,
+    "deployed": 100,
+    "optimised": 100
+  },
+  "stageExclusive": {
+    "identified": 0,
+    "prototyped": 0,
+    "deployed": 0,
+    "optimised": 100
+  },
+  "pages": [
+    {
+      "slug": "home-html",
+      "path": "/home",
+      "stage": "optimised",
+      "templateId": "home-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-html",
+      "path": "/people-and-places/people/lawyers",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-html",
+      "path": "/people-and-places/people/lawyers/ae",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+      "path": "/people-and-places/people/lawyers/ae/adil-tirmizey",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+      "path": "/people-and-places/people/lawyers/ae/adrian-low",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+      "path": "/people-and-places/people/lawyers/ae/ahmed-shafiek",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+      "path": "/people-and-places/people/lawyers/ae/aishah-bashir",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+      "path": "/people-and-places/people/lawyers/ae/alekhya-prakash",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+      "path": "/people-and-places/people/lawyers/ae/angad-chaturvedi",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+      "path": "/people-and-places/people/lawyers/ae/belinda-brady",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+      "path": "/people-and-places/people/lawyers/ae/callum-gribbin",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+      "path": "/people-and-places/people/lawyers/ae/cheuk-yin-cheung",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+      "path": "/people-and-places/people/lawyers/ae/damon-dae-il-kim",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+      "path": "/people-and-places/people/lawyers/ae/daniel-corban",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+      "path": "/people-and-places/people/lawyers/ae/emma-milne",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+      "path": "/people-and-places/people/lawyers/ae/gareth-dray",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+      "path": "/people-and-places/people/lawyers/ae/gavin-goodwin",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+      "path": "/people-and-places/people/lawyers/ae/gibbs-johnson",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+      "path": "/people-and-places/people/lawyers/ae/greg-jehle",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+      "path": "/people-and-places/people/lawyers/ae/ibrahim-hassan",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+      "path": "/people-and-places/people/lawyers/ae/ilaria-ribis",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+      "path": "/people-and-places/people/lawyers/ae/inaamul-laher",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+      "path": "/people-and-places/people/lawyers/ae/james-dadford",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+      "path": "/people-and-places/people/lawyers/ae/jonathan-roux",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+      "path": "/people-and-places/people/lawyers/ae/josh-morrison",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+      "path": "/people-and-places/people/lawyers/ae/kimberly-ng",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+      "path": "/people-and-places/people/lawyers/ae/marius-fritz",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+      "path": "/people-and-places/people/lawyers/ae/marya-manna",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+      "path": "/people-and-places/people/lawyers/ae/massimiliano-valli",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+      "path": "/people-and-places/people/lawyers/ae/matthew-judkins",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+      "path": "/people-and-places/people/lawyers/ae/maya-al-qazaz",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+      "path": "/people-and-places/people/lawyers/ae/mhairi-cruickshank",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+      "path": "/people-and-places/people/lawyers/ae/nabeela-afifi",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "path": "/people-and-places/people/lawyers/ae/nader-koudsi",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": true,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+      "path": "/people-and-places/people/lawyers/ae/nicholas-chan",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+      "path": "/people-and-places/people/lawyers/ae/nicole-buncher",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+      "path": "/people-and-places/people/lawyers/ae/noor-alkooheji",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+      "path": "/people-and-places/people/lawyers/ae/oonagh-mccullagh",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+      "path": "/people-and-places/people/lawyers/ae/paul-langley",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+      "path": "/people-and-places/people/lawyers/ae/pearl-mahaga",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+      "path": "/people-and-places/people/lawyers/ae/prachi-trivedi",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+      "path": "/people-and-places/people/lawyers/ae/rachael-petersen",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+      "path": "/people-and-places/people/lawyers/ae/saby-mahmud",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+      "path": "/people-and-places/people/lawyers/ae/sami-rahim",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+      "path": "/people-and-places/people/lawyers/ae/serena-chang",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+      "path": "/people-and-places/people/lawyers/ae/sher-khan",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+      "path": "/people-and-places/people/lawyers/ae/sima-al-baterni",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+      "path": "/people-and-places/people/lawyers/ae/sophie-larsen",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+      "path": "/people-and-places/people/lawyers/ae/stavros-paterakis",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+      "path": "/people-and-places/people/lawyers/ae/stephen-chance",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+      "path": "/people-and-places/people/lawyers/ae/suzanne-dand",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+      "path": "/people-and-places/people/lawyers/ae/tanvi-pahwa",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+      "path": "/people-and-places/people/lawyers/ae/terrence-moloney",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+      "path": "/people-and-places/people/lawyers/ae/tom-lloyd",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+      "path": "/people-and-places/people/lawyers/ae/tosin-murana",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+      "path": "/people-and-places/people/lawyers/ae/vany-attarian",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+      "path": "/people-and-places/people/lawyers/ae/victoria-st-amour",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-au-html",
+      "path": "/people-and-places/people/lawyers/au",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-be-html",
+      "path": "/people-and-places/people/lawyers/be",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-br-html",
+      "path": "/people-and-places/people/lawyers/br",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cn-html",
+      "path": "/people-and-places/people/lawyers/cn",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-cz-html",
+      "path": "/people-and-places/people/lawyers/cz",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-de-html",
+      "path": "/people-and-places/people/lawyers/de",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-es-html",
+      "path": "/people-and-places/people/lawyers/es",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-fr-html",
+      "path": "/people-and-places/people/lawyers/fr",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-gb-html",
+      "path": "/people-and-places/people/lawyers/gb",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-it-html",
+      "path": "/people-and-places/people/lawyers/it",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-jp-html",
+      "path": "/people-and-places/people/lawyers/jp",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-lu-html",
+      "path": "/people-and-places/people/lawyers/lu",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ma-html",
+      "path": "/people-and-places/people/lawyers/ma",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-nl-html",
+      "path": "/people-and-places/people/lawyers/nl",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-pl-html",
+      "path": "/people-and-places/people/lawyers/pl",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ro-html",
+      "path": "/people-and-places/people/lawyers/ro",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ru-html",
+      "path": "/people-and-places/people/lawyers/ru",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sa-html",
+      "path": "/people-and-places/people/lawyers/sa",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-sg-html",
+      "path": "/people-and-places/people/lawyers/sg",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-tr-html",
+      "path": "/people-and-places/people/lawyers/tr",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-lawyers-us-html",
+      "path": "/people-and-places/people/lawyers/us",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-html",
+      "path": "/people-and-places/people/partners",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-ae-html",
+      "path": "/people-and-places/people/partners/ae",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-au-html",
+      "path": "/people-and-places/people/partners/au",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-be-html",
+      "path": "/people-and-places/people/partners/be",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-br-html",
+      "path": "/people-and-places/people/partners/br",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-cn-html",
+      "path": "/people-and-places/people/partners/cn",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-cz-html",
+      "path": "/people-and-places/people/partners/cz",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-de-html",
+      "path": "/people-and-places/people/partners/de",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-es-html",
+      "path": "/people-and-places/people/partners/es",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-fr-html",
+      "path": "/people-and-places/people/partners/fr",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-gb-html",
+      "path": "/people-and-places/people/partners/gb",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-it-html",
+      "path": "/people-and-places/people/partners/it",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-jp-html",
+      "path": "/people-and-places/people/partners/jp",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-lu-html",
+      "path": "/people-and-places/people/partners/lu",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-ma-html",
+      "path": "/people-and-places/people/partners/ma",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-nl-html",
+      "path": "/people-and-places/people/partners/nl",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-pl-html",
+      "path": "/people-and-places/people/partners/pl",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-ro-html",
+      "path": "/people-and-places/people/partners/ro",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-ru-html",
+      "path": "/people-and-places/people/partners/ru",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-sg-html",
+      "path": "/people-and-places/people/partners/sg",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-tr-html",
+      "path": "/people-and-places/people/partners/tr",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    },
+    {
+      "slug": "people-and-places-people-partners-us-html",
+      "path": "/people-and-places/people/partners/us",
+      "stage": "optimised",
+      "templateId": "people-and-places-people-lawyers-html",
+      "isTemplate": false,
+      "openFindings": 0
+    }
+  ],
+  "templates": [
+    {
+      "id": "home-html",
+      "archetype": "home-html",
+      "pageCount": 1,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 1
+      }
+    },
+    {
+      "id": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pageCount": 54,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 54
+      }
+    },
+    {
+      "id": "people-and-places-people-lawyers-html",
+      "archetype": "people-and-places-people-lawyers-html",
+      "pageCount": 45,
+      "stages": {
+        "identified": 0,
+        "prototyped": 0,
+        "deployed": 0,
+        "optimised": 45
+      }
+    }
+  ],
+  "blocks": {
+    "total": 9,
+    "converted": 7
+  },
+  "quality": {
+    "overall": 100,
+    "dimensions": {
+      "brand-tensions": null,
+      "design-ux": null,
+      "accessibility": null,
+      "seo": 100,
+      "content-conversion": null,
+      "ai-search": 100,
+      "cross-page": 100
+    },
+    "severity": {
+      "P1": 0,
+      "P2": 0,
+      "P3": 0
+    },
+    "history": [
+      67,
+      67,
+      100
+    ]
+  },
+  "findings": {
+    "byFixability": {
+      "out-of-scope": 94
+    },
+    "byAutofix": {}
+  }
+}

@@ -1,0 +1,22 @@
+
+Content diff @ 360px (profile "generic", roots: #section_main, header, footer)
+root "#section_main"
+  source: 420 text nodes — 3 headings, 4 eyebrows, 218 CTAs, 195 body; 40 img
+  build: 420 text nodes — 3 headings, 4 eyebrows, 218 CTAs, 195 body; 40 img
+  editable texts (outermost h*/p/ul/ol): source 256 / build 256
+  attributes (placeholder/aria-label/title): source 142 / build 142; icons: source 0 / build 0
+root "header"
+  source: 226 text nodes — 0 headings, 0 eyebrows, 216 CTAs, 10 body; 2 img
+  build: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 33 / build 32
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: 2 (2 structural 🔴)
+Tiers: looks-same 🔴 2 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 0
+  🔴 MISSING CTA [header]: source cta "Visit this section" → https://www.cliffordchance.com/client-portal.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING ICON [header]: source inline svg 0 0 12 7 / 1 shape(s) (0×0) at "/client-portal/unsubscribe-form.html" has no build icon there. A source icon with no build icon at the same anchor — an empty icon box or a dropped glyph; lift the same glyph, file or svg.

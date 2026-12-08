@@ -1,0 +1,53 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 2,
+    "diff": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/pixel-iter1.json",
+    "pct": 5.03,
+    "alignedPct": 3.18,
+    "alignedUsed": true,
+    "totalShift": 16,
+    "steps": [
+      {
+        "y": 807,
+        "shift": -16,
+        "cumulative": -16
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": "offsets: 1 step(s), 16px total — −16px at y=807 (bound 8px)"
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-07T13:13:23.333Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-html-1440/clip-iter1.txt"
+    }
+  },
+  "structural": 25,
+  "nothingLost": 0,
+  "at": "2026-12-07T13:14:32.611Z"
+}

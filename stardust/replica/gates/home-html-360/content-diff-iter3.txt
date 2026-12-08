@@ -1,0 +1,23 @@
+[live-session] waiting to pace live navigations to www.cliffordchance.com (3750 ms apart, 1 max parallel; STARDUST_LIVE_PACE_MS / STARDUST_LIVE_MAX_PARALLEL; 0 disables either) — first wait 3607 ms
+
+Content diff @ 360px (profile "generic", roots: #main_content, header, footer)
+root "#main_content"
+  source: 24 text nodes — 3 headings, 0 eyebrows, 9 CTAs, 12 body; 11 img
+  build: 24 text nodes — 3 headings, 0 eyebrows, 9 CTAs, 12 body; 11 img
+  editable texts (outermost h*/p/ul/ol): source 16 / build 16
+  attributes (placeholder/aria-label/title): source 7 / build 7; icons: source 3 / build 3
+root "header"
+  source: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 2 img
+  build: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 32 / build 32
+root "footer"
+  source: 23 text nodes — 0 headings, 0 eyebrows, 22 CTAs, 1 body; 0 img
+  build: 23 text nodes — 0 headings, 0 eyebrows, 22 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 5 / build 5
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: 2 (0 structural 🔴)
+Tiers: looks-same 🔴 0 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 2
+  🟡 ICON MOVED [#main_content]: source inline svg 0 0 7 12 / 1 shape(s) (0×0) at "/home.html" is at "/home-html-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.
+  🟡 ICON MOVED [#main_content]: source inline svg 0 0 7 12 / 1 shape(s) (0×0) at "/home.html" is at "/home-html-proposed.html" in the build — same icon, paired by order. Same icon, different anchor — usually a text-less host (a <button> with no label anchors as button#n) or moved anchor text; confirm it sits on the right element, and give an unlabeled interactive host an aria-label.

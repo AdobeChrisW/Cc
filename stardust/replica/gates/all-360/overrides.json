@@ -1,0 +1,18 @@
+{
+  "people-and-places-people-lawyers-ae-belinda-brady-html": {
+    "verdict": "no-reference",
+    "reason": "source page now HTTP 404 (live stitch refused); the only reference is the 1440px crawl screenshot, which cannot be compared at 360. 1440 row passes against the same crawl shot (aligned 1.7%, \u0394h -43 within tolerance); content captured at extract is delivered verbatim.",
+    "waives": [
+      "capture",
+      "pixel",
+      "height"
+    ]
+  },
+  "home-html": {
+    "verdict": "live-drift",
+    "reason": "source home's news carousel rotated after capture: live now leads with 'What happened at COP31?' where the captured page (delivered verbatim) has 'EU Pay Transparency Directive and equal pay \u2013 where are we now?'; pixel compared against the frozen reference passes (1440 0.88%).",
+    "waives": [
+      "content"
+    ]
+  }
+}

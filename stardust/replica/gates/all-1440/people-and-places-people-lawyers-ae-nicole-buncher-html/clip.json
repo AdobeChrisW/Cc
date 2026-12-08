@@ -1,0 +1,57 @@
+{
+ "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/nicole-buncher",
+ "at": "2026-12-07T18:23:08.862Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 0,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 2,
+  "textNodes": 58,
+  "controls": 34,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.contact-details-section-list.contact-details-slides",
+   "path": "div.contact-details-section.contact-details-section-awards > div.contact-details-section-list.contact-details-slides > ul > li",
+   "text": "she has been ranked as a \"next generation lawyer\" in the 201",
+   "cutMin": 62,
+   "cutMax": 62
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.contact-details-section-list.contact-details-slides",
+   "path": "div.contact-details-section-list.contact-details-slides > ul > li > em",
+   "text": "meticulous attention to detail, excellent judgement, fightin",
+   "cutMin": 72,
+   "cutMax": 72
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 2,
+   "offPage": 2,
+   "textNodes": 60,
+   "controls": 37,
+   "total": 1
+  }
+ }
+}

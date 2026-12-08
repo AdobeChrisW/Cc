@@ -1,0 +1,78 @@
+{
+  "round": "iter1",
+  "width": 1440,
+  "stage": "prototype",
+  "pixel": {
+    "rc": 0,
+    "diff": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/diff-iter1.png",
+    "json": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/pixel-iter1.json",
+    "pct": 0.78,
+    "alignedPct": 0.22,
+    "alignedUsed": true,
+    "totalShift": 7,
+    "steps": [
+      {
+        "y": 1413,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 1674,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 1901,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2163,
+        "shift": -1,
+        "cumulative": 0
+      },
+      {
+        "y": 2427,
+        "shift": 1,
+        "cumulative": 1
+      },
+      {
+        "y": 2717,
+        "shift": -2,
+        "cumulative": -1
+      }
+    ],
+    "offsetBound": 8,
+    "maskedRows": 0,
+    "noiseFloor": 0,
+    "reason": null
+  },
+  "reference": {
+    "origin": "frozen",
+    "capturedAt": "2026-12-07T13:11:19.160Z",
+    "primed": true,
+    "stable": true,
+    "maskArg": ""
+  },
+  "probes": {
+    "content-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/content-diff-iter1.txt"
+    },
+    "visual-diff": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/visual-diff-iter1.txt"
+    },
+    "chrome-parity": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/chrome-parity-iter1.txt"
+    },
+    "clip-probe": {
+      "rc": 0,
+      "evidence": "stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-1440/clip-iter1.txt"
+    }
+  },
+  "structural": 42,
+  "nothingLost": 0,
+  "at": "2026-12-07T13:12:27.244Z"
+}

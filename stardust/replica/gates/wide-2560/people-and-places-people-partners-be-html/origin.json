@@ -1,0 +1,17 @@
+{
+  "instrument": "stitch-live",
+  "url": "https://www.cliffordchance.com/people_and_places/people/partners/be.html",
+  "reference": {
+    "dir": "stardust/replica/gates/wide-2560/people-and-places-people-partners-be-html",
+    "capturedAt": "2026-12-07T20:10:27.389Z",
+    "primed": true,
+    "stable": true,
+    "noiseFloor": 0,
+    "variableRows": 0,
+    "maskArg": ""
+  },
+  "note": "froze stardust/replica/gates/wide-2560/people-and-places-people-partners-be-html/baseline.png (the page's frozen reference — primed, not re-captured)",
+  "fontsFailed": [],
+  "deadFaces": [],
+  "at": "2026-12-07T20:11:00.895Z"
+}

@@ -1,0 +1,16 @@
+{
+  "runtime": "vanilla-eds",
+  "blockWrapperClass": "block",
+  "blockWrapper": "div.<name>-wrapper > div.<name>.block[data-block-name]; section gains .<name>-container",
+  "buttonClasses": ".button / .button.primary / .button.secondary / .button.accent, in p.button-wrapper",
+  "buttonization": "formatted-only",
+  "fragmentScriptPolicy": "inert-innerHTML",
+  "emptySectionCollapse": true,
+  "chrome": "header/footer blocks load /nav and /footer via loadFragment (decorateMain runs on them)",
+  "fonts": "styles/fonts.css via loadFonts(); fallback face in styles/styles.css",
+  "tokens": "styles/tokens.css generated from design/tokens, linked in head.html before styles.css",
+  "boxSizing": "content-box (the gated lift's base layer has no border-box reset)",
+  "shell": "main { max-width: var(--shell) 1300px; margin: 0 auto }; sections carry no margin/padding",
+  "navHeight": "--nav-height 96px, 175px at (width > 1000px)",
+  "martech": "scripts/martech.js loadConsent() in loadEager, consent-check.js in loadDelayed"
+}

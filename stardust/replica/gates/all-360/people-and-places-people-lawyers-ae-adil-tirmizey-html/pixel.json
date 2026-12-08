@@ -1,0 +1,124 @@
+{
+  "a": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-adil-tirmizey-html/origin.png",
+  "b": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-adil-tirmizey-html/eds.png",
+  "compared": {
+    "width": 360,
+    "height": 2969,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 15935,
+  "pct": 1.49,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-adil-tirmizey-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.96,
+  "textBoxes": 60,
+  "textPixels": 207119,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0.8
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 2000,
+      "pct": 0
+    },
+    {
+      "y0": 2000,
+      "y1": 2500,
+      "pct": 6.1
+    },
+    {
+      "y0": 2500,
+      "y1": 2969,
+      "pct": 2.1
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.77,
+    "differingPixels": 8251,
+    "compared": {
+      "width": 360,
+      "height": 2988,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1983,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0.8,
+        "unaligned": 0.8
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 2000,
+        "pct": 3.7,
+        "unaligned": 0
+      },
+      {
+        "y0": 2000,
+        "y1": 2500,
+        "pct": 0,
+        "unaligned": 6.1
+      },
+      {
+        "y0": 2500,
+        "y1": 2969,
+        "pct": 0,
+        "unaligned": 2.1
+      }
+    ],
+    "diff": "stardust/replica/gates/all-360/people-and-places-people-lawyers-ae-adil-tirmizey-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 30,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/adil-tirmizey"
+  }
+}

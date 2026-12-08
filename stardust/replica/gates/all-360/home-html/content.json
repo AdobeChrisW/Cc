@@ -1,0 +1,4722 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:41:11.525Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/home.html",
+  "at": "2026-12-07T18:41:11.365Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 8304,
+  "root": "main#main_content",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/home.html"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": -1190,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "m-and-a-trends-2026-homepage"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": -830,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "thought-leadeshi-web-banner-opt-2-2520x8"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": -470,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "tl-gpu-infrastructure-2520x840"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "article.article_imagetextblock.showingdescription_yes > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 0,
+    "y": 96,
+    "w": 363,
+    "h": 337,
+    "level": 2,
+    "text": "gpu infrastructure – financing and contracting for ai compute capacity"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 20,
+    "y": 116,
+    "w": 305,
+    "h": 315,
+    "text": "GPU infrastructure – financing and contracting for AI compute capacity"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "article.article_imagetextblock.showingdescription_yes > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 20,
+    "y": 631,
+    "w": 321,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/trends/2026/gpu-infrastructure-financing-and-contracting-for-ai-compute-capacity.html"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": -110,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "healthcare_2520%20x%20840"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 250,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "perspectives_homepage_banner_2520x840px"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ul_carousel_nav > li.li_carousel_0 > a",
+    "x": 138,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "header carousel list icons",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ul_carousel_nav > li.li_carousel_1 > a",
+    "x": 158,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "header carousel list icons",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ul_carousel_nav > li.li_carousel_2 > a.selected",
+    "x": 178,
+    "y": 706,
+    "w": 34,
+    "h": 8,
+    "text": "header carousel list icons",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ul_carousel_nav > li.li_carousel_3 > a",
+    "x": 230,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "header carousel list icons",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.ul_carousel_nav > li.li_carousel_4 > a",
+    "x": 250,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "header carousel list icons",
+    "href": "/home.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main_content_text-div > div.main_content_text-layout > h1.main_content_text-h1",
+    "x": 27,
+    "y": 891,
+    "w": 300,
+    "h": 317,
+    "level": 1,
+    "text": "creating advantage for your business drives everything we do"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main_content_text-div > div.main_content_text-layout > h2.main_content_text-h2",
+    "x": 51,
+    "y": 1232,
+    "w": 252,
+    "h": 120,
+    "level": 2,
+    "text": "we combine deep legal and commercial intelligence to grow, transform, protect and defend your business across every crit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.main_content_text-div_a > div.marintobottom-aboutuslink > a.main_content_text-a",
+    "x": 119,
+    "y": 1379,
+    "w": 112,
+    "h": 18,
+    "text": "find out more",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.carouselContainer.aem-GridColumn > div.div_carousel_container.carousel_style_2 > h2",
+    "x": 24,
+    "y": 1530,
+    "w": 360,
+    "h": 44,
+    "level": 2,
+    "text": "thought leadership"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 1604,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "trade-tensions-and-supply-chain-resilien"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 1881,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "trade tensions and supply chain resilience are reshaping fdi screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 1882,
+    "w": 280,
+    "h": 90,
+    "text": "Trade tensions and supply chain resilience are reshaping FDI screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 2002,
+    "w": 297,
+    "h": 258,
+    "text": "This briefing examines how review timelines are lengthening, more deals are subj"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 2279,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-scr.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 2355,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "cop31-1000x660"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 2632,
+    "w": 312,
+    "h": 31,
+    "level": 2,
+    "text": "what happened at cop31?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 2633,
+    "w": 289,
+    "h": 28,
+    "text": "What happened at COP31?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 2690,
+    "w": 296,
+    "h": 90,
+    "text": "This briefing reflects on the key outcomes of COP31 including the implications f"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 2799,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/what-happened-at-cop31.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 2875,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "the-nato-summitin-ankara-534x282"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 3152,
+    "w": 312,
+    "h": 62,
+    "level": 2,
+    "text": "overview of defence-related deals in 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 3153,
+    "w": 308,
+    "h": 59,
+    "text": "Overview of defence-related deals in 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 3242,
+    "w": 307,
+    "h": 210,
+    "text": "The global defence sector is undergoing its most significant structural transfor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 3471,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/overview-of-defence-related-deals-in-2026.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 3602,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "eu-pay-transparencies-534x282"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 3879,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "eu pay transparency directive and equal pay – where are we now?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 3880,
+    "w": 272,
+    "h": 90,
+    "text": "EU Pay Transparency Directive and equal pay – where are we now?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 3999,
+    "w": 302,
+    "h": 186,
+    "text": "Although many member states missed the 7 June 2026 deadline to transpose the pro"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 4204,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/eu-pay-transparency-directive-and-equal-pay-where-are-we-now.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 4280,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "thought-leadership-insights"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 4558,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "a global view on group action litigation: what lies ahead in 2026?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 4559,
+    "w": 271,
+    "h": 90,
+    "text": "A global view on group action litigation: what lies ahead in 2026?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 4678,
+    "w": 305,
+    "h": 258,
+    "text": "Group and class action litigation continues to expand globally, driven by regula"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 4955,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/global-class-actions-report.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "figure.figure_imagetextblock_imagecontainer > div.div_imagetextblock_imagecropper > img.img_imagetextblock",
+    "x": 0,
+    "y": 5031,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "antitrust_534%20x%20282"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > h2",
+    "x": 24,
+    "y": 5308,
+    "w": 312,
+    "h": 62,
+    "level": 2,
+    "text": "what’s on the antitrust horizon?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.div_imagetextblock_textcontainer.showingdescription_yes > h2 > span",
+    "x": 24,
+    "y": 5309,
+    "w": 243,
+    "h": 59,
+    "text": "What’s on the antitrust horizon?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "span > p > span",
+    "x": 24,
+    "y": 5398,
+    "w": 310,
+    "h": 186,
+    "text": "This briefing brings together insights from across our global antitrust practice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+    "x": 16,
+    "y": 5603,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/what-s-on-the--antitrust-horizon-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/home.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/home.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/home.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.div_footer_features > div.page_container > h2",
+    "x": 0,
+    "y": 5759,
+    "w": 360,
+    "h": 76,
+    "level": 2,
+    "text": "news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2 > a",
+    "x": 20,
+    "y": 5798,
+    "w": 81,
+    "h": 37,
+    "text": "news",
+    "href": "/about_us/media_centre.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer_features > li > a",
+    "x": 20,
+    "y": 5885,
+    "w": 322,
+    "h": 513,
+    "text": "clifford chance successfully represents openai in landmark upc patent litigation",
+    "href": "/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer_features > li > a",
+    "x": 20,
+    "y": 6418,
+    "w": 322,
+    "h": 472,
+    "text": "clifford chance advises blackrock, in collaboration with influence media partner",
+    "href": "/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer_features > li > a",
+    "x": 20,
+    "y": 6910,
+    "w": 322,
+    "h": 259,
+    "text": "clifford chance advises adaspace technology on its hong kong ipo and listing glo",
+    "href": "/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer_features > li > a",
+    "x": 20,
+    "y": 7189,
+    "w": 322,
+    "h": 355,
+    "text": "clifford chance advises cinven on the sale of restaurant brands europe global la",
+    "href": "/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 7622,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 7663,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 7704,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 7745,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 7786,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 7827,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 7892,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 7933,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 7974,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 8015,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 8056,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 8121,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 6,
+    "offPage": 16,
+    "textNodes": 66,
+    "controls": 42,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 6,
+     "clipper": "div.div_imagetextblock_textcontainer.showingdescription_yes",
+     "path": "article.article_container.article_imagetextblock > article.showingdescription_yes.article_no_parallax > div.div_imagetextblock_textcontainer.showingdescription_yes > a.a_standardlink.ccos_unprotected",
+     "text": "find out more",
+     "cutMin": 8,
+     "cutMax": 8
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/home",
+  "at": "2026-12-07T18:41:09.477Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 7872,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/home"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/home"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-media > picture > img",
+    "x": -1190,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "media_1470e755553081bef205c689994c5b943c"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-media > picture > img",
+    "x": -830,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "media_16de9ff33831e72005cfff0fc1d4199e2b"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-media > picture > img",
+    "x": -470,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "media_1ec30ed552dbc87158af4610d24f0e5c81"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-text > div.hero-carousel-headline > h2#the-forces-reshaping-the-global-healthcare-and-life-sciences-sectors",
+    "x": 20,
+    "y": 116,
+    "w": 323,
+    "h": 317,
+    "level": 2,
+    "text": "the forces reshaping the global healthcare and life sciences sectors"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-actions > p.button-wrapper > a.button.primary",
+    "x": 20,
+    "y": 631,
+    "w": 321,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/the-forces-reshaping-the-global-healthcare-and-life-sciences-sec.html"
+   },
+   {
+    "kind": "image",
+    "state": "hidden",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.hero-carousel-media > picture > img",
+    "x": -110,
+    "y": 96,
+    "w": 1300,
+    "h": 647,
+    "text": "",
+    "file": "media_19fa55e99ffc6047017a88918c5f3e27d9"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.hero-carousel-dots > li > button",
+    "x": 138,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "show slide 1 of 5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.hero-carousel-dots > li > button",
+    "x": 158,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "show slide 2 of 5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.hero-carousel-dots > li > button",
+    "x": 178,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "show slide 3 of 5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.hero-carousel-dots > li.selected > button.selected",
+    "x": 198,
+    "y": 706,
+    "w": 9,
+    "h": 8,
+    "text": "show slide 4 of 5"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.hero-carousel-dots > li > button",
+    "x": 250,
+    "y": 706,
+    "w": 8,
+    "h": 8,
+    "text": "show slide 5 of 5"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.hero-carousel-container > div.default-content-wrapper > h2#clifford-chance",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-statement.section > div.default-content-wrapper > h1#creating-advantage-for-your-business-drives-everything-we-do",
+    "x": 0,
+    "y": 743,
+    "w": 360,
+    "h": 48,
+    "level": 1,
+    "text": "creating advantage for your business drives everything we do"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.intro-statement.section > div.default-content-wrapper > h2#we-combine-deep-legal-and-commercial-intelligence-to-grow-transform-protect-and-defend-your-business-across-every-critical-moment",
+    "x": 0,
+    "y": 791,
+    "w": 360,
+    "h": 80,
+    "level": 2,
+    "text": "we combine deep legal and commercial intelligence to grow, transform, protect and defend your business across every crit"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > p > a",
+    "x": 0,
+    "y": 870,
+    "w": 101,
+    "h": 18,
+    "text": "find out more",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.insight-cards-container > div.default-content-wrapper > h2#thought-leadership",
+    "x": 24,
+    "y": 922,
+    "w": 360,
+    "h": 44,
+    "level": 2,
+    "text": "thought leadership"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 996,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_11b43fb09fa963617e3e013d59321af11a"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-screening",
+    "x": 24,
+    "y": 1273,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "trade tensions and supply chain resilience are reshaping fdi screening"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 1391,
+    "w": 312,
+    "h": 264,
+    "text": "This briefing examines how review timelines are lengthening, more deals are subj"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 1671,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-scr.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 1747,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_19424e884c4a60bfa6b3d84413c74dfe8e"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#eu-pay-transparency-directive-and-equal-pay--where-are-we-now",
+    "x": 24,
+    "y": 2024,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "eu pay transparency directive and equal pay – where are we now?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 2142,
+    "w": 312,
+    "h": 192,
+    "text": "Although many member states missed the 7 June 2026 deadline to transpose the pro"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 2350,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/eu-pay-transparency-directive-and-equal-pay-where-are-we-now.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 2426,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_1d188805caa25ae5cf0c095ed2e36d1602"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#overview-of-defence-related-deals-in-2026",
+    "x": 24,
+    "y": 2703,
+    "w": 312,
+    "h": 62,
+    "level": 2,
+    "text": "overview of defence-related deals in 2026"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 2789,
+    "w": 312,
+    "h": 216,
+    "text": "The global defence sector is undergoing its most significant structural transfor"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 3021,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/overview-of-defence-related-deals-in-2026.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 3152,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_1758442c541cc7f7626c15fa9f6582ce3b"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#managing-political-risk-in-a-volatile-world",
+    "x": 24,
+    "y": 3429,
+    "w": 312,
+    "h": 62,
+    "level": 2,
+    "text": "managing political risk in a volatile world"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 3516,
+    "w": 312,
+    "h": 240,
+    "text": "A backdrop of conflicts, continued resource nationalism, as well as significant "
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 3772,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/managing-political-risk-in-a-volatile-world.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 3848,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_1744f198b04b3d87a9c53a522f85bd1c1d"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#a-global-view-on-group-action-litigation-what-lies-ahead-in-2026",
+    "x": 24,
+    "y": 4125,
+    "w": 312,
+    "h": 94,
+    "level": 2,
+    "text": "a global view on group action litigation: what lies ahead in 2026?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 4243,
+    "w": 312,
+    "h": 264,
+    "text": "Group and class action litigation continues to expand globally, driven by regula"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 4523,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/global-class-actions-report.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-media > picture > img",
+    "x": 0,
+    "y": 4599,
+    "w": 360,
+    "h": 245,
+    "text": "",
+    "file": "media_1f4dd7a6b7642c74273f432f4d23745b9f"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-title > h2#whats-on-the-antitrust-horizon",
+    "x": 24,
+    "y": 4876,
+    "w": 312,
+    "h": 62,
+    "level": 2,
+    "text": "what’s on the antitrust horizon?"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-text > div.insight-cards-body > p",
+    "x": 24,
+    "y": 4962,
+    "w": 312,
+    "h": 192,
+    "text": "This briefing brings together insights from across our global antitrust practice"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.insight-cards-actions > p.button-wrapper > a.button.primary",
+    "x": 16,
+    "y": 5170,
+    "w": 149,
+    "h": 48,
+    "text": "find out more",
+    "href": "/insights/thought_leadership/what-s-on-the--antitrust-horizon-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-strip-container > div.default-content-wrapper > h2#news",
+    "x": 0,
+    "y": 5326,
+    "w": 360,
+    "h": 76,
+    "level": 2,
+    "text": "news"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.default-content-wrapper > h2#news > a",
+    "x": 20,
+    "y": 5365,
+    "w": 81,
+    "h": 37,
+    "text": "news",
+    "href": "/about_us/media_centre.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 20,
+    "y": 5452,
+    "w": 322,
+    "h": 513,
+    "text": "clifford chance successfully represents openai in landmark upc patent litigation",
+    "href": "/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 20,
+    "y": 5985,
+    "w": 322,
+    "h": 472,
+    "text": "clifford chance advises blackrock, in collaboration with influence media partner",
+    "href": "/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 20,
+    "y": 6477,
+    "w": 322,
+    "h": 259,
+    "text": "clifford chance advises adaspace technology on its hong kong ipo and listing glo",
+    "href": "/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 20,
+    "y": 6756,
+    "w": 322,
+    "h": 355,
+    "text": "clifford chance advises cinven on the sale of restaurant brands europe global la",
+    "href": "/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/home"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7190,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7231,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7272,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7313,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7354,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7395,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7460,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7501,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7542,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7583,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 7624,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 7688,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 7,
+    "offPage": 16,
+    "textNodes": 70,
+    "controls": 43,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "n": 6,
+     "clipper": "div.insight-cards-text",
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more",
+     "cutMin": 8,
+     "cutMax": 8
+    },
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 1671,
+      "r": 165,
+      "b": 1719,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 1241,
+      "r": 360,
+      "b": 1735,
+      "w": 336,
+      "h": 494
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more about eu pay transparency directive and equal ",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 2350,
+      "r": 165,
+      "b": 2398,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 1992,
+      "r": 360,
+      "b": 2414,
+      "w": 336,
+      "h": 422
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 3021,
+      "r": 165,
+      "b": 3069,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 2671,
+      "r": 360,
+      "b": 3085,
+      "w": 336,
+      "h": 414
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more about managing political risk in a volatile wo",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 3772,
+      "r": 165,
+      "b": 3820,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 3397,
+      "r": 360,
+      "b": 3835,
+      "w": 336,
+      "h": 438
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more about a global view on group action litigation",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 4523,
+      "r": 165,
+      "b": 4571,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 4093,
+      "r": 360,
+      "b": 4587,
+      "w": 336,
+      "h": 494
+     }
+    },
+    {
+     "kind": "CONTROL X-CUT",
+     "advisory": true,
+     "cut": 8,
+     "path": "div.insight-cards-text > div.insight-cards-actions > p.button-wrapper > a.button.primary",
+     "text": "find out more about what’s on the antitrust horizon?",
+     "clipper": "div.insight-cards-text",
+     "rect": {
+      "l": 16,
+      "t": 5170,
+      "r": 165,
+      "b": 5218,
+      "w": 149,
+      "h": 48
+     },
+     "clip": {
+      "l": 24,
+      "t": 4844,
+      "r": 360,
+      "b": 5234,
+      "w": 336,
+      "h": 390
+     }
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 5,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 4
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT IMAGES"
+   ]
+  },
+  {
+   "index": 1,
+   "heading": "creating advantage for your business drives everything we do",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 2,
+   "heading": "we combine deep legal and commercial intelligence to grow, transform, protect and defend your business across every crit",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 3,
+   "heading": "thought leadership",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 1
+   },
+   "eds": {
+    "link": 0,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 0,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 4,
+   "heading": "trade tensions and supply chain resilience are reshaping fdi screening",
+   "variable": false,
+   "origin": {
+    "link": 3,
+    "button": 0,
+    "text": 6,
+    "image": 3
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": [
+    "MISSING HEADING",
+    "MOVED LINK",
+    "COUNT TEXT"
+   ]
+  },
+  {
+   "index": 5,
+   "heading": "eu pay transparency directive and equal pay – where are we now?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 3,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 3,
+    "textHidden": 0,
+    "image": 3,
+    "imageHidden": 0
+   },
+   "findings": [
+    "HEADING AS TEXT"
+   ]
+  },
+  {
+   "index": 6,
+   "heading": "a global view on group action litigation: what lies ahead in 2026?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 1
+   },
+   "eds": {
+    "link": 1,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 1,
+    "imageHidden": 0
+   },
+   "findings": []
+  },
+  {
+   "index": 7,
+   "heading": "what’s on the antitrust horizon?",
+   "variable": false,
+   "origin": {
+    "link": 1,
+    "button": 0,
+    "text": 2,
+    "image": 0
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 1,
+    "textHidden": 0,
+    "image": 0,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🔴",
+   "kind": "MISSING HEADING",
+   "msg": "h2 \"what happened at cop31?\" (origin y 2632) has no served heading",
+   "band": 4,
+   "text": "what happened at cop31?"
+  },
+  {
+   "sev": "🟡",
+   "kind": "HEADING AS TEXT",
+   "msg": "origin h2 \"overview of defence-related deals in 2026\" is served as plain text / a link, not a heading (visually present — semantics only)",
+   "band": 5,
+   "text": "overview of defence-related deals in 2026"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"the forces reshaping the global healthcare and life sciences sectors\" (y 116) has no origin heading",
+   "text": "the forces reshaping the global healthcare and life sciences sectors"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"clifford chance\" (y 121) has no origin heading",
+   "text": "clifford chance"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"overview of defence-related deals in 2026\" (y 2703) has no origin heading",
+   "text": "overview of defence-related deals in 2026"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"managing political risk in a volatile world\" (y 3429) has no origin heading",
+   "text": "managing political risk in a volatile world"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"news\" (y 5326) has no origin heading",
+   "text": "news"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show slide 1 of 5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show slide 1 of 5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show slide 2 of 5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show slide 2 of 5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show slide 3 of 5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show slide 3 of 5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show slide 4 of 5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show slide 4 of 5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"show slide 5 of 5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "show slide 5 of 5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 0 served visible (+4 clipped away)",
+   "band": 0,
+   "origin": 0,
+   "eds": 0,
+   "hidden": 4
+  },
+  {
+   "sev": "🟡",
+   "kind": "MOVED LINK",
+   "msg": "×2 \"find out more\" short in band \"trade tensions and supply chain resilience are reshaping fdi screening\" but visible elsewhere on the served page",
+   "band": 4,
+   "n": 2,
+   "text": "find out more"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"trade tensions and supply chain resilience are reshaping fdi screening\": 6 origin → 1 served visible",
+   "band": 4,
+   "origin": 6,
+   "eds": 1,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"news\" served in band \"what’s on the antitrust horizon?\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "news"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance successfully represents openai in landmark upc patent litigation\" served in band \"what’s on the antitrust horizon?\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "clifford chance successfully represents openai in landmark upc patent litigation"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises blackrock, in collaboration with influence media partner\" served in band \"what’s on the antitrust horizon?\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "clifford chance advises blackrock, in collaboration with influence media partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises adaspace technology on its hong kong ipo and listing glo\" served in band \"what’s on the antitrust horizon?\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "clifford chance advises adaspace technology on its hong kong ipo and listing glo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises cinven on the sale of restaurant brands europe global la\" served in band \"what’s on the antitrust horizon?\", no origin link or button",
+   "band": 7,
+   "n": 1,
+   "text": "clifford chance advises cinven on the sale of restaurant brands europe global la"
+  }
+ ],
+ "totals": {
+  "missingHeadings": 1,
+  "hiddenHeadings": 0,
+  "extraHeadings": 5,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 2,
+  "extraLinks": 10,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 20,
+  "structural": 1,
+  "missing": 1,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 116,
+    "w": 89,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 169,
+    "w": 305,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 222,
+    "w": 266,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 274,
+    "w": 288,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 327,
+    "w": 229,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 380,
+    "w": 166,
+    "h": 51
+   },
+   {
+    "x": 130,
+    "y": 646,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 208,
+    "h": 35
+   },
+   {
+    "x": 94,
+    "y": 891,
+    "w": 167,
+    "h": 51
+   },
+   {
+    "x": 41,
+    "y": 944,
+    "w": 271,
+    "h": 51
+   },
+   {
+    "x": 42,
+    "y": 997,
+    "w": 270,
+    "h": 51
+   },
+   {
+    "x": 117,
+    "y": 1049,
+    "w": 120,
+    "h": 51
+   },
+   {
+    "x": 37,
+    "y": 1102,
+    "w": 279,
+    "h": 51
+   },
+   {
+    "x": 150,
+    "y": 1155,
+    "w": 53,
+    "h": 51
+   },
+   {
+    "x": 78,
+    "y": 1235,
+    "w": 198,
+    "h": 18
+   },
+   {
+    "x": 63,
+    "y": 1259,
+    "w": 228,
+    "h": 18
+   },
+   {
+    "x": 69,
+    "y": 1283,
+    "w": 216,
+    "h": 18
+   },
+   {
+    "x": 57,
+    "y": 1307,
+    "w": 240,
+    "h": 18
+   },
+   {
+    "x": 144,
+    "y": 1331,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 119,
+    "y": 1379,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1533,
+    "w": 288,
+    "h": 37
+   },
+   {
+    "x": 24,
+    "y": 1882,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 1913,
+    "w": 202,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 1944,
+    "w": 257,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2002,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2026,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2050,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2074,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2098,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2122,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2146,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2170,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2194,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2218,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2242,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2294,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2633,
+    "w": 289,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2690,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2714,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2738,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2762,
+    "w": 233,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2814,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3153,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3184,
+    "w": 144,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3242,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3266,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3290,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3314,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3338,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3362,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3386,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3410,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3434,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3486,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3880,
+    "w": 223,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3911,
+    "w": 272,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3942,
+    "w": 208,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3999,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4023,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4047,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4071,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4095,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4119,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4143,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4167,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 4219,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4559,
+    "w": 244,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4590,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4621,
+    "w": 165,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4678,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4702,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4726,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4750,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4774,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4798,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4822,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4846,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4870,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4894,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4918,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 4970,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5309,
+    "w": 243,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 5341,
+    "w": 93,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 5398,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5422,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5446,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5470,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5494,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5518,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5542,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5566,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 5618,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 20,
+    "y": 5798,
+    "w": 81,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 5907,
+    "w": 299,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5938,
+    "w": 229,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5969,
+    "w": 231,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6000,
+    "w": 256,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6032,
+    "w": 197,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6089,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6113,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6137,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6161,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6185,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6209,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6233,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6257,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6281,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6305,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6329,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6353,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6377,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6440,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6471,
+    "w": 286,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6502,
+    "w": 225,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6533,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6565,
+    "w": 318,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6596,
+    "w": 320,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6653,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6677,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6701,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6725,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6749,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6773,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6797,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6821,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6845,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6869,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6932,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6963,
+    "w": 298,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6994,
+    "w": 281,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 7052,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7076,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7100,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7124,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7148,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7211,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 7242,
+    "w": 223,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 7273,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 7330,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7354,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7378,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7402,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7426,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7450,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7474,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7498,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7522,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 7622,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7663,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7704,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7745,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7786,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7827,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7892,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7933,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7974,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8015,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8056,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 8122,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 116,
+    "w": 204,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 169,
+    "w": 268,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 222,
+    "w": 120,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 274,
+    "w": 292,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 327,
+    "w": 233,
+    "h": 51
+   },
+   {
+    "x": 20,
+    "y": 380,
+    "w": 141,
+    "h": 51
+   },
+   {
+    "x": 130,
+    "y": 646,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 218,
+    "h": 35
+   },
+   {
+    "x": 0,
+    "y": 732,
+    "w": 345,
+    "h": 37
+   },
+   {
+    "x": 0,
+    "y": 748,
+    "w": 307,
+    "h": 37
+   },
+   {
+    "x": 0,
+    "y": 764,
+    "w": 260,
+    "h": 37
+   },
+   {
+    "x": 0,
+    "y": 785,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 0,
+    "y": 801,
+    "w": 360,
+    "h": 28
+   },
+   {
+    "x": 0,
+    "y": 817,
+    "w": 341,
+    "h": 28
+   },
+   {
+    "x": 0,
+    "y": 833,
+    "w": 300,
+    "h": 28
+   },
+   {
+    "x": 0,
+    "y": 849,
+    "w": 183,
+    "h": 28
+   },
+   {
+    "x": 0,
+    "y": 870,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 925,
+    "w": 288,
+    "h": 37
+   },
+   {
+    "x": 24,
+    "y": 1274,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 1305,
+    "w": 202,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 1337,
+    "w": 257,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 1394,
+    "w": 245,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1418,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1442,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1466,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1490,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1514,
+    "w": 295,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1538,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1562,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1586,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1610,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 1634,
+    "w": 253,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1686,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2025,
+    "w": 223,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2056,
+    "w": 272,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2087,
+    "w": 208,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2145,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2169,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2193,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2217,
+    "w": 291,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2241,
+    "w": 294,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2265,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2289,
+    "w": 289,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2313,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2365,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2704,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2735,
+    "w": 144,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 2792,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2816,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2840,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2864,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2888,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2912,
+    "w": 251,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2936,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2960,
+    "w": 307,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 2984,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3036,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3430,
+    "w": 281,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3462,
+    "w": 145,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 3519,
+    "w": 308,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3543,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3567,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3591,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3615,
+    "w": 276,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3639,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3663,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3687,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3711,
+    "w": 283,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 3735,
+    "w": 192,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3787,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4126,
+    "w": 244,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4157,
+    "w": 271,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4188,
+    "w": 165,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4246,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4270,
+    "w": 281,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4294,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4318,
+    "w": 241,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4342,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4366,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4390,
+    "w": 265,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4414,
+    "w": 248,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4438,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4462,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4486,
+    "w": 200,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 4538,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4877,
+    "w": 243,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4908,
+    "w": 93,
+    "h": 28
+   },
+   {
+    "x": 24,
+    "y": 4965,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 4989,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5013,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5037,
+    "w": 238,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5061,
+    "w": 292,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5085,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5109,
+    "w": 300,
+    "h": 18
+   },
+   {
+    "x": 24,
+    "y": 5133,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 5185,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5365,
+    "w": 81,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 5474,
+    "w": 299,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5505,
+    "w": 229,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5537,
+    "w": 231,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5568,
+    "w": 256,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5599,
+    "w": 197,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 5656,
+    "w": 250,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5680,
+    "w": 252,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5704,
+    "w": 288,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5728,
+    "w": 287,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5752,
+    "w": 285,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5776,
+    "w": 262,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5800,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5824,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5848,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5872,
+    "w": 321,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5896,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5920,
+    "w": 272,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 5944,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6007,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6038,
+    "w": 286,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6070,
+    "w": 225,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6101,
+    "w": 235,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6132,
+    "w": 318,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6163,
+    "w": 320,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6220,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6244,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6268,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6292,
+    "w": 311,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6316,
+    "w": 305,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6340,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6364,
+    "w": 274,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6388,
+    "w": 297,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6412,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6436,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6499,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6531,
+    "w": 298,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6562,
+    "w": 281,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6619,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6643,
+    "w": 296,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6667,
+    "w": 278,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6691,
+    "w": 269,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6715,
+    "w": 173,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6778,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6809,
+    "w": 223,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6840,
+    "w": 280,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 6898,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6922,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6946,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6970,
+    "w": 309,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 6994,
+    "w": 270,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7018,
+    "w": 319,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7042,
+    "w": 298,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7066,
+    "w": 302,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 7090,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7190,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7231,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7272,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7313,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7354,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7395,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7460,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7501,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7542,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7583,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7624,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 7689,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

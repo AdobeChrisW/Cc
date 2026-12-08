@@ -1,0 +1,16 @@
+cap-probe  base 1440 → probe 2560 (from stardust/replica/sizing.json)
+live   https://www.cliffordchance.com/home.html
+  shell     1300px  max-width #main_content  (tier 0, holds 100% of the text)
+  other    2 capped box(es) outside the section tier (in the JSON) — e.g. 1300px #section_tkosp > div.page_container
+  modules  2 sections: capped 1300 ×1, 806 ×1 · full-bleed ×0
+  contentMaxWidth 1300px (shell) · shellMaxWidth 1300px · root #main_content
+build  http://localhost:8791/home-html-proposed.html
+  shell     1300px  max-width #main_content  (tier 0, holds 100% of the text)
+  other    3 capped box(es) outside the section tier (in the JSON) — e.g. 1300px body > section.hero > div.page_container
+  modules  2 sections: capped 1300 ×1, 806 ×1 · full-bleed ×0
+  contentMaxWidth 1300px (shell) · shellMaxWidth 1300px · root #main_content
+rows
+  ✓ wrapper cap: live 1300px = build 1300px (±20)
+  ✓ module 1/2: 806px = 806px
+  ✓ module 2/2: 1300px = 1300px
+cap-probe: PASS at 2560 — 0 of 3 rows failed (evidence stardust/replica/gates/home-html-2560/cap-iter.json)

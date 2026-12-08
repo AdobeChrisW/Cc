@@ -1,0 +1,36 @@
+{
+  "total": 7,
+  "limit": 7,
+  "offset": 0,
+  "data": [
+    {
+      "name": "contact-details",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/contact-details"
+    },
+    {
+      "name": "hero-carousel",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/hero-carousel"
+    },
+    {
+      "name": "insight-cards",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/insight-cards"
+    },
+    {
+      "name": "news-cards",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/news-cards"
+    },
+    {
+      "name": "news-strip",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/news-strip"
+    },
+    {
+      "name": "people-finder",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/people-finder"
+    },
+    {
+      "name": "profile-header",
+      "path": "https://content.da.live/aemcoder/1b59072c/library/blocks/profile-header"
+    }
+  ],
+  ":type": "sheet"
+}

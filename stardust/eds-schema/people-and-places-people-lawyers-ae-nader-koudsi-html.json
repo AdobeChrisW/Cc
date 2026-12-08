@@ -1,0 +1,221 @@
+{
+ "source": "http://localhost:8794/schema-proto.html",
+ "width": 1280,
+ "profile": "eds",
+ "sections": [
+  {
+   "section": "profile-header",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Nader Koudsi"
+    },
+    {
+     "role": "heading",
+     "order": 1,
+     "text": "Senior Associate"
+    }
+   ],
+   "imgCount": 1,
+   "editableTexts": 2,
+   "repeats": []
+  },
+  {
+   "section": "news-cards",
+   "items": [
+    {
+     "role": "cta",
+     "order": 0,
+     "text": "Relevant experience",
+     "href": "#"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Publications & insights",
+     "href": "#"
+    },
+    {
+     "role": "heading",
+     "order": 2,
+     "text": "News and client work"
+    },
+    {
+     "role": "body",
+     "order": 3,
+     "text": "Clifford Chance advises the Joint Lead Managers on The Republic of Türkiye's Regulation S / Rule 144A issue of US$2.75 billion Six-Year Sovereign Sukuk"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "The success of the issuance was evidenced by the strong response from investors resulting in an order book being more than two and a half times oversubscribed...."
+    },
+    {
+     "role": "eyebrow",
+     "order": 5,
+     "text": "9 July 2026"
+    },
+    {
+     "role": "body",
+     "order": 6,
+     "text": "Clifford Chance advises Emirates NBD Bank PJSC on first-of-a-kind issue of US$500 million Sustainability Linked Loan Financing Notes"
+    },
+    {
+     "role": "body",
+     "order": 7,
+     "text": "ENBD intends to allocate an amount equal to the net proceeds of the SLL Notes to finance or refinance a portfolio (the \"SLL Funding Assets Portfolio\"..."
+    },
+    {
+     "role": "eyebrow",
+     "order": 8,
+     "text": "27 November 2024"
+    },
+    {
+     "role": "body",
+     "order": 9,
+     "text": "Clifford Chance advises on debut international issuance of US$750 million senior unsecured lease certificates involving Türkiye Varlik Fonu (Türkiye Sovereign Wealth Fund)"
+    },
+    {
+     "role": "body",
+     "order": 10,
+     "text": "Global law firm Clifford Chance has advised the Joint Global Coordinators and the Joint Bookrunners on the debut international sukuk issuance by TVF Varlık Kir..."
+    },
+    {
+     "role": "eyebrow",
+     "order": 11,
+     "text": "24 October 2024"
+    },
+    {
+     "role": "body",
+     "order": 12,
+     "text": "Clifford Chance advises Emirates NBD Capital and Standard Chartered Bank in relation to the establishment of a U.S.$ Sukuk Programme by Albaraka Türk Katılım Bankası A.Ş."
+    },
+    {
+     "role": "body",
+     "order": 13,
+     "text": "Albaraka Türk is the first interest-free Islamic bank established in Türkiye and listed on the Borsa Istanbul. The Programme represents the first-ever internat..."
+    },
+    {
+     "role": "eyebrow",
+     "order": 14,
+     "text": "27 August 2024"
+    },
+    {
+     "role": "body",
+     "order": 15,
+     "text": "Clifford Chance advises Saudi Electricity Company on the dual-Series international issuance of US$2.2 billion Trust Certificates under Saudi Electricity Sukuk Programme Company's US$6 billion Trust Certificate Issuance Programme"
+    },
+    {
+     "role": "body",
+     "order": 16,
+     "text": "The SEC group is the Kingdom of Saudi Arabia's (the \"KSA\") leading producer of electricity and the only provider of electric power transmission and d..."
+    },
+    {
+     "role": "eyebrow",
+     "order": 17,
+     "text": "19 February 2024"
+    },
+    {
+     "role": "cta",
+     "order": 18,
+     "text": "View all news and client work featuring Nader Koudsi",
+     "href": "https://www.cliffordchance.com/search-2019.html?contenttype=/content/cliffordchance/news/news&query=/content/cliffordchance/people_and_places/people/lawyers/ae/nader-koudsi&sort=Date&date=10y&_charset_=UTF-8"
+    },
+    {
+     "role": "heading",
+     "order": 19,
+     "text": "Briefings"
+    },
+    {
+     "role": "body",
+     "order": 20,
+     "text": "MENA Region: Three emerging ESG finance trends"
+    },
+    {
+     "role": "body",
+     "order": 21,
+     "text": "The MENA region is experiencing rapid growth in green loans and sustainability-linked loans with issuers/borrowers ranging from sovereign wealth funds and GREs..."
+    },
+    {
+     "role": "eyebrow",
+     "order": 22,
+     "text": "7 November 2023"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 5,
+   "repeats": [
+    {
+     "unitSelector": "DIV.profile-panel",
+     "count": 2,
+     "unit": {
+      "headings": 6,
+      "ctas": 6,
+      "imgs": 0,
+      "textRuns": 17
+     },
+     "uniform": false
+    },
+    {
+     "unitSelector": "DIV.profile-panel__list",
+     "count": 3,
+     "unit": {
+      "headings": 1,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 3
+     },
+     "uniform": false
+    }
+   ]
+  },
+  {
+   "section": "contact-details",
+   "items": [
+    {
+     "role": "heading",
+     "order": 0,
+     "text": "Contact details"
+    },
+    {
+     "role": "cta",
+     "order": 1,
+     "text": "Clifford Chance, Dubai",
+     "href": "https://www.cliffordchance.com/people_and_places/people/offices/dubai.html"
+    },
+    {
+     "role": "body",
+     "order": 2,
+     "text": "+97145032735"
+    },
+    {
+     "role": "cta",
+     "order": 3,
+     "text": "Email me",
+     "href": "mailto:nader.koudsi@cliffordchance.com"
+    },
+    {
+     "role": "body",
+     "order": 4,
+     "text": "Speaks English and Arabic"
+    }
+   ],
+   "imgCount": 0,
+   "editableTexts": 2,
+   "repeats": [
+    {
+     "unitSelector": "LI.contact-card__item",
+     "count": 4,
+     "unit": {
+      "headings": 0,
+      "ctas": 1,
+      "imgs": 0,
+      "textRuns": 1
+     },
+     "uniform": false
+    }
+   ]
+  }
+ ]
+}

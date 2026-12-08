@@ -1,0 +1,102 @@
+{
+  "a": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-sophie-larsen-html/origin.png",
+  "b": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-sophie-larsen-html/eds.png",
+  "compared": {
+    "width": 1440,
+    "height": 1909,
+    "mode": "overlap"
+  },
+  "heightDelta": -19,
+  "differingPixels": 32194,
+  "pct": 1.17,
+  "threshold": 10,
+  "pass": true,
+  "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-sophie-larsen-html/diff.png",
+  "masks": [],
+  "maskedRows": 0,
+  "textPct": 1.22,
+  "textBoxes": 55,
+  "textPixels": 245925,
+  "bands": [
+    {
+      "y0": 0,
+      "y1": 500,
+      "pct": 0
+    },
+    {
+      "y0": 500,
+      "y1": 1000,
+      "pct": 0
+    },
+    {
+      "y0": 1000,
+      "y1": 1500,
+      "pct": 0
+    },
+    {
+      "y0": 1500,
+      "y1": 1909,
+      "pct": 5.5
+    }
+  ],
+  "verdict": "aligned",
+  "aligned": {
+    "used": true,
+    "pct": 0.99,
+    "differingPixels": 27405,
+    "compared": {
+      "width": 1440,
+      "height": 1928,
+      "mode": "aligned"
+    },
+    "steps": [
+      {
+        "y": 1565,
+        "shift": 19,
+        "cumulative": 19
+      }
+    ],
+    "maxOffset": 19,
+    "totalShift": 19,
+    "insertedRows": 19,
+    "deletedRows": 0,
+    "bands": [
+      {
+        "y0": 0,
+        "y1": 500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 500,
+        "y1": 1000,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1000,
+        "y1": 1500,
+        "pct": 0,
+        "unaligned": 0
+      },
+      {
+        "y0": 1500,
+        "y1": 1909,
+        "pct": 4.4,
+        "unaligned": 5.5
+      }
+    ],
+    "diff": "stardust/replica/gates/all-1440/people-and-places-people-lawyers-ae-sophie-larsen-html/diff-aligned.png",
+    "reason": null
+  },
+  "offsets": {
+    "bound": 19,
+    "totalShift": 19,
+    "pass": true
+  },
+  "reason": null,
+  "capturesDropped": {
+    "masks": [],
+    "edsUrl": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/sophie-larsen"
+  }
+}

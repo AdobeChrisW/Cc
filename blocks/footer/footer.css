@@ -1,20 +1,295 @@
-footer {
-  background-color: var(--light-color);
-  font-size: var(--body-font-size-xs);
+/* Footer — lifted from the gated shared chrome (stardust/prototypes/shared/chrome.css),
+   class names kebab-cased, media queries mobile-first. The home page's News band is a
+   page block, not part of the global footer. */
+
+/* stylelint-disable no-descending-specificity */
+
+/* Client log-in strip: fixed above the viewport, its "Log in" tab hangs below it */
+.footer .login-strip {
+  position: fixed;
+  top: -428px;
+  width: 100%;
+  height: 428px;
+  overflow: visible;
+  background-color: var(--c-canvas);
+  z-index: 2147483600;
 }
 
-footer .footer > div {
-  margin: auto;
-  max-width: 1200px;
-  padding: 40px 24px 24px;
+.footer .login-strip.is-open {
+  top: 0;
 }
 
-footer .footer p {
-  margin: 0;
+.footer .login-strip > .page-container {
+  height: 428px;
 }
 
-@media (width >= 900px) {
-  footer .footer > div {
-    padding: 40px 32px 24px;
+.footer .login-strip-toggle {
+  display: block;
+  position: absolute;
+  top: 428px;
+  right: 112px;
+  overflow: hidden;
+  font-size: 24px;
+  line-height: 16px;
+  font-weight: var(--fw-normal);
+  z-index: 1;
+}
+
+.footer .login-strip-toggle a {
+  display: block;
+  position: relative;
+  margin-top: 55px;
+  padding: 2px 9px 9px;
+  font-size: 16px;
+  line-height: 12px;
+  color: var(--c-black);
+}
+
+.footer .login-strip-toggle a:hover {
+  color: var(--c-blue1);
+  transition: 0.2s;
+}
+
+.footer .login-strip-toggle a:focus {
+  outline: 1px dotted #000;
+}
+
+.footer .login-strip-tools {
+  display: block;
+  overflow: hidden;
+  width: calc(100% - 389px);
+  height: 408px;
+  padding-top: 20px;
+  background-color: var(--c-white);
+}
+
+.footer .login-strip-tools li {
+  float: left;
+  width: calc(100% - 72px);
+  height: auto;
+  margin: 28px 0 10px 24px;
+  border-radius: 12px;
+  background-color: var(--c-gray4);
+}
+
+.footer .login-strip-tools a {
+  display: block;
+  padding: 16px;
+  color: var(--c-black);
+  font-size: 13px;
+  line-height: 24px;
+}
+
+.footer .login-strip-signin {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 408px;
+  padding-top: 20px;
+  box-sizing: border-box;
+  overflow: auto;
+  background-color: var(--c-white);
+  border-left: 1px solid var(--c-gray3);
+  color: var(--c-black);
+  font-size: 14px;
+}
+
+.footer .login-strip-signin form {
+  padding: 0 24px;
+}
+
+.footer .login-strip-signin label {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: var(--fs-b2);
+}
+
+.footer .login-strip-signin input[type="text"],
+.footer .login-strip-signin input[type="password"] {
+  display: block;
+  width: 100%;
+  height: 48px;
+  box-sizing: border-box;
+  padding: 13px 24px 12px;
+  border: 1px solid var(--c-gray3);
+  border-radius: 50px;
+  font: 13px var(--font-brand);
+}
+
+.footer .login-strip-signin input[type="submit"] {
+  display: block;
+  width: 100%;
+  height: 48px;
+  margin-top: 24px;
+  border: 0;
+  border-radius: 50px;
+  background: var(--c-blue1);
+  color: var(--c-white);
+  font: 13px var(--font-brand);
+}
+
+/* Legal footer */
+.footer .site-footer {
+  position: relative;
+  overflow: hidden;
+  z-index: 9999;
+}
+
+.footer .footer-legal {
+  display: flow-root;
+  height: auto;
+  background-color: #000;
+}
+
+.footer .footer-legal-logo {
+  position: absolute;
+  display: block;
+  left: 24px;
+  top: auto;
+  bottom: 72px;
+  width: 48px;
+  height: 36px;
+}
+
+.footer .footer-legal-links {
+  display: flex;
+  flex-direction: column;
+  padding: 48px 0 0 24px;
+  margin-bottom: 232px;
+  overflow: hidden;
+}
+
+.footer .footer-legal-links li {
+  display: block;
+  float: none;
+  clear: both;
+  position: relative;
+  width: 172px;
+  padding-top: 24px;
+  margin-right: 20px;
+}
+
+.footer .footer-legal-links li:nth-child(-n+6) {
+  left: 0;
+  top: -24px;
+}
+
+.footer .footer-legal-links li:nth-child(n+7) {
+  left: 0;
+  top: 0;
+}
+
+.footer .footer-legal-links a {
+  color: #fff;
+  font-size: var(--fs-b2);
+}
+
+.footer .footer-legal-links a:hover {
+  color: var(--c-blue1);
+  transition: 0.2s;
+}
+
+.footer .footer-legal-copy {
+  position: absolute;
+  left: 24px;
+  top: auto;
+  bottom: 164px;
+  width: 170px;
+  color: var(--c-white);
+  font-size: var(--fs-b2);
+  line-height: var(--lh-l);
+}
+
+.footer .footer-legal-social {
+  display: none;
+}
+
+@media (width > 550px) {
+  .footer .login-strip-signin {
+    width: 389px;
+  }
+}
+
+@media (width > 600px) {
+  .footer .footer-legal {
+    height: 344px;
+  }
+
+  .footer .footer-legal-logo {
+    left: 72px;
+    top: 48px;
+    bottom: auto;
+    width: 67px;
+    height: 50px;
+  }
+
+  .footer .footer-legal-links {
+    padding: 48px 0 80px 24px;
+    margin-bottom: 0;
+  }
+
+  .footer .footer-legal-links li:nth-child(-n+6) {
+    left: 40%;
+  }
+
+  .footer .footer-legal-links li:nth-child(n+7) {
+    left: 60%;
+    top: -264px;
+  }
+
+  .footer .footer-legal-links a {
+    font-size: var(--fs-b1);
+  }
+
+  .footer .footer-legal-copy {
+    left: 80%;
+    top: 48px;
+    bottom: auto;
+    font-size: var(--fs-b1);
+  }
+}
+
+@media (width > 650px) {
+  .footer .login-strip-tools li {
+    width: calc(50% - 72px);
+    height: 129px;
+  }
+
+  .footer .login-strip-tools li:nth-child(odd) {
+    margin-left: 72px;
+  }
+}
+
+@media (width > 770px) {
+  .footer .footer-legal-links {
+    padding-left: 50px;
+  }
+
+  .footer .footer-legal-links li {
+    float: left;
+    clear: none;
+  }
+}
+
+@media (width > 1000px) {
+  .footer .login-strip-toggle {
+    right: 72px;
+  }
+
+  .footer .login-strip-toggle a {
+    margin-top: 114px;
+  }
+}
+
+@media (width > 1020px) {
+  .footer .login-strip-tools li,
+  .footer .login-strip-tools li:nth-child(odd) {
+    width: calc(25% - 55px);
+    margin-left: 24px;
+  }
+
+  .footer .login-strip-tools li:first-child {
+    margin-left: 72px;
   }
 }

@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T12:01:26.383Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T12:10:44.171Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T12:18:09.792Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-07T12:52:57.634Z",
+          "verdict": "pass",
+          "kind": "fix"
+        },
+        {
+          "label": "resync1",
+          "at": "2026-12-07T13:50:17.711Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter3 verdict failed only on the header-contract probe, which reported NOT COMPARED (stardust/replica/gates/home-html-1440/header-contract-iter3.txt): no build-side chrome-explore record existed, so the probe produced no header verdict while every static bar passed (pixel, Δh 0, content-diff 0/0, clipped 0, overflow ok, chrome-parity quiet). The header contract has since been explored and compared (stardust/chrome/header-parity.json: 0 errors); one confirmation round is needed to record the verdict.",
+          "at": "2026-12-07T12:52:12.629Z",
+          "counted": 3
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T14-39-30-400Z",
+          "at": "2026-12-07T14:40:26.332Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T14-43-53-894Z",
+          "at": "2026-12-07T14:44:48.745Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-07T18-06-13-902Z",
+          "at": "2026-12-07T18:07:14.294Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-08-50-161Z",
+          "at": "2026-12-07T18:09:39.002Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-10-09-501Z",
+          "at": "2026-12-07T18:10:43.972Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "all-2026-12-07T18-13-25-550Z",
+          "at": "2026-12-07T18:39:46.831Z",
+          "verdict": "fail",
+          "kind": "fix"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

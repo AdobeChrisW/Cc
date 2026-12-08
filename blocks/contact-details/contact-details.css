@@ -1,0 +1,220 @@
+/* contact-details — lifted from the gated profile prototype (.contact-card; live
+   section.section_contactandpersonal). Its wrapper is the 390px aside of the profile body
+   section laid out by news-cards (main .section.news-cards-container). */
+main .section > .contact-details-wrapper {
+  grid-column: 2;
+  grid-row: 1 / span 2;
+  overflow: hidden;
+}
+
+.contact-details .contact-card {
+  position: relative;
+  overflow: hidden;
+  width: 88%;
+  margin: 0 0 16px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgb(230 238 255);
+}
+
+.contact-details .contact-details-heading :is(h2, h3, h4) {
+  max-width: calc(100% - 60px);
+  margin-bottom: 32px;
+  color: #000;
+  font-size: var(--fs-b1);
+  line-height: 16px;
+  font-weight: 550;
+}
+
+.contact-details .contact-details-list li {
+  padding: 0 0 16px 34px;
+  color: #000;
+  font-size: var(--fs-b2);
+  line-height: var(--lh-l);
+  background-repeat: no-repeat;
+  background-position: 0 0;
+}
+
+.contact-details .contact-details-list li:last-child {
+  padding-bottom: 0;
+}
+
+.contact-details .contact-details-list li a:any-link {
+  color: var(--c-blue-std);
+}
+
+.contact-details .contact-details-list li a:hover {
+  opacity: 0.7;
+  transition: 0.2s;
+}
+
+.contact-details li.contact-card-item-office {
+  background-image: url('./icon-office.svg');
+}
+
+.contact-details li.contact-card-item-phone {
+  background-image: url('./icon-phone.svg');
+}
+
+.contact-details li.contact-card-item-email {
+  background-image: url('./icon-email.svg');
+}
+
+.contact-details li.contact-card-item-languages {
+  background-image: url('./icon-languages.svg');
+}
+
+/* labelled item (live "Sector": black label, light-blue separators, blue links) and LinkedIn */
+.contact-details li.contact-card-item-linkedin {
+  background-image: url('./icon-linkedin.svg');
+}
+
+.contact-details li.contact-card-item-sector {
+  background-image: url('./icon-sector.svg');
+}
+
+.contact-details .contact-card-label {
+  color: #000;
+}
+
+.contact-details .contact-card-value {
+  color: rgb(65 165 219);
+}
+
+/* stylelint-disable no-descending-specificity -- aside-card lists are distinct elements */
+
+/* aside cards after the contact card (live section_careersandqualifications,
+   _awardsandcitations, _professionalbodies): the contact card's box, an icon heading, a list */
+.contact-details .contact-details-section {
+  position: relative;
+  overflow: hidden;
+  width: 88%;
+  margin: 0 0 20px;
+  padding: 20px;
+  border-radius: 8px;
+  background-color: rgb(230 238 255);
+}
+
+.contact-details .contact-details-section-bodies {
+  margin-bottom: 16px;
+}
+
+.contact-details .contact-details-section-careers {
+  padding-bottom: 0;
+}
+
+.contact-details .contact-details-section-heading {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.contact-details .contact-details-icon {
+  flex: none;
+  margin: 3px 12px 0 0;
+  line-height: 0;
+}
+
+.contact-details .contact-details-section-heading :is(h2, h3, h4) {
+  color: #000;
+  font-size: var(--fs-b1);
+  line-height: 20.8px;
+  font-weight: 550;
+}
+
+.contact-details .contact-details-section-list li {
+  color: #000;
+  font-size: var(--fs-b2);
+  line-height: var(--lh-l);
+}
+
+.contact-details .contact-details-section-list a:any-link {
+  color: var(--c-blue-std);
+}
+
+.contact-details .contact-details-section-careers .contact-details-section-list {
+  padding-bottom: 23px;
+}
+
+.contact-details .contact-details-section-careers li {
+  position: relative;
+  margin-left: 4px;
+  padding: 0 0 24px 18px;
+}
+
+.contact-details .contact-details-section-careers li:last-child {
+  padding-bottom: 0;
+}
+
+.contact-details .contact-details-section-careers li::before {
+  content: '';
+  position: absolute;
+  top: 5px;
+  left: -4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 15px;
+  background-color: var(--c-blue-std);
+}
+
+.contact-details .contact-details-section-bodies li {
+  padding-bottom: 16px;
+}
+
+/* awards: one citation at a time; the dot pager moves the strip (live: no autoplay) */
+.contact-details .contact-details-section-awards .contact-details-section-list {
+  overflow: hidden;
+}
+
+.contact-details .contact-details-section-awards :is(ul, ol) {
+  display: flex;
+  transform: translateX(calc(var(--slide, 0) * -1 * (100% + 20px)));
+  transition: transform 0.4s ease;
+}
+
+.contact-details .contact-details-section-awards li {
+  flex: 0 0 100%;
+  padding-right: 20px;
+  font-weight: 550;
+  line-height: 16.9px;
+}
+
+.contact-details .contact-details-section-awards li strong {
+  display: inline-block;
+  margin-top: 12px;
+  color: rgb(4 1 0 / 70%);
+  font-weight: var(--fw-normal);
+  line-height: var(--lh-l);
+}
+
+.contact-details .contact-details-dots {
+  height: 23px;
+  margin-top: 32px;
+  font-size: var(--fs-b1);
+  line-height: 16px;
+  text-align: center;
+}
+
+.contact-details .contact-details-dots button {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 6px;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background-color: var(--c-gray3);
+  cursor: pointer;
+}
+
+.contact-details .contact-details-dots button.selected {
+  background-color: var(--c-blue-std);
+}
+
+@media (width >= 671px) {
+  .contact-details .contact-card,
+  .contact-details .contact-details-section {
+    width: calc(100% - 161px);
+    margin-left: 121px;
+  }
+}

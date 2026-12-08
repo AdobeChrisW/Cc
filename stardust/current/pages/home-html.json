@@ -1,0 +1,967 @@
+{
+  "_provenance": {
+    "renderedBy": "playwright",
+    "fetchedAt": "2026-12-07T11:02:13.953Z",
+    "waitMode": "medium",
+    "waitMs": 2500,
+    "httpStatus": 200
+  },
+  "slug": "home-html",
+  "url": "https://www.cliffordchance.com/home.html",
+  "renderedBy": "playwright",
+  "fetchedAt": "2026-12-07T11:02:13.953Z",
+  "finalUrl": "https://www.cliffordchance.com/home.html",
+  "title": "Clifford Chance | Global Law Firm",
+  "description": "One of the largest international law firms, dedicated to creating advantage for our clients. Get in touch today for expert advice. ",
+  "og": {
+    "title": "Clifford Chance",
+    "description": "One of the largest international law firms, dedicated to creating advantage for our clients. Get in touch today for expert advice. ",
+    "image": "https://www.cliffordchance.com/content/dam/cliffordchance/icons/ccogimage.png",
+    "type": null
+  },
+  "headings": [
+    {
+      "tag": "h2",
+      "text": "Investing in the United States through cross-border M&A"
+    },
+    {
+      "tag": "h2",
+      "text": "The EU Foreign Subsidies Regulation"
+    },
+    {
+      "tag": "h2",
+      "text": "GPU infrastructure – financing and contracting for AI compute capacity"
+    },
+    {
+      "tag": "h2",
+      "text": "The forces reshaping the global healthcare and life sciences sectors"
+    },
+    {
+      "tag": "h2",
+      "text": "Perspectives"
+    },
+    {
+      "tag": "h2",
+      "text": "Clifford Chance"
+    },
+    {
+      "tag": "h1",
+      "text": "Creating advantage for your business drives everything we do"
+    },
+    {
+      "tag": "h2",
+      "text": "We combine deep legal and commercial intelligence to grow, transform, protect and defend your business across every critical moment."
+    },
+    {
+      "tag": "h2",
+      "text": "Thought Leadership"
+    },
+    {
+      "tag": "h2",
+      "text": "Trade tensions and supply chain resilience are reshaping FDI screening"
+    },
+    {
+      "tag": "h2",
+      "text": "EU Pay Transparency Directive and equal pay – where are we now?"
+    },
+    {
+      "tag": "h2",
+      "text": "Overview of defence-related deals in 2026"
+    },
+    {
+      "tag": "h2",
+      "text": "Managing political risk in a volatile world"
+    },
+    {
+      "tag": "h2",
+      "text": "A global view on group action litigation: what lies ahead in 2026?"
+    },
+    {
+      "tag": "h2",
+      "text": "What’s on the antitrust horizon?"
+    },
+    {
+      "tag": "h2",
+      "text": "Log in"
+    },
+    {
+      "tag": "h2",
+      "text": "News"
+    }
+  ],
+  "body": [
+    "This briefing examines how review timelines are lengthening, more deals are subject to remedies, and some are being blocked altogether – even those involving traditionally friendly jurisdictions. We also look at the evolving regulatory landscape, from new screening regimes and the EU’s updated framework to an evolving US approach to the Committee on Foreign Investment in the United States (CFIUS) and outbound investment controls.",
+    "Although many member states missed the 7 June 2026 deadline to transpose the provisions of the EU Pay Transparency Directive – which was adopted in 2023 – into their national lawbooks, the directive and the principles it embodies are already shaping conversations and claims trends regarding equal pay.",
+    "The global defence sector is undergoing its most significant structural transformation in a generation. Escalating geopolitical tensions, the industrialisation of drone and autonomous systems, and the integration of Artificial Intelligence into military capabilities are reshaping the competitive landscape, the regulatory environment and M&A activity across the sector.",
+    "A backdrop of conflicts, continued resource nationalism, as well as significant and sudden policy changes in countries previously considered safe and stable, means businesses face an array of risks when conducting business across borders, from expropriation of assets to trade disruption and war. This briefing looks at how companies can protect themselves when they invest overseas.",
+    "Group and class action litigation continues to expand globally, driven by regulatory reform outside the US and the growing availability of third‑party litigation funding. Drawing on insights from 12 jurisdictions in the UK, Europe, US, APAC and the Middle East, our latest report explores key global trends, areas of increasing risk and practical considerations for multinational clients as class action exposure continues to grow.",
+    "This briefing brings together insights from across our global antitrust practice on these developments. We hope it provides in-house legal teams with a practical framework for assessing risk, anticipating regulatory challenge and aligning antitrust strategy with commercial objectives in the year ahead."
+  ],
+  "codeBlocks": [],
+  "ctas": [
+    {
+      "label": "Skip to main content",
+      "href": "#startcontent"
+    },
+    {
+      "label": "People & places",
+      "href": "https://www.cliffordchance.com/people_and_places.html"
+    },
+    {
+      "label": "Expertise",
+      "href": "https://www.cliffordchance.com/expertise.html"
+    },
+    {
+      "label": "Insights",
+      "href": "https://www.cliffordchance.com/insights.html"
+    },
+    {
+      "label": "Briefings",
+      "href": "https://www.cliffordchance.com/briefings.html"
+    },
+    {
+      "label": "Innovation",
+      "href": "https://www.cliffordchance.com/innovation-hub/innovation.html"
+    },
+    {
+      "label": "About us",
+      "href": "https://www.cliffordchance.com/about_us.html"
+    },
+    {
+      "label": "Careers",
+      "href": "https://www.cliffordchance.com/careers.html"
+    },
+    {
+      "label": "Client Portal",
+      "href": "https://www.cliffordchance.com/client-portal.html"
+    },
+    {
+      "label": "Search",
+      "href": "#"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/expertise/services/corporate/m_and_a/an-overview-of-key-us-considerations-for-non-us-acquirors.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/the-eu-foreign-subsidies-regulation-taking-stock-and-looking-ahead.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/trends/2026/gpu-infrastructure-financing-and-contracting-for-ai-compute-capacity.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/the-forces-reshaping-the-global-healthcare-and-life-sciences-sec.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/client-portal/events-and-webinars-library/perspectives-series.html"
+    },
+    {
+      "label": "0",
+      "href": "#"
+    },
+    {
+      "label": "1",
+      "href": "#"
+    },
+    {
+      "label": "2",
+      "href": "#"
+    },
+    {
+      "label": "3",
+      "href": "#"
+    },
+    {
+      "label": "4",
+      "href": "#"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/about_us.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-scr.html"
+    },
+    {
+      "label": "Find out more about EU Pay Transparency Directive and equal pay – where are we now?",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/eu-pay-transparency-directive-and-equal-pay-where-are-we-now.html"
+    },
+    {
+      "label": "Find out more",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/overview-of-defence-related-deals-in-2026.html"
+    },
+    {
+      "label": "Find out more about Managing political risk in a volatile world",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/managing-political-risk-in-a-volatile-world.html"
+    },
+    {
+      "label": "Find out more about A global view on group action litigation: what lies ahead in 2026?",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/global-class-actions-report.html"
+    },
+    {
+      "label": "Find out more about What’s on the antitrust horizon?",
+      "href": "https://www.cliffordchance.com/insights/thought_leadership/what-s-on-the--antitrust-horizon-.html"
+    },
+    {
+      "label": "Log in",
+      "href": "#"
+    },
+    {
+      "label": "Client Portal",
+      "href": "https://www.cliffordchance.com/client-portal.html"
+    },
+    {
+      "label": "Financial MarketsToolkit",
+      "href": "https://financialmarketstoolkit.cliffordchance.com"
+    },
+    {
+      "label": "Talking TechInsights",
+      "href": "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+    },
+    {
+      "label": "Blogs",
+      "href": "https://www.cliffordchance.com/insights/resources/blogs.html"
+    },
+    {
+      "label": "Clifford Chance Sign-in",
+      "href": "#"
+    },
+    {
+      "label": "Need help signing in?",
+      "href": "#"
+    },
+    {
+      "label": "Sign up",
+      "href": "#"
+    },
+    {
+      "label": "News",
+      "href": "https://www.cliffordchance.com/about_us/media_centre.html"
+    },
+    {
+      "label": "Clifford Chance successfully represents OpenAI in landmark UPC patent litigation concerning AI-generated content Global law firm Clifford Chance has successfully represented OpenAI in landmark patent proceedings before the Paris Local Division of the Unified Patent Court (UPC), securing the dismissal in its entirety of a claim brought by French technology company KeeeX. The claimant had sought, among other remedies, damages in excess of €6.6 billion against OpenAI as well as a permanent injunction relating to the way OpenAI's ChatGPT and DALL·E image-generation tools identify AI-generated images.",
+      "href": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html"
+    },
+    {
+      "label": "Clifford Chance advises BlackRock, in collaboration with Influence Media Partners, on closing of US$600 million acquisition of Anthem Entertainment assets Global law firm Clifford Chance has advised funds and accounts managed by BlackRock, in collaboration with Influence Media Partners, on the closing of the acquisition of substantially all of Anthem Entertainment’s assets, including its music publishing catalogs, film and television publishing assets, and portfolio of master recordings. The transaction is valued at over US$600 million.",
+      "href": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html"
+    },
+    {
+      "label": "Clifford Chance advises Adaspace Technology on its Hong Kong IPO and listing Global law firm Clifford Chance has advised Adaspace Technology as the international counsel on its initial public offering and listing on the Main Board of The Stock Exchange of Hong Kong.",
+      "href": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html"
+    },
+    {
+      "label": "Clifford Chance advises Cinven on the sale of Restaurant Brands Europe Global law firm Clifford Chance has advised international private equity firm, Cinven, on its agreement to sell its stake in Restaurant Brands Europe (‘RBE’ or the ‘Company’), the master-franchisee of the Burger King®, Popeyes® and Tim Hortons® brands in Spain, the Burger King brand in Portugal, and the Popeyes brand in Italy, to a consortium led by Gregorio Jiménez, the founder of RBE.",
+      "href": "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html"
+    },
+    {
+      "label": "Sitemap",
+      "href": "https://www.cliffordchance.com/sitemap.html"
+    },
+    {
+      "label": "Accessibility",
+      "href": "https://www.cliffordchance.com/Legal_statements/accessibility.html"
+    },
+    {
+      "label": "Alumni Network",
+      "href": "https://www.cliffordchance.com/alumni_network.html"
+    },
+    {
+      "label": "Attorney advertising",
+      "href": "https://www.cliffordchance.com/Legal_statements/attorney-advertising.html"
+    },
+    {
+      "label": "Complaints",
+      "href": "https://www.cliffordchance.com/Legal_statements/complaints.html"
+    },
+    {
+      "label": "Contact us",
+      "href": "https://www.cliffordchance.com/contact.html"
+    },
+    {
+      "label": "Illegal use of our name",
+      "href": "https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html"
+    },
+    {
+      "label": "Legal Statements",
+      "href": "https://www.cliffordchance.com/Legal_statements.html"
+    },
+    {
+      "label": "Modern Slavery Act",
+      "href": "https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html"
+    },
+    {
+      "label": "Privacy",
+      "href": "https://www.cliffordchance.com/Legal_statements/privacy_statement.html"
+    },
+    {
+      "label": "Subscribe",
+      "href": "https://www.cliffordchance.com/Legal_statements/subscribe.html"
+    },
+    {
+      "label": "Cookie policy",
+      "href": "https://www.cliffordchance.com/Legal_statements/cookie_details.html"
+    },
+    {
+      "label": "Cookies Settings",
+      "href": null
+    },
+    {
+      "label": "Reject All",
+      "href": null
+    }
+  ],
+  "links": [
+    "https://www.cliffordchance.com/home.html#startcontent",
+    "https://www.cliffordchance.com/",
+    "https://www.cliffordchance.com/people_and_places.html",
+    "https://www.cliffordchance.com/people_and_places/places.html",
+    "https://www.cliffordchance.com/people_and_places/places/africa.html",
+    "https://www.cliffordchance.com/people_and_places/places/americas.html",
+    "https://www.cliffordchance.com/people_and_places/places/asia_pacific.html",
+    "https://www.cliffordchance.com/people_and_places/places/europe.html",
+    "https://www.cliffordchance.com/people_and_places/places/middle_east.html",
+    "https://www.cliffordchance.com/people_and_places/offices.html",
+    "https://www.cliffordchance.com/people_and_places/offices/abu_dhabi.html",
+    "https://www.cliffordchance.com/people_and_places/offices/amsterdam.html",
+    "https://www.cliffordchance.com/people_and_places/offices/barcelona.html",
+    "https://www.cliffordchance.com/people_and_places/offices/beijing.html",
+    "https://www.cliffordchance.com/people_and_places/offices/brussels.html",
+    "https://www.cliffordchance.com/people_and_places/offices/bucharest.html",
+    "https://www.cliffordchance.com/people_and_places/offices/casablanca.html",
+    "https://www.cliffordchance.com/people_and_places/offices/dubai.html",
+    "https://www.cliffordchance.com/people_and_places/offices/dusseldorf.html",
+    "https://www.cliffordchance.com/people_and_places/offices/frankfurt.html",
+    "https://www.cliffordchance.com/people_and_places/offices/hong_kong.html",
+    "https://www.cliffordchance.com/people_and_places/offices/houston.html",
+    "https://www.cliffordchance.com/people_and_places/offices/istanbul.html",
+    "https://www.cliffordchance.com/people_and_places/offices/london.html",
+    "https://www.cliffordchance.com/people_and_places/offices/luxembourg.html",
+    "https://www.cliffordchance.com/people_and_places/offices/madrid.html",
+    "https://www.cliffordchance.com/people_and_places/offices/milan.html",
+    "https://www.cliffordchance.com/people_and_places/offices/munich.html",
+    "https://www.cliffordchance.com/people_and_places/offices/newcastle.html",
+    "https://www.cliffordchance.com/people_and_places/offices/new_york.html",
+    "https://www.cliffordchance.com/people_and_places/offices/paris.html",
+    "https://www.cliffordchance.com/people_and_places/offices/perth.html",
+    "https://www.cliffordchance.com/people_and_places/offices/prague.html",
+    "https://www.cliffordchance.com/people_and_places/offices/riyadh.html",
+    "https://www.cliffordchance.com/people_and_places/offices/rome.html",
+    "https://www.cliffordchance.com/people_and_places/offices/sao_paulo.html",
+    "https://www.cliffordchance.com/people_and_places/offices/shanghai.html",
+    "https://www.cliffordchance.com/people_and_places/offices/singapore.html",
+    "https://www.cliffordchance.com/people_and_places/offices/sydney.html",
+    "https://www.cliffordchance.com/people_and_places/offices/tokyo.html",
+    "https://www.cliffordchance.com/people_and_places/offices/warsaw.html",
+    "https://www.cliffordchance.com/people_and_places/offices/washington.html",
+    "https://www.cliffordchance.com/expertise.html",
+    "https://www.cliffordchance.com/expertise/sectors.html",
+    "https://www.cliffordchance.com/expertise/sectors/banks.html",
+    "https://www.cliffordchance.com/expertise/sectors/consumer_goods_and_retail.html",
+    "https://www.cliffordchance.com/expertise/sectors/energy_and_resources.html",
+    "https://www.cliffordchance.com/expertise/sectors/entertainment-and-sports.html",
+    "https://www.cliffordchance.com/expertise/sectors/financial-services.html",
+    "https://www.cliffordchance.com/expertise/sectors/transport-and-logistics.html",
+    "https://www.cliffordchance.com/expertise/sectors/infrastructure.html",
+    "https://www.cliffordchance.com/expertise/sectors/insurance.html",
+    "https://www.cliffordchance.com/expertise/sectors/private_equity.html",
+    "https://www.cliffordchance.com/expertise/sectors/real_estate.html",
+    "https://www.cliffordchance.com/expertise/sectors/telecommunications_media_and_technology.html",
+    "https://www.cliffordchance.com/expertise/sectors/healthcare-and-life-sciences.html",
+    "https://www.cliffordchance.com/expertise/services.html",
+    "https://www.cliffordchance.com/expertise/services/antitrust.html",
+    "https://www.cliffordchance.com/expertise/services/capital-markets.html",
+    "https://www.cliffordchance.com/expertise/services/corporate.html",
+    "https://www.cliffordchance.com/expertise/services/data-centres.html",
+    "https://www.cliffordchance.com/expertise/services/energy-transition.html",
+    "https://www.cliffordchance.com/expertise/services/finance.html",
+    "https://www.cliffordchance.com/expertise/services/funds-and-asset-management.html",
+    "https://www.cliffordchance.com/expertise/services/intellectual-property.html",
+    "https://www.cliffordchance.com/expertise/services/litigation_dispute_resolution.html",
+    "https://www.cliffordchance.com/expertise/services/real-estate.html",
+    "https://www.cliffordchance.com/expertise/services/esg.html",
+    "https://www.cliffordchance.com/expertise/services/tax_pensions_employment_and_employee_benefits.html",
+    "https://www.cliffordchance.com/expertise/services/tech-group.html",
+    "https://www.cliffordchance.com/insights.html",
+    "https://www.cliffordchance.com/insights/resources.html",
+    "https://www.cliffordchance.com/insights/resources/apps.html",
+    "https://www.cliffordchance.com/insights/resources/blogs.html",
+    "https://www.cliffordchance.com/insights/resources/briefings.html",
+    "https://www.cliffordchance.com/insights/resources/events.html",
+    "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits.html",
+    "https://www.cliffordchance.com/insights/resources/podcast-library.html",
+    "https://www.cliffordchance.com/insights/resources/premium-services.html",
+    "https://www.cliffordchance.com/insights/blogs.html",
+    "https://www.cliffordchance.com/insights/blogs/antitrust-fdi-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/arbitration-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/construction-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/sustainability-esg-and-human-rights.html",
+    "https://www.cliffordchance.com/insights/blogs/group-litigation.html",
+    "https://www.cliffordchance.com/insights/blogs/healthcare-and-life-sciences-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/insurance-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/ip-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/regtalk-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/regulatory-investigations-financial-crime-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/responsible-business-insights.html",
+    "https://www.cliffordchance.com/insights/blogs/talking-tech.html",
+    "https://www.cliffordchance.com/insights/thought_leadership.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/trends.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/across-the-board.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/ai-and-tech.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/cop.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/seminars-training-and-events.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/geopolitical-risk-and-trade.html",
+    "https://www.cliffordchance.com/briefings.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/blog-articles.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/case-study.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-value-pathways.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/active-legal-2025.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-insights/podcast.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/apps.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/document-automation-ccdraft.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/litigation-and-dispute-resolutions-toolkit.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/innovation-digital-solutions/transaction-toolkit.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/continuous-improvement.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/data-science.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/delivery-centres.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-project-management.html",
+    "https://www.cliffordchance.com/innovation-hub/innovation/capabilities/legal-technology.html",
+    "https://www.cliffordchance.com/about_us.html",
+    "https://www.cliffordchance.com/about_us/media_centre.html",
+    "https://www.cliffordchance.com/about_us/media_centre/awards.html",
+    "https://www.cliffordchance.com/about_us/media_centre/news.html",
+    "https://www.cliffordchance.com/about_us/media_centre/global_media_contacts.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/disability.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/ethnic-diversity.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/faith.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/gender.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/lgbt.html",
+    "https://www.cliffordchance.com/about_us/inclusion-and-diversity/social-mobility.html",
+    "https://www.cliffordchance.com/about_us/responsible-business.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/professional-standards-ethics-risk.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/people-development-inclusion-wellbeing.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/community-and-pro-bono.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/environment.html",
+    "https://www.cliffordchance.com/about_us/responsible-business/reports-data-and-insights.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/delivering-value-to-clients.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-code.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/our-story.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/stakeholder-engagement.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/risk-and-governance.html",
+    "https://www.cliffordchance.com/about_us/who-we-are-and-how-we-work/policies.html",
+    "https://www.cliffordchance.com/careers.html",
+    "https://www.cliffordchance.com/careers/our-locations.html",
+    "https://www.cliffordchance.com/careers/our-locations/australia.html",
+    "https://www.cliffordchance.com/careers/our-locations/belgium.html",
+    "https://www.cliffordchance.com/careers/our-locations/brazil.html",
+    "https://www.cliffordchance.com/careers/our-locations/china.html",
+    "https://www.cliffordchance.com/careers/our-locations/czech-republic.html",
+    "https://www.cliffordchance.com/careers/our-locations/france.html",
+    "https://www.cliffordchance.com/careers/our-locations/germany.html",
+    "https://www.cliffordchance.com/careers/our-locations/hong-kong-sar.html",
+    "https://www.cliffordchance.com/careers/our-locations/italy.html",
+    "https://www.cliffordchance.com/careers/our-locations/japan.html",
+    "https://www.cliffordchance.com/careers/our-locations/london-graduates.html",
+    "https://www.cliffordchance.com/careers/our-locations/luxembourg.html",
+    "https://www.cliffordchance.com/careers/our-locations/morocco.html",
+    "https://www.cliffordchance.com/careers/our-locations/netherlands.html",
+    "https://www.cliffordchance.com/careers/our-locations/poland.html",
+    "https://www.cliffordchance.com/careers/our-locations/romania.html",
+    "https://www.cliffordchance.com/careers/our-locations/saudi-arabia.html",
+    "https://www.cliffordchance.com/careers/our-locations/singapore.html",
+    "https://www.cliffordchance.com/careers/our-locations/spain.html",
+    "https://www.cliffordchance.com/careers/our-locations/turkey.html",
+    "https://www.cliffordchance.com/careers/our-locations/uae.html",
+    "https://www.cliffordchance.com/careers/our-locations/uk.html",
+    "https://www.cliffordchance.com/careers/our-locations/usa.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance/how-we-support-you.html",
+    "https://www.cliffordchance.com/careers/working-at-clifford-chance/our-work.html",
+    "https://www.cliffordchance.com/client-portal.html",
+    "https://financialmarketstoolkit.cliffordchance.com/",
+    "https://www.cliffordchance.com/insights/resources/hubs-and-toolkits/talking-tech/en/home.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/perspectives-series.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/APAC-perspectives-series.html",
+    "https://www.cliffordchance.com/client-portal/events-and-webinars-library/on-demand.html",
+    "https://www.cliffordchance.com/client-portal/cbg.html",
+    "https://www.cliffordchance.com/client-portal/cbg/cbfg.html",
+    "https://www.cliffordchance.com/client-portal/cbg/debt-restructurings-guide.html",
+    "https://www.cliffordchance.com/client-portal/alerters.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-finance.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-energy.html",
+    "https://www.cliffordchance.com/client-portal/alerters/alerter-c-m.html",
+    "https://www.cliffordchance.com/home.html#",
+    "https://www.cliffordchance.com/expertise/services/corporate/m_and_a/an-overview-of-key-us-considerations-for-non-us-acquirors.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/the-eu-foreign-subsidies-regulation-taking-stock-and-looking-ahead.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/trends/2026/gpu-infrastructure-financing-and-contracting-for-ai-compute-capacity.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/the-forces-reshaping-the-global-healthcare-and-life-sciences-sec.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/trade-tensions-and-supply-chain-resilience-are-reshaping-fdi-scr.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/eu-pay-transparency-directive-and-equal-pay-where-are-we-now.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/overview-of-defence-related-deals-in-2026.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/managing-political-risk-in-a-volatile-world.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/global-class-actions-report.html",
+    "https://www.cliffordchance.com/insights/thought_leadership/what-s-on-the--antitrust-horizon-.html",
+    "https://twitter.com/intent/tweet?text=Clifford%20Chance&url=http%3A%2F%2Fwww.cliffordchance.com%2Fhome.html",
+    "http://www.linkedin.com/shareArticle?mini=true&url=http%3A%2F%2Fwww.cliffordchance.com%2Fhome.html",
+    "mailto:%20?subject=Clifford%20Chance&body=http%3A%2F%2Fwww.cliffordchance.com%2Fhome.html",
+    "https://www.cliffordchance.com/client-portal/help.html",
+    "https://www.cliffordchance.com/client-portal/forms/preference-form.html",
+    "https://www.cliffordchance.com/client-portal.html?bookmarks=true",
+    "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-successfully-represents-openai-in-landmark-upc-patent-litigation-concerning-ai-generated-content.html",
+    "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-blackrock-in-collaboration-with-influence-media-partners-on-closing-of-us600-million-acquisition-of-anthem-entertainment-assets.html",
+    "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-adaspace-technology-on-its-hong-kong-ipo-and-listing.html",
+    "https://www.cliffordchance.com/news/news/2026/11/clifford-chance-advises-cinven-on-the-sale-of-restaurant-brands-europe.html",
+    "https://www.cliffordchance.com/sitemap.html",
+    "https://www.cliffordchance.com/Legal_statements/accessibility.html",
+    "https://www.cliffordchance.com/alumni_network.html",
+    "https://www.cliffordchance.com/Legal_statements/attorney-advertising.html",
+    "https://www.cliffordchance.com/Legal_statements/complaints.html",
+    "https://www.cliffordchance.com/contact.html",
+    "https://www.cliffordchance.com/Legal_statements/illegal_use_of_our_name.html",
+    "https://www.cliffordchance.com/Legal_statements.html",
+    "https://www.cliffordchance.com/Legal_statements/modern-slavery-act.html",
+    "https://www.cliffordchance.com/Legal_statements/privacy_statement.html",
+    "https://www.cliffordchance.com/Legal_statements/subscribe.html",
+    "https://www.linkedin.com/company/clifford-chance-llp",
+    "https://twitter.com/Clifford_Chance",
+    "https://www.instagram.com/cliffordchanceglobal/?hl=en",
+    "https://www.youtube.com/@cliffordchanceglobal",
+    "https://www.cliffordchance.com/people_and_places/places/asia_pacific/china/hong-kong-sar/wechat.html",
+    "https://www.facebook.com/CliffordChanceGrads",
+    "https://www.cliffordchance.com/Legal_statements/cookie_details.html",
+    "https://cookiepedia.co.uk/giving-consent-to-cookies",
+    "https://www.onetrust.com/products/cookie-consent/"
+  ],
+  "media": {
+    "imgs": [
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+        "alt": "Clifford Chance",
+        "w": 2846,
+        "h": 345
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+        "alt": "Clifford Chance",
+        "w": 2846,
+        "h": 345
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/m-and-a-trends-2026-homepage.jpg",
+        "alt": "",
+        "w": 2520,
+        "h": 840
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/New-TL-imagery/thought-leadeshi-web-banner-opt-2-2520x840_indigo.jpeg",
+        "alt": "",
+        "w": 2520,
+        "h": 840
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Tech/AI/tl-gpu-infrastructure-2520x840.jpeg",
+        "alt": "",
+        "w": 2520,
+        "h": 840
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Healthcare/healthcare_2520%20x%20840.jpg",
+        "alt": "",
+        "w": 2520,
+        "h": 840
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/reskin/home/perspectives_homepage_banner_2520x840px.jpg",
+        "alt": "",
+        "w": 2520,
+        "h": 840
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc/images/carousel_left.png",
+        "alt": "Move carousel left",
+        "w": 76,
+        "h": 76
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc/images/carousel_right.png",
+        "alt": "Move carousel right",
+        "w": 76,
+        "h": 76
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc/images/arrow_up.png",
+        "alt": "",
+        "w": 74,
+        "h": 30
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Tech/trade-tensions-and-supply-chain-resilience-_534%20x%20282_07.jpg",
+        "alt": "",
+        "w": 534,
+        "h": 282
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/New-TL-imagery/eu-pay-transparencies-534x282.jpg",
+        "alt": "",
+        "w": 534,
+        "h": 282
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/Defence/the-nato-summitin-ankara-534x282.jpeg",
+        "alt": "",
+        "w": 534,
+        "h": 282
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/mitigating-risk-534x282.jpg",
+        "alt": "",
+        "w": 801,
+        "h": 423
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/social-media-images/2026/03/thought-leadership-insights.jpg",
+        "alt": "",
+        "w": 1063,
+        "h": 600
+      },
+      {
+        "src": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/ESG/antitrust_534%20x%20282.jpg",
+        "alt": "",
+        "w": 534,
+        "h": 282
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc2014/images/Logo-X_Corp.png",
+        "alt": "Share on Twitter",
+        "w": 80,
+        "h": 82
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc2014/images/hublinkedin.png",
+        "alt": "Share on LinkedIn",
+        "w": 80,
+        "h": 80
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc2014/images/hubemail.png",
+        "alt": "Share via email",
+        "w": 80,
+        "h": 80
+      },
+      {
+        "src": "https://www.cliffordchance.com/etc/designs/cc2014/images/hubbacktotop.png",
+        "alt": "Back to top",
+        "w": 80,
+        "h": 80
+      },
+      {
+        "src": "https://cdn-ukwest.onetrust.com/logos/4f793ec8-604d-42d1-b4f6-fda25bf263e9/57e12483-9b21-4b25-b766-863cf2d59ba5/1c0919b2-0def-4aee-86a1-2f6e9d405a80/cc-logo-black.png",
+        "alt": "Clifford Chance",
+        "w": 882,
+        "h": 358
+      },
+      {
+        "src": "https://cdn-ukwest.onetrust.com/logos/static/powered_by_logo.svg",
+        "alt": "Powered by Onetrust",
+        "w": 568,
+        "h": 53
+      }
+    ],
+    "allImgCount": 22,
+    "cssBackgrounds": [
+      "https://www.cliffordchance.com/etc/designs/cc/images/white_bg.jpg"
+    ],
+    "modals": [
+      "Privacy Preference CenterWhen you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Because we respect your right to privacy, you can choose not to allow some types of cookies. Click on the different category headings to find out more and change our default settings. However, blocking some types of cookies may impact your experience of the site and the services we are able to offer. More informationAllow All Manage Consent PreferencesStrictly Necessary CookiesAlways ActiveThese cookies are necessary for the website to function and cannot be switched off in our systems. They are usually only set in response to actions made by you which amount to a request for services, such as setting your privacy preferences, logging in or filling in forms. You can set your browser to block or alert you about these cookies, but some parts of the site will not then work. These cookies do not store any personally identifiable information.Cookies Details‎Functional Cookies Functional Cookies These cookies enable the website to provide enhanced functionality and personalisation. They may be set by us or by third party providers whose services we have added to our pages. If you do not allow these cookies then some or all of these services may not function properly.Cookies Details‎Performance Cookies Performance Cookies These cookies allow us to count visits and traffic sources so we can measure and improve the performance of our site. They help us to know which pages are the most and least popular and see how visitors move around the site. All information these cookies collect is aggregated and therefore anonymous. If you do not allow these cookies we will not know when you have visited our site, and will not be able to monitor its performance.Cookies Details‎Targeting Cookies Targeting Cookies These cookies may be set through our site by our advertising partners. They may be used by those companies to build a profile of your interests and show you relevant adverts on other sites. They do not store directly personal information, but are based on uniquely identifying your browser and internet device. If you do not allow these cookies, you will experience less targeted advertising.Cookies Details‎Back ButtonPerformance Cookies Search IconFilter IconClear checkbox label labelApply CancelConsent Leg.Interest Switch Label label Switch Label label Switch Label labelView CookiesNamecookie name Confirm My Choices"
+    ],
+    "videos": [],
+    "iframes": []
+  },
+  "customProps": {
+    "--fontSizes-h1": "2.75rem",
+    "--fontSizes-h2": "2rem",
+    "--fontSizes-h3": "1.5rem",
+    "--fontSizes-h4": "1rem",
+    "--fontSizes-h5": "0.8125rem",
+    "--fontSizes-b1": "1rem",
+    "--fontSizes-b2": "0.8125rem",
+    "--fontSizes-label": "0.8125rem",
+    "--fontSizes-paragraph1": "1rem",
+    "--fontSizes-paragraph2": "0.8125rem",
+    "--fontFamilies-light": "'CliffordChanceVariableVF'",
+    "--fontFamilies-italic": "'CliffordChanceVariableVFItalic'",
+    "--fontWeights-normal": "400",
+    "--fontWeights-light": "500",
+    "--fontWeights-regular": "700",
+    "--lineHeights-l": "1.50",
+    "--lineHeights-m": "1.30",
+    "--lineHeights-s": "1.20",
+    "--borderWidths-hairline": "1px",
+    "--colors-black": "rgba(4, 1, 0, 1)",
+    "--colors-white": "rgba(255, 255, 255, 1)",
+    "--colors-grey1": "rgba(4, 1, 0, 0.7)",
+    "--colors-gray2": "#666666",
+    "--colors-gray3": "rgba(4, 1, 0, 0.1)",
+    "--colors-gray4": "rgba(4, 1, 0, 0.05)",
+    "--colors-blushPink": "rgba(250, 238, 240, 1)",
+    "--colors-advantageBlue1": "rgba(68, 83, 244, 1)",
+    "--colors-advantageBlue2": "rgba(91, 104, 245, 1)",
+    "--colors-advantageBlue-standard": "rgba(64, 83, 252, 1)",
+    "--colors-charredUmber": "rgba(49, 42, 34, 1)",
+    "--colors-racingGreen": "rgba(40, 56, 50, 1)",
+    "--colors-paleMint": "rgba(234, 247, 233, 1)",
+    "--colors-orange1": "rgba(249, 112, 18, 1)",
+    "--colors-red1": "rgba(217, 19, 8, 1)",
+    "--colors-green1": "rgba(0, 134, 83, 1)",
+    "--colors-orange2": "rgba(252, 126, 33, 1)",
+    "--colors-red2": "rgba(252, 52, 36, 1)",
+    "--colors-green2": "rgba(0, 194, 109, 1)",
+    "--colors-frostedBlue": "rgba(230, 238, 255, 1)",
+    "--colors-twilightBlue": "rgba(56, 44, 81, 1)",
+    "--spacing-frame18": "52.50000762939453rem",
+    "--letterSpacings-regular": "0em",
+    "--color": "#934D98"
+  },
+  "_signals": {
+    "filteredInterstitials": 0,
+    "distinctHeadings": 17,
+    "mainTextLen": 3094,
+    "realImageCount": 22,
+    "trackingOnlyMedia": false,
+    "spaShellSuspect": false,
+    "screenshotMode": "fullPage",
+    "pageSize": {
+      "w": 1440,
+      "h": 3553
+    }
+  },
+  "dynamic": {
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "www.cliffordchance.com",
+        "path": "/cc/ipidentifier",
+        "query": [
+          "cb"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "status": 200,
+        "bytes": 41,
+        "hits": 3,
+        "example": "https://www.cliffordchance.com/cc/ipidentifier",
+        "sameSite": true
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c252.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/x-javascript",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283ea/en.json",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 3007,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "status": 204,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "status": 200,
+        "bytes": null,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "sameSite": false
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "status": 200,
+        "bytes": 12523,
+        "hits": 1,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "sameSite": false
+      },
+      {
+        "method": "POST",
+        "host": "www.google-analytics.com",
+        "path": "/g/collect",
+        "query": [
+          "_eu",
+          "_p",
+          "_s",
+          "cid",
+          "dl",
+          "dma",
+          "dt",
+          "en",
+          "frm",
+          "gcd",
+          "gtm",
+          "npa",
+          "pscdl",
+          "rcb",
+          "sct",
+          "seg",
+          "sid",
+          "sr",
+          "tag_exp",
+          "tfd",
+          "tid",
+          "uaa",
+          "uab",
+          "uafvl",
+          "uam",
+          "uamb",
+          "uap",
+          "uapv",
+          "uaw",
+          "ul",
+          "v"
+        ],
+        "resourceType": "fetch",
+        "contentType": "text/plain",
+        "status": 204,
+        "bytes": null,
+        "hits": 2,
+        "example": "https://www.google-analytics.com/g/collect",
+        "sameSite": false
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "count": 5
+      },
+      {
+        "host": "cdn-ukwest.onetrust.com",
+        "count": 3
+      },
+      {
+        "host": "www.googletagmanager.com",
+        "count": 2
+      },
+      {
+        "host": "rum.hlx.page",
+        "count": 1
+      },
+      {
+        "host": "global.oktacdn.com",
+        "count": 1
+      },
+      {
+        "host": "siteimproveanalytics.com",
+        "count": 1
+      },
+      {
+        "host": "snap.licdn.com",
+        "count": 1
+      }
+    ],
+    "truncated": false,
+    "inlineData": [],
+    "globalState": [
+      "dataLayer"
+    ],
+    "frameworkHints": [
+      "aem-sites"
+    ],
+    "forms": [
+      {
+        "action": "https://www.cliffordchance.com/home.html",
+        "hasAction": true,
+        "method": "post",
+        "sameOrigin": true,
+        "fieldCount": 3,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "search": false
+      }
+    ],
+    "ariaLiveRegions": 1,
+    "triggers": [
+      {
+        "marker": "aria-haspopup",
+        "href": null
+      }
+    ],
+    "mediaIds": [],
+    "summary": {
+      "sameSiteEndpoints": 1,
+      "thirdPartyEndpoints": 7,
+      "thirdPartyScriptHosts": 7,
+      "inlineDataBlobs": 0,
+      "forms": 1,
+      "searchForms": 0,
+      "hydrated": true
+    }
+  },
+  "screenshot": "assets/screenshots/home-html.png",
+  "renderedHtml": "pages/home-html.html"
+}

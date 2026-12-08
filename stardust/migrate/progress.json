@@ -1,0 +1,308 @@
+{
+  "units": {
+    "plan": {
+      "status": "done",
+      "kind": "plan",
+      "templates": [
+        "landing",
+        "listing",
+        "profile"
+      ],
+      "pages": 100,
+      "startedAt": "2026-12-07T13:53:48.265Z",
+      "endedAt": "2026-12-07T13:53:48.266Z",
+      "verdict": "Path A (approved) 3: home-html, people-and-places-people-lawyers-html, people-and-places-people-lawyers-ae-nader-koudsi-html; Path A′ (sibling) 97: 44 listing, 53 profile; Path B 0; renders run inside C-deliver after each archetype unit"
+    },
+    "listing-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-partners-html",
+        "people-and-places-people-lawyers-ae-html",
+        "people-and-places-people-lawyers-au-html",
+        "people-and-places-people-lawyers-be-html",
+        "people-and-places-people-lawyers-br-html",
+        "people-and-places-people-lawyers-cn-html",
+        "people-and-places-people-lawyers-cz-html",
+        "people-and-places-people-lawyers-de-html"
+      ],
+      "startedAt": "2026-12-07T15:23:23.287Z",
+      "endedAt": "2026-12-07T15:23:23.338Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-es-html",
+        "people-and-places-people-lawyers-fr-html",
+        "people-and-places-people-lawyers-gb-html",
+        "people-and-places-people-lawyers-it-html",
+        "people-and-places-people-lawyers-jp-html",
+        "people-and-places-people-lawyers-lu-html",
+        "people-and-places-people-lawyers-ma-html",
+        "people-and-places-people-lawyers-nl-html"
+      ],
+      "startedAt": "2026-12-07T15:23:37.086Z",
+      "endedAt": "2026-12-07T15:23:38.295Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-pl-html",
+        "people-and-places-people-lawyers-ro-html",
+        "people-and-places-people-lawyers-ru-html",
+        "people-and-places-people-lawyers-sa-html",
+        "people-and-places-people-lawyers-sg-html",
+        "people-and-places-people-lawyers-tr-html",
+        "people-and-places-people-lawyers-us-html",
+        "people-and-places-people-partners-ae-html"
+      ],
+      "startedAt": "2026-12-07T15:23:45.172Z",
+      "endedAt": "2026-12-07T15:23:46.494Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing-4": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-partners-au-html",
+        "people-and-places-people-partners-be-html",
+        "people-and-places-people-partners-br-html",
+        "people-and-places-people-partners-cn-html",
+        "people-and-places-people-partners-cz-html",
+        "people-and-places-people-partners-de-html",
+        "people-and-places-people-partners-es-html",
+        "people-and-places-people-partners-fr-html"
+      ],
+      "startedAt": "2026-12-07T15:23:51.422Z",
+      "endedAt": "2026-12-07T15:23:52.634Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing-5": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-partners-gb-html",
+        "people-and-places-people-partners-it-html",
+        "people-and-places-people-partners-jp-html",
+        "people-and-places-people-partners-lu-html",
+        "people-and-places-people-partners-ma-html",
+        "people-and-places-people-partners-nl-html",
+        "people-and-places-people-partners-pl-html",
+        "people-and-places-people-partners-ro-html"
+      ],
+      "startedAt": "2026-12-07T15:23:57.408Z",
+      "endedAt": "2026-12-07T15:23:58.660Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "listing-6": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "listing"
+      ],
+      "archetype": "people-and-places-people-lawyers-html",
+      "pages": 4,
+      "slugs": [
+        "people-and-places-people-partners-ru-html",
+        "people-and-places-people-partners-sg-html",
+        "people-and-places-people-partners-tr-html",
+        "people-and-places-people-partners-us-html"
+      ],
+      "startedAt": "2026-12-07T15:24:03.326Z",
+      "endedAt": "2026-12-07T15:24:04.167Z",
+      "verdict": "rendered 4, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-1": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+        "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+        "people-and-places-people-lawyers-ae-emma-milne-html",
+        "people-and-places-people-lawyers-ae-gareth-dray-html",
+        "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+        "people-and-places-people-lawyers-ae-james-dadford-html",
+        "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+        "people-and-places-people-lawyers-ae-oonagh-mccullagh-html"
+      ],
+      "startedAt": "2026-12-07T15:26:04.670Z",
+      "endedAt": "2026-12-07T15:26:05.941Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-2": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-paul-langley-html",
+        "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+        "people-and-places-people-lawyers-ae-rachael-petersen-html",
+        "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+        "people-and-places-people-lawyers-ae-suzanne-dand-html",
+        "people-and-places-people-lawyers-ae-vany-attarian-html",
+        "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+        "people-and-places-people-lawyers-ae-nicholas-chan-html"
+      ],
+      "startedAt": "2026-12-07T15:26:12.708Z",
+      "endedAt": "2026-12-07T15:26:13.924Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-3": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+        "people-and-places-people-lawyers-ae-kimberly-ng-html",
+        "people-and-places-people-lawyers-ae-tosin-murana-html",
+        "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+        "people-and-places-people-lawyers-ae-adrian-low-html",
+        "people-and-places-people-lawyers-ae-tom-lloyd-html",
+        "people-and-places-people-lawyers-ae-sher-khan-html",
+        "people-and-places-people-lawyers-ae-greg-jehle-html"
+      ],
+      "startedAt": "2026-12-07T15:26:17.512Z",
+      "endedAt": "2026-12-07T15:26:18.811Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-4": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-callum-gribbin-html",
+        "people-and-places-people-lawyers-ae-inaamul-laher-html",
+        "people-and-places-people-lawyers-ae-stephen-chance-html",
+        "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+        "people-and-places-people-lawyers-ae-jonathan-roux-html",
+        "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+        "people-and-places-people-lawyers-ae-josh-morrison-html",
+        "people-and-places-people-lawyers-ae-aishah-bashir-html"
+      ],
+      "startedAt": "2026-12-07T15:26:25.816Z",
+      "endedAt": "2026-12-07T15:26:27.048Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-5": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+        "people-and-places-people-lawyers-ae-sami-rahim-html",
+        "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+        "people-and-places-people-lawyers-ae-sophie-larsen-html",
+        "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+        "people-and-places-people-lawyers-ae-nicole-buncher-html",
+        "people-and-places-people-lawyers-ae-marya-manna-html",
+        "people-and-places-people-lawyers-ae-saby-mahmud-html"
+      ],
+      "startedAt": "2026-12-07T15:26:30.815Z",
+      "endedAt": "2026-12-07T15:26:32.241Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-6": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 8,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-marius-fritz-html",
+        "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+        "people-and-places-people-lawyers-ae-belinda-brady-html",
+        "people-and-places-people-lawyers-ae-terrence-moloney-html",
+        "people-and-places-people-lawyers-ae-serena-chang-html",
+        "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+        "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+        "people-and-places-people-lawyers-ae-pearl-mahaga-html"
+      ],
+      "startedAt": "2026-12-07T15:26:35.960Z",
+      "endedAt": "2026-12-07T15:26:37.149Z",
+      "verdict": "rendered 8, unchanged 0, refused 0, passthrough 0"
+    },
+    "profile-7": {
+      "status": "done",
+      "kind": "render",
+      "templates": [
+        "profile"
+      ],
+      "archetype": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "pages": 5,
+      "slugs": [
+        "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+        "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+        "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+        "people-and-places-people-lawyers-ae-daniel-corban-html",
+        "people-and-places-people-lawyers-ae-matthew-judkins-html"
+      ],
+      "startedAt": "2026-12-07T15:26:40.881Z",
+      "endedAt": "2026-12-07T15:26:41.928Z",
+      "verdict": "rendered 5, unchanged 0, refused 0, passthrough 0"
+    },
+    "assets": {
+      "status": "pending",
+      "kind": "assets",
+      "templates": [],
+      "pages": 0
+    },
+    "report": {
+      "status": "pending",
+      "kind": "report",
+      "templates": [],
+      "pages": 100
+    }
+  }
+}

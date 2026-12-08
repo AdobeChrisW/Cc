@@ -1,0 +1,54 @@
+{
+ "writtenBy": "gate-all.mjs",
+ "at": "2026-12-07T12:54:26.730Z",
+ "clip": {
+  "counts": {
+   "textClipped": 0,
+   "textHidden": 0,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 1,
+   "scrollHidden": 0,
+   "horizontal": 7,
+   "offPage": 16,
+   "textNodes": 70,
+   "controls": 43,
+   "total": 0
+  },
+  "groups": [
+   {
+    "kind": "CONTROL X-CUT",
+    "advisory": true,
+    "n": 6,
+    "clipper": "div.tl-card__text",
+    "path": "div.tl__group > article.tl-card > div.tl-card__text > a.btn-pill",
+    "text": "find out more",
+    "cutMin": 8,
+    "cutMax": 8
+   },
+   {
+    "kind": "TEXT COLLAPSED",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show__search",
+    "path": "div.page_container > div.site-header__bar > nav.nav-show > a.nav-show__search",
+    "text": "show search bar",
+    "cutMin": null,
+    "cutMax": null
+   },
+   {
+    "kind": "TEXT X-HIDDEN",
+    "advisory": true,
+    "n": 1,
+    "clipper": "a.nav-show__menu",
+    "path": "div.page_container > div.site-header__bar > nav.nav-show > a.nav-show__menu",
+    "text": "show nav bar",
+    "cutMin": 93,
+    "cutMax": 93
+   }
+  ],
+  "source": "clip-probe",
+  "tier": "chrome"
+ }
+}

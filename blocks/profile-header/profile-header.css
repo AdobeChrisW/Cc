@@ -1,0 +1,139 @@
+/* profile-header — lifted from the gated profile prototype (.profile-hero, live
+   header#header_marquee: 340px desktop / 400px mobile) */
+.profile-header {
+  position: relative;
+  display: block;
+}
+
+.profile-header .profile-header-inner {
+  position: relative;
+  width: 100%;
+  max-width: var(--shell);
+  height: 400px;
+  margin: 0 auto;
+  background-color: #000;
+  overflow: visible;
+}
+
+.profile-header .profile-header-media {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.profile-header .profile-header-bg {
+  position: absolute;
+  inset: 0;
+}
+
+.profile-header .profile-header-bg :is(picture, p) {
+  display: block;
+  height: 100%;
+}
+
+.profile-header .profile-header-bg img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+}
+
+.profile-header .profile-header-photo {
+  position: absolute;
+  left: 0;
+  top: 100px;
+  width: 100%;
+  height: auto;
+}
+
+.profile-header .profile-header-photo :is(picture, p) {
+  display: block;
+}
+
+.profile-header .profile-header-photo img {
+  display: block;
+  width: 100%;
+  max-width: none;
+  height: auto;
+}
+
+.profile-header .profile-header-title {
+  position: absolute;
+  z-index: 2;
+  left: 20px;
+  top: 0;
+  width: 90%;
+  height: 105px;
+  padding-top: 25px;
+}
+
+.profile-header .profile-header-title :is(h1, h2, h3, h4, p) {
+  display: block;
+  position: relative;
+  z-index: 2;
+  color: #000;
+  font-weight: var(--fw-normal);
+}
+
+.profile-header .profile-header-name :is(h1, h2, h3, p) {
+  margin-bottom: 8px;
+  font-size: 30px;
+  line-height: 32px;
+}
+
+.profile-header .profile-header-role :is(h2, h3, h4, p) {
+  max-width: 700px;
+  font-size: 16px;
+  line-height: 20px;
+}
+
+@media (width >= 353px) {
+  .profile-header .profile-header-name :is(h1, h2, h3, p) {
+    line-height: 28px;
+  }
+}
+
+@media (width >= 406px) {
+  .profile-header .profile-header-name :is(h1, h2, h3, p) {
+    line-height: 32px;
+  }
+}
+
+@media (width >= 961px) {
+  .profile-header .profile-header-name :is(h1, h2, h3, p) {
+    font-size: var(--fs-h1);
+    line-height: var(--lh-s);
+  }
+
+  .profile-header .profile-header-role :is(h2, h3, h4, p) {
+    font-size: var(--fs-h3);
+    line-height: var(--lh-m);
+  }
+}
+
+@media (width >= 1001px) {
+  .profile-header .profile-header-inner {
+    height: 340px;
+  }
+
+  .profile-header .profile-header-photo {
+    left: 696px;
+    top: 0;
+    width: 504px;
+    height: 420px;
+  }
+
+  .profile-header .profile-header-photo :is(picture, p) {
+    height: 100%;
+  }
+
+  .profile-header .profile-header-photo img {
+    height: 100%;
+  }
+
+  .profile-header .profile-header-title {
+    left: 72px;
+    top: 39px;
+    width: calc(100% - 590px);
+  }
+}

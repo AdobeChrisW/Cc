@@ -1,0 +1,3214 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:46:03.093Z",
+  "width": 360,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gibbs-johnson.html",
+  "at": "2026-12-07T18:46:03.021Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4759,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 0,
+    "y": 1,
+    "w": 360,
+    "h": 94,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container.div_img_profile_bg > img#img_profile",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "gibbs johnson",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2.utils_black",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 35,
+    "level": 2,
+    "text": "gibbs johnson"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h3.utils_black",
+    "x": 20,
+    "y": 164,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "consultant"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > h3",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 576,
+    "level": 3,
+    "text": "gibbs johnson is an energy, natural resources and infrastructure specialist who provides consulting services to clifford"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 1171,
+    "w": 320,
+    "h": 144,
+    "text": "Gibbs has worked on behalf of project sponsors, governments and lenders, and his"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol1 > section.section_language_tab.section_language_tab_base > p",
+    "x": 20,
+    "y": 1339,
+    "w": 320,
+    "h": 48,
+    "text": "Gibbs is the Africa Practice Leader for Oil & Gas."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li.activeTab > a.section_relevantexperince",
+    "x": 20,
+    "y": 1451,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_article_greytabs_generic > li > a.section_publicationsandinsights",
+    "x": 172,
+    "y": 1451,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1558,
+    "w": 320,
+    "h": 72,
+    "text": "Represented EDM in relation to the 450 MW CCGT Temane IPP Project being develope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1654,
+    "w": 320,
+    "h": 96,
+    "text": "Representing Sociedade Nacional de Transporte de Energia, S.A. in relation to th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1774,
+    "w": 320,
+    "h": 144,
+    "text": "Representing the Gulf Cooperation Council Interconnection Authority in relation "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_language_tab.section_language_tab_base > ul > li",
+    "x": 20,
+    "y": 1942,
+    "w": 320,
+    "h": 96,
+    "text": "Advised Sponsors in relation to the development and financing of solar PV projec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_relevantexperince.section_profile_tab > div > h3#h3_headernews",
+    "x": 20,
+    "y": 2083,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2208,
+    "w": 320,
+    "h": 396,
+    "text": "clifford chance a conseillé le gouvernement de la république de namibie sur un a",
+    "href": "/news/news/2023/05/clifford-chance-a-conseille-le-gouvernement-de-la-republique-de-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2208,
+    "w": 320,
+    "h": 300,
+    "level": 5,
+    "text": "clifford chance a conseillé le gouvernement de la république de namibie sur un accord pionnier de 10 milliards us$ pour "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 2631,
+    "w": 72,
+    "h": 20,
+    "text": "31 May 2023"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > a",
+    "x": 20,
+    "y": 2698,
+    "w": 320,
+    "h": 360,
+    "text": "clifford chance advises the government of the republic of namibia on pioneering ",
+    "href": "/news/news/2023/05/clifford-chance-advises-the-government-of-the-republic-of-namibi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "li > a > h5",
+    "x": 20,
+    "y": 2698,
+    "w": 320,
+    "h": 264,
+    "level": 5,
+    "text": "clifford chance advises the government of the republic of namibia on pioneering us$10bn agreement to develop sub-saharan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.ul_searchlist > li > time",
+    "x": 20,
+    "y": 3085,
+    "w": 72,
+    "h": 20,
+    "text": "31 May 2023"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > section.section_language_tab.section_language_tab_base > h2",
+    "x": 40,
+    "y": 3154,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 3203,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li",
+    "x": 40,
+    "y": 3237,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032685"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 74,
+    "y": 3274,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "gibbs.johnson@cliffordchance.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section.section_contactandpersonal > ul > li.section_language_tab.section_language_tab_base",
+    "x": 40,
+    "y": 3308,
+    "w": 282,
+    "h": 20,
+    "text": "Speaks English and French"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_careersandqualifications.section_language_tab > h1",
+    "x": 40,
+    "y": 3384,
+    "w": 282,
+    "h": 21,
+    "level": 1,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3436,
+    "w": 278,
+    "h": 44,
+    "text": "Harvard Law School (JD) 1998"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3480,
+    "w": 278,
+    "h": 44,
+    "text": "Joined Clifford Chance New York 1998"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3523,
+    "w": 278,
+    "h": 44,
+    "text": "Admitted to the NY Bar 1999"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3567,
+    "w": 278,
+    "h": 44,
+    "text": "Clifford Chance Washington DC 1999"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3610,
+    "w": 278,
+    "h": 44,
+    "text": "Clifford Chance Paris 2002"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3654,
+    "w": 278,
+    "h": 63,
+    "text": "General Counsel, CIC Energy Corp, Johannesburg, South Africa 2007"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3717,
+    "w": 278,
+    "h": 44,
+    "text": "Independent Consultant 2012"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 44,
+    "y": 3760,
+    "w": 278,
+    "h": 20,
+    "text": "Consultant, Clifford Chance 2019"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.parsyscol2.div_profile_template > section.section_professionalbodies.section_language_tab > h1",
+    "x": 40,
+    "y": 3844,
+    "w": 282,
+    "h": 21,
+    "level": 1,
+    "text": "professional bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "section > ul > li",
+    "x": 40,
+    "y": 3897,
+    "w": 282,
+    "h": 36,
+    "text": "NY Bar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 24,
+    "y": -180,
+    "w": 309,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 24,
+    "y": -108,
+    "w": 309,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 87,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people/lawyers/ae/gibbs-johnson.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 24,
+    "y": 4077,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 24,
+    "y": 4118,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 24,
+    "y": 4159,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 24,
+    "y": 4200,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 24,
+    "y": 4241,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 24,
+    "y": 4282,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 24,
+    "y": 4347,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 24,
+    "y": 4388,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 24,
+    "y": 4429,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 24,
+    "y": 4470,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 24,
+    "y": 4511,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 24,
+    "y": 4576,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 1,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 55,
+    "controls": 26,
+    "total": 2
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_search.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_search.a_show",
+     "text": "show search bar",
+     "cutMin": 18,
+     "cutMax": 18
+    },
+    {
+     "kind": "TEXT CLIPPED",
+     "advisory": false,
+     "n": 1,
+     "clipper": "a.a_show_nav.a_show",
+     "path": "div.page_container > div#div_fixed_header > nav.nav_show > a.a_show_nav.a_show",
+     "text": "show nav bar",
+     "cutMin": 17,
+     "cutMax": 17
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/ae/gibbs-johnson",
+  "at": "2026-12-07T18:46:01.821Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 4778,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 20,
+    "y": 51,
+    "w": 260,
+    "h": 20,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 20,
+    "y": 51,
+    "w": 169,
+    "h": 20,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-search",
+    "x": 268,
+    "y": 41,
+    "w": 20,
+    "h": 32,
+    "text": "show search bar",
+    "href": "/people-and-places/people/lawyers/ae/gibbs-johnson"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > nav.nav-show > a.nav-show-menu",
+    "x": 316,
+    "y": 54,
+    "w": 20,
+    "h": 19,
+    "text": "show nav bar",
+    "href": "/people-and-places/people/lawyers/ae/gibbs-johnson"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-bg > picture > img",
+    "x": 0,
+    "y": 96,
+    "w": 360,
+    "h": 400,
+    "text": "",
+    "file": "media_1fd019bc9d12b60d9a38f7f48ef9fd6625"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-photo > picture > img",
+    "x": 0,
+    "y": 196,
+    "w": 360,
+    "h": 300,
+    "text": "gibbs johnson",
+    "file": "media_198111eab1c213ecbc041efb187c1a8ba1"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-name > h1#gibbs-johnson",
+    "x": 20,
+    "y": 121,
+    "w": 324,
+    "h": 28,
+    "level": 1,
+    "text": "gibbs johnson"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-header-title > div.profile-header-role > h3#consultant",
+    "x": 20,
+    "y": 157,
+    "w": 324,
+    "h": 20,
+    "level": 3,
+    "text": "consultant"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > h3#gibbs-johnson-is-an-energy-natural-resources-and-infrastructure-specialist-who-provides-consulting-services-to-clifford-chance-gibbs-has-a-particular-focus-on-southern-africa-where-he-has-been-actively-engaged-in-numerous-transactions-for-the-last-15-years",
+    "x": 20,
+    "y": 531,
+    "w": 320,
+    "h": 576,
+    "level": 3,
+    "text": "gibbs johnson is an energy, natural resources and infrastructure specialist who provides consulting services to clifford"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1171,
+    "w": 320,
+    "h": 144,
+    "text": "Gibbs has worked on behalf of project sponsors, governments and lenders, and his"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.section.news-cards-container > div.default-content-wrapper > p",
+    "x": 20,
+    "y": 1339,
+    "w": 320,
+    "h": 48,
+    "text": "Gibbs is the Africa Practice Leader for Oil & Gas."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.active-tab > p > a",
+    "x": 20,
+    "y": 1451,
+    "w": 120,
+    "h": 48,
+    "text": "relevant experience",
+    "href": "/people-and-places/people/lawyers/ae/gibbs-johnson"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > p > a",
+    "x": 172,
+    "y": 1451,
+    "w": 120,
+    "h": 48,
+    "text": "publications & insights",
+    "href": "/people-and-places/people/lawyers/ae/gibbs-johnson"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1558,
+    "w": 320,
+    "h": 72,
+    "text": "Represented EDM in relation to the 450 MW CCGT Temane IPP Project being develope"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1654,
+    "w": 320,
+    "h": 96,
+    "text": "Representing Sociedade Nacional de Transporte de Energia, S.A. in relation to th"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1774,
+    "w": 320,
+    "h": 144,
+    "text": "Representing the Gulf Cooperation Council Interconnection Authority in relation "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.profile-panel-richtext > ul > li",
+    "x": 20,
+    "y": 1942,
+    "w": 320,
+    "h": 96,
+    "text": "Advised Sponsors in relation to the development and financing of solar PV projec"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#panel-relevant-experience > div.profile-panel-heading > h3#news-and-client-work",
+    "x": 20,
+    "y": 2083,
+    "w": 320,
+    "h": 77,
+    "level": 3,
+    "text": "news and client work"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2208,
+    "w": 320,
+    "h": 396,
+    "text": "clifford chance a conseillé le gouvernement de la république de namibie sur un a",
+    "href": "/news/news/2023/05/clifford-chance-a-conseille-le-gouvernement-de-la-republique-de-.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-a-conseillé-le-gouvernement-de-la-république-de-namibie-sur-un-accord-pionnier-de-10-milliards-us-pour-développer-le-plus-grand-projet-dhydrogène-vert-dafrique-subsaharienne",
+    "x": 20,
+    "y": 2208,
+    "w": 320,
+    "h": 300,
+    "level": 5,
+    "text": "clifford chance a conseillé le gouvernement de la république de namibie sur un accord pionnier de 10 milliards us$ pour "
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 2631,
+    "w": 72,
+    "h": 20,
+    "text": "31 May 2023"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results > li.result > a.result-link",
+    "x": 20,
+    "y": 2698,
+    "w": 320,
+    "h": 360,
+    "text": "clifford chance advises the government of the republic of namibia on pioneering ",
+    "href": "/news/news/2023/05/clifford-chance-advises-the-government-of-the-republic-of-namibi.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.result-link > div.result-title > h5#clifford-chance-advises-the-government-of-the-republic-of-namibia-on-pioneering-us10bn-agreement-to-develop-sub-saharan-africas-largest-green-hydrogen-project",
+    "x": 20,
+    "y": 2698,
+    "w": 320,
+    "h": 264,
+    "level": 5,
+    "text": "clifford chance advises the government of the republic of namibia on pioneering us$10bn agreement to develop sub-saharan"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li.result > div.result-date > p",
+    "x": 20,
+    "y": 3085,
+    "w": 72,
+    "h": 20,
+    "text": "31 May 2023"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-card > div.contact-details-heading > h2#contact-details",
+    "x": 40,
+    "y": 3173,
+    "w": 222,
+    "h": 16,
+    "level": 2,
+    "text": "contact details"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-office > a",
+    "x": 74,
+    "y": 3222,
+    "w": 130,
+    "h": 16,
+    "text": "clifford chance, dubai",
+    "href": "/people_and_places/people/offices/dubai.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-phone",
+    "x": 40,
+    "y": 3256,
+    "w": 282,
+    "h": 36,
+    "text": "+97145032685"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li.contact-card-item-email > a",
+    "x": 74,
+    "y": 3293,
+    "w": 53,
+    "h": 16,
+    "text": "email me",
+    "href": "gibbs.johnson@cliffordchance.com"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-list > ul > li.contact-card-item-languages",
+    "x": 40,
+    "y": 3327,
+    "w": 282,
+    "h": 20,
+    "text": "Speaks English and French"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-careers > div.contact-details-section-heading > h2#career--qualifications",
+    "x": 70,
+    "y": 3403,
+    "w": 166,
+    "h": 21,
+    "level": 2,
+    "text": "career & qualifications"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3456,
+    "w": 278,
+    "h": 44,
+    "text": "Harvard Law School (JD) 1998"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3499,
+    "w": 278,
+    "h": 44,
+    "text": "Joined Clifford Chance New York 1998"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3543,
+    "w": 278,
+    "h": 44,
+    "text": "Admitted to the NY Bar 1999"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3586,
+    "w": 278,
+    "h": 44,
+    "text": "Clifford Chance Washington DC 1999"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3630,
+    "w": 278,
+    "h": 44,
+    "text": "Clifford Chance Paris 2002"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3673,
+    "w": 278,
+    "h": 63,
+    "text": "General Counsel, CIC Energy Corp, Johannesburg, South Africa 2007"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3736,
+    "w": 278,
+    "h": 44,
+    "text": "Independent Consultant 2012"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 44,
+    "y": 3780,
+    "w": 278,
+    "h": 20,
+    "text": "Consultant, Clifford Chance 2019"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section.contact-details-section-bodies > div.contact-details-section-heading > h2#professional-bodies",
+    "x": 72,
+    "y": 3862,
+    "w": 143,
+    "h": 21,
+    "level": 2,
+    "text": "professional bodies"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.contact-details-section-list > ul > li",
+    "x": 40,
+    "y": 3915,
+    "w": 282,
+    "h": 36,
+    "text": "NY Bar"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 187,
+    "y": 0,
+    "w": 61,
+    "h": 78,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 187,
+    "y": 55,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/ae/gibbs-johnson"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -392,
+    "w": 311,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -304,
+    "w": 311,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 25,
+    "y": -216,
+    "w": 311,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 25,
+    "y": -175,
+    "w": 311,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4096,
+    "w": 48,
+    "h": 16,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4137,
+    "w": 72,
+    "h": 16,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4178,
+    "w": 96,
+    "h": 16,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4219,
+    "w": 119,
+    "h": 16,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4260,
+    "w": 67,
+    "h": 16,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4301,
+    "w": 63,
+    "h": 16,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4366,
+    "w": 129,
+    "h": 16,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4407,
+    "w": 99,
+    "h": 16,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4448,
+    "w": 114,
+    "h": 16,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4489,
+    "w": 42,
+    "h": 16,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 24,
+    "y": 4530,
+    "w": 57,
+    "h": 16,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 24,
+    "y": 4594,
+    "w": 170,
+    "h": 20,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 1,
+    "scrollHidden": 0,
+    "horizontal": 1,
+    "offPage": 1,
+    "textNodes": 59,
+    "controls": 27,
+    "total": 0
+   },
+   "groups": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-search",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "cutMin": null,
+     "cutMax": null
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "n": 1,
+     "clipper": "a.nav-show-menu",
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "cutMin": 93,
+     "cutMax": 93
+    }
+   ],
+   "findings": [
+    {
+     "kind": "TEXT COLLAPSED",
+     "advisory": true,
+     "hiddenLines": 3,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+     "text": "show search bar",
+     "clipper": "a.nav-show-search",
+     "rect": {
+      "l": 268,
+      "t": 75,
+      "r": 308,
+      "b": 93,
+      "w": 40,
+      "h": 18
+     },
+     "clip": {
+      "l": 268,
+      "t": 41,
+      "r": 288,
+      "b": 73,
+      "w": 20,
+      "h": 32
+     },
+     "lines": 3
+    },
+    {
+     "kind": "TEXT X-HIDDEN",
+     "advisory": true,
+     "cut": 93,
+     "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+     "text": "show nav bar",
+     "clipper": "a.nav-show-menu",
+     "rect": {
+      "l": 356,
+      "t": 56,
+      "r": 453,
+      "b": 74,
+      "w": 97,
+      "h": 18
+     },
+     "clip": {
+      "l": 316,
+      "t": 54,
+      "r": 336,
+      "b": 73,
+      "w": 20,
+      "h": 19
+     },
+     "lines": 1
+    }
+   ]
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 6,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 19,
+    "textHidden": 0,
+    "image": 2,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"gibbs johnson\" (y 121) has no origin heading",
+   "text": "gibbs johnson"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"consultant\" (y 157) has no origin heading",
+   "text": "consultant"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"gibbs johnson is an energy, natural resources and infrastructure specialist who provides consulting services to clifford\" (y 531) has no origin heading",
+   "text": "gibbs johnson is an energy, natural resources and infrastructure specialist who provides consulting services to clifford"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"news and client work\" (y 2083) has no origin heading",
+   "text": "news and client work"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"contact details\" (y 3173) has no origin heading",
+   "text": "contact details"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"career & qualifications\" (y 3403) has no origin heading",
+   "text": "career & qualifications"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"professional bodies\" (y 3862) has no origin heading",
+   "text": "professional bodies"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"relevant experience\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "relevant experience"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"publications & insights\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "publications & insights"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance a conseillé le gouvernement de la république de namibie sur un a\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance a conseillé le gouvernement de la république de namibie sur un a"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance advises the government of the republic of namibia on pioneering \" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance advises the government of the republic of namibia on pioneering "
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"clifford chance, dubai\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "clifford chance, dubai"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email me\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email me"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 19 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 19,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 7,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 6,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 1,
+  "findings": 14,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 316,
+    "y": 72,
+    "w": 40,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 199,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 165,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 296,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 220,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 208,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 204,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 211,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 293,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 279,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 298,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 277,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 877,
+    "w": 239,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 280,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 953,
+    "w": 285,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 150,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1030,
+    "w": 289,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1068,
+    "w": 183,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1174,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1198,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1222,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1246,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1270,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1294,
+    "w": 170,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1342,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1366,
+    "w": 30,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1454,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1478,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1454,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1478,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1561,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1585,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1609,
+    "w": 259,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1657,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1681,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1705,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1729,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1777,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1801,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1825,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1849,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1873,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1897,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1945,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1969,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1993,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2017,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2083,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 2121,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 2212,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2248,
+    "w": 214,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2284,
+    "w": 292,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2320,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2356,
+    "w": 196,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2392,
+    "w": 266,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2428,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2464,
+    "w": 260,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2511,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2535,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2559,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2583,
+    "w": 221,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2632,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2702,
+    "w": 292,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2738,
+    "w": 302,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2774,
+    "w": 272,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2810,
+    "w": 246,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2846,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2882,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2918,
+    "w": 76,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2965,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2989,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3013,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3037,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3086,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 3153,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 3203,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3238,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3274,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3309,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 3385,
+    "w": 169,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3437,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3481,
+    "w": 221,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3524,
+    "w": 167,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3568,
+    "w": 215,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3611,
+    "w": 156,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3655,
+    "w": 200,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3674,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3718,
+    "w": 174,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3761,
+    "w": 191,
+    "h": 16
+   },
+   {
+    "x": 72,
+    "y": 3845,
+    "w": 147,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3898,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 60,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 112,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 116,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 87,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 227,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4077,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4118,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4159,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4200,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4241,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4282,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4347,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4388,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4429,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4470,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4511,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4577,
+    "w": 137,
+    "h": 16
+   }
+  ],
+  "eds": [
+   {
+    "x": 356,
+    "y": 56,
+    "w": 97,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 117,
+    "w": 199,
+    "h": 35
+   },
+   {
+    "x": 20,
+    "y": 158,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 531,
+    "w": 296,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 569,
+    "w": 220,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 608,
+    "w": 208,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 646,
+    "w": 204,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 685,
+    "w": 211,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 723,
+    "w": 293,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 761,
+    "w": 279,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 800,
+    "w": 298,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 838,
+    "w": 277,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 877,
+    "w": 239,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 915,
+    "w": 280,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 953,
+    "w": 285,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 992,
+    "w": 150,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1030,
+    "w": 289,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1069,
+    "w": 183,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 1174,
+    "w": 271,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1198,
+    "w": 312,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1222,
+    "w": 304,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1246,
+    "w": 299,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1270,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1294,
+    "w": 170,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1342,
+    "w": 303,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 1366,
+    "w": 30,
+    "h": 18
+   },
+   {
+    "x": 49,
+    "y": 1454,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 41,
+    "y": 1478,
+    "w": 79,
+    "h": 18
+   },
+   {
+    "x": 181,
+    "y": 1454,
+    "w": 102,
+    "h": 18
+   },
+   {
+    "x": 204,
+    "y": 1478,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1561,
+    "w": 284,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1585,
+    "w": 258,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1609,
+    "w": 259,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1657,
+    "w": 261,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1681,
+    "w": 282,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1705,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1729,
+    "w": 293,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1777,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1801,
+    "w": 260,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1825,
+    "w": 229,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1849,
+    "w": 218,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1873,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1897,
+    "w": 101,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1945,
+    "w": 249,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1969,
+    "w": 275,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 1993,
+    "w": 264,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 2017,
+    "w": 98,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2083,
+    "w": 238,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 2122,
+    "w": 75,
+    "h": 37
+   },
+   {
+    "x": 20,
+    "y": 2212,
+    "w": 306,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2248,
+    "w": 214,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2284,
+    "w": 292,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2320,
+    "w": 264,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2356,
+    "w": 196,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2392,
+    "w": 266,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2428,
+    "w": 252,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2464,
+    "w": 260,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2511,
+    "w": 313,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2535,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2559,
+    "w": 255,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2583,
+    "w": 221,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2632,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 20,
+    "y": 2702,
+    "w": 292,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2738,
+    "w": 302,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2774,
+    "w": 272,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2810,
+    "w": 246,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2846,
+    "w": 308,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2882,
+    "w": 245,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2918,
+    "w": 76,
+    "h": 28
+   },
+   {
+    "x": 20,
+    "y": 2965,
+    "w": 320,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 2989,
+    "w": 310,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3013,
+    "w": 273,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3037,
+    "w": 203,
+    "h": 18
+   },
+   {
+    "x": 20,
+    "y": 3086,
+    "w": 72,
+    "h": 17
+   },
+   {
+    "x": 40,
+    "y": 3172,
+    "w": 111,
+    "h": 18
+   },
+   {
+    "x": 74,
+    "y": 3222,
+    "w": 130,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3257,
+    "w": 86,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3293,
+    "w": 53,
+    "h": 16
+   },
+   {
+    "x": 74,
+    "y": 3328,
+    "w": 154,
+    "h": 16
+   },
+   {
+    "x": 70,
+    "y": 3404,
+    "w": 166,
+    "h": 18
+   },
+   {
+    "x": 62,
+    "y": 3457,
+    "w": 172,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3500,
+    "w": 221,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3544,
+    "w": 167,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3587,
+    "w": 215,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3631,
+    "w": 156,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3674,
+    "w": 200,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3694,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3737,
+    "w": 174,
+    "h": 16
+   },
+   {
+    "x": 62,
+    "y": 3781,
+    "w": 191,
+    "h": 16
+   },
+   {
+    "x": 72,
+    "y": 3863,
+    "w": 143,
+    "h": 18
+   },
+   {
+    "x": 40,
+    "y": 3916,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 196,
+    "y": 54,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 25,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 25,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 38,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4096,
+    "w": 48,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4137,
+    "w": 72,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4178,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4219,
+    "w": 119,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4260,
+    "w": 67,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4301,
+    "w": 63,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4366,
+    "w": 129,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4407,
+    "w": 99,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4448,
+    "w": 114,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4489,
+    "w": 42,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4530,
+    "w": 57,
+    "h": 16
+   },
+   {
+    "x": 24,
+    "y": 4595,
+    "w": 137,
+    "h": 16
+   }
+  ]
+ }
+}

@@ -1,0 +1,20 @@
+{
+  "writtenBy": "gate-all.mjs",
+  "copiedFrom": "stardust/replica/gates/all-360/people-and-places-people-lawyers-pl-html/baseline.png",
+  "fixedLayers": {
+    "capture": "once",
+    "count": 4,
+    "late": 0
+  },
+  "timers": {
+    "hold": 2000,
+    "held": 1,
+    "intervals": 1,
+    "chains": 0,
+    "delays": [
+      8000
+    ]
+  },
+  "fontsFailed": [],
+  "deadFaces": []
+}

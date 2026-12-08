@@ -1,0 +1,67 @@
+{
+ "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/partners/br",
+ "at": "2026-12-07T19:04:49.040Z",
+ "source": "content-presence",
+ "counts": {
+  "textClipped": 0,
+  "textHidden": 0,
+  "controlHidden": 0,
+  "controlClipped": 0,
+  "clamped": 0,
+  "collapsed": 1,
+  "scrollHidden": 0,
+  "horizontal": 2,
+  "offPage": 1,
+  "textNodes": 159,
+  "controls": 111,
+  "total": 0
+ },
+ "groups": [
+  {
+   "kind": "TEXT COLLAPSED",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.nav-show-search",
+   "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-search",
+   "text": "show search bar",
+   "cutMin": null,
+   "cutMax": null
+  },
+  {
+   "kind": "TEXT X-HIDDEN",
+   "advisory": true,
+   "n": 1,
+   "clipper": "a.nav-show-menu",
+   "path": "div.page-container > div.site-header-bar > nav.nav-show > a.nav-show-menu",
+   "text": "show nav bar",
+   "cutMin": 93,
+   "cutMax": 93
+  },
+  {
+   "kind": "CONTROL X-CUT",
+   "advisory": true,
+   "n": 1,
+   "clipper": "div.results-head",
+   "path": "section#pf-panel-1 > div#peopledirectory1 > div.results-head > select#pf-size-1",
+   "text": "10 results per page20 results per page50 results per page",
+   "cutMin": 45,
+   "cutMax": 45
+  }
+ ],
+ "origin": {
+  "counts": {
+   "textClipped": 1,
+   "textHidden": 1,
+   "controlHidden": 0,
+   "controlClipped": 0,
+   "clamped": 0,
+   "collapsed": 0,
+   "scrollHidden": 0,
+   "horizontal": 1,
+   "offPage": 1,
+   "textNodes": 154,
+   "controls": 110,
+   "total": 2
+  }
+ }
+}

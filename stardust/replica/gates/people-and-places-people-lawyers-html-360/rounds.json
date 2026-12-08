@@ -1,0 +1,76 @@
+{
+  "version": 1,
+  "stages": {
+    "prototype": {
+      "rounds": [
+        {
+          "label": "iter1",
+          "at": "2026-12-07T13:26:29.158Z",
+          "verdict": "fail",
+          "kind": "first"
+        },
+        {
+          "label": "iter2",
+          "at": "2026-12-07T13:27:25.160Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter3",
+          "at": "2026-12-07T13:30:07.699Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "iter4",
+          "at": "2026-12-07T13:38:37.175Z",
+          "verdict": "fail",
+          "kind": "fix"
+        },
+        {
+          "label": "resync1",
+          "at": "2026-12-07T13:49:20.975Z",
+          "verdict": "pass",
+          "kind": "fix"
+        }
+      ],
+      "decisions": [
+        {
+          "decision": "extend",
+          "reason": "iter1 and iter2 measured polluted live renders of the clean URL (dispatcher cache replaying foreign query renders, register R-02): every 🔴 in content-diff-iter1.txt / content-diff-iter2.txt names list entries absent from the clean-cache render (Eugenie Misheal, Lilli Neubauer… 'Previous page of others'), not a prototype defect; one round to confirm the final prototype (marquee title weight fix) after the static fixes",
+          "at": "2026-12-07T13:37:37.253Z",
+          "counted": 3
+        },
+        {
+          "decision": "accept-residual",
+          "reason": "the only open bar item is 2 header 🔴 (content-diff-iter4.txt: mobile-nav 'Visit this section' → client-portal.html + chevron at /client-portal/unsubscribe-form.html) that the live site's runtime header now emits on every page: the same two 🔴 reproduce on the already-gated home prototype (standalone content-diff home.html @360, 13:33) and the shared header layer (stardust/prototypes/shared/header.html) is gated and out of this archetype's scope — flagged for a shared-chrome update; main root 0 🔴, pixel 0.00%, Δh 0",
+          "at": "2026-12-07T13:39:22.506Z",
+          "counted": 4
+        }
+      ]
+    },
+    "all-pages": {
+      "rounds": [
+        {
+          "label": "all-2026-12-07T14-36-25-521Z",
+          "at": "2026-12-07T14:37:15.289Z",
+          "verdict": "pass",
+          "kind": "first"
+        },
+        {
+          "label": "all-2026-12-07T18-11-05-395Z",
+          "at": "2026-12-07T18:12:16.187Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        },
+        {
+          "label": "all-2026-12-07T18-40-44-536Z",
+          "at": "2026-12-07T19:00:32.962Z",
+          "verdict": "pass",
+          "kind": "confirm"
+        }
+      ],
+      "decisions": []
+    }
+  }
+}

@@ -1,0 +1,475 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-12-07T11:30:44.348Z",
+    "readArtifacts": [
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/home-html.json",
+      "https://www.cliffordchance.com/etc/designs/cc/css/style.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.55.0",
+    "notes": "census over 14 representative pages (home, people directory, 12 profiles) at 1440 and 360; 45 directory urls redirect to one page"
+  },
+  "site": {
+    "name": "Clifford Chance",
+    "tagline": "Global Law Firm",
+    "originUrl": "https://www.cliffordchance.com"
+  },
+  "origins": [
+    {
+      "origin": "https://www.cliffordchance.com",
+      "role": "primary",
+      "pages": 100
+    }
+  ],
+  "logo": {
+    "kind": "img",
+    "url": "https://www.cliffordchance.com/content/dam/cliffordchance/logos/CC_Logo_Main.png",
+    "localPath": "stardust/current/assets/logo.png",
+    "selector": "header h1 a img.header_logo",
+    "alt": "Clifford Chance"
+  },
+  "favicon": {
+    "url": "https://www.cliffordchance.com/content/dam/cliffordchance/icons/cc-Favicon.png",
+    "localPath": "stardust/current/assets/favicon.png"
+  },
+  "palette": [
+    {
+      "role": "text-primary",
+      "value": "#000000",
+      "occurrences": 1178,
+      "sourceSelectors": [
+        "#a_skip",
+        "#a_skip",
+        "#nav_primary_li_1 > a"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html"
+      ],
+      "usedAs": [
+        "text",
+        "heading"
+      ]
+    },
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 657,
+      "sourceSelectors": [
+        "nav > ul > li:nth-of-type(9) > a",
+        "#div_header_carousel > div > div:nth-of-type(1) > article > div > h2 > span",
+        "#div_fixed_header"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers.html"
+      ],
+      "usedAs": [
+        "surface"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#4053fc",
+      "occurrences": 325,
+      "sourceSelectors": [
+        "div > div > article > div:nth-of-type(1) > section:nth-of-type(4) > ul > li:nth-of-type(1) > a",
+        "#div_header_carousel > div > div:nth-of-type(1) > article > div > a",
+        "div > div > article > div:nth-of-type(1) > section:nth-of-type(4) > ul > li:nth-of-type(1) > a"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html"
+      ],
+      "usedAs": [
+        "primary"
+      ]
+    },
+    {
+      "role": "border",
+      "value": "#0401001a",
+      "occurrences": 121,
+      "sourceSelectors": [
+        "div > div > article > div:nth-of-type(2) > section:nth-of-type(3) > ul > li:nth-of-type(2) > a",
+        "#div_fixed_header",
+        "#div_fixed_header"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gavin_goodwin.html"
+      ],
+      "usedAs": [
+        "border"
+      ]
+    },
+    {
+      "role": "surface",
+      "value": "#dcdcdc",
+      "occurrences": 86,
+      "sourceSelectors": [
+        null,
+        null,
+        null
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "secondary",
+      "value": "#5b68f5",
+      "occurrences": 4,
+      "sourceSelectors": [
+        "#div_header_carousel > div > div:nth-of-type(4) > article > div > a",
+        "#div_header_carousel > div > div:nth-of-type(4) > article > div > a"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/home.html"
+      ],
+      "usedAs": [
+        "secondary"
+      ]
+    },
+    {
+      "role": "text-secondary",
+      "value": "#666666",
+      "occurrences": 108,
+      "sourceSelectors": [
+        "#main_content > div:nth-of-type(2) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div > h2",
+        "#div_profile_news > ul > li:nth-of-type(1) > time",
+        "#div_profile_news > ul > li:nth-of-type(1) > time"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/gareth-dray.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/kimberly-ng.html"
+      ],
+      "usedAs": []
+    },
+    {
+      "role": "surface-alt",
+      "value": "#ebebeb",
+      "occurrences": 62,
+      "sourceSelectors": [
+        "#fname"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers.html"
+      ],
+      "usedAs": []
+    },
+    {
+      "role": "text-subtle",
+      "value": "#999999",
+      "occurrences": 54,
+      "sourceSelectors": [
+        "#peoplesearchform > div > div:nth-of-type(2) > div:nth-of-type(2) > ul > li:nth-of-type(1) > a",
+        "header"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers.html"
+      ],
+      "usedAs": []
+    },
+    {
+      "role": "text-muted",
+      "value": "#807f83",
+      "occurrences": 34,
+      "sourceSelectors": [
+        "#h1_peoplesearch",
+        "#h2_tkosp_button",
+        "#h1_peoplesearch"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+        "https://www.cliffordchance.com/home.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+      ],
+      "usedAs": []
+    },
+    {
+      "role": "surface-accent",
+      "value": "#e6eeff",
+      "occurrences": 30,
+      "sourceSelectors": [
+        "#section_main > div:nth-of-type(2) > div > div > article > div:nth-of-type(2) > section:nth-of-type(1)",
+        "#section_main > div:nth-of-type(2) > div > div > article > div:nth-of-type(2) > section:nth-of-type(1)",
+        "#section_main > div:nth-of-type(2) > div > div > article > div:nth-of-type(2) > section"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nader-koudsi.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ahmed-shafiek.html"
+      ],
+      "usedAs": []
+    },
+    {
+      "role": "accent",
+      "value": "#41a5db",
+      "occurrences": 16,
+      "sourceSelectors": [
+        "#partnersTab > span",
+        "#lawyersTab",
+        "div > div > article > div:nth-of-type(2) > section:nth-of-type(1) > ul > li:nth-of-type(5) > span:nth-of-type(2)"
+      ],
+      "sources": [
+        "https://www.cliffordchance.com/people_and_places/people/lawyers.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+        "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html"
+      ],
+      "usedAs": []
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "CliffordChanceVariableVF",
+      "stack": "\"CliffordChanceVariableVF\", Arial, sans-serif",
+      "weights": [
+        400,
+        500,
+        550
+      ],
+      "sizes": [
+        "44px",
+        "32px",
+        "30px",
+        "24px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "h1",
+        "h2",
+        "h3"
+      ]
+    },
+    "bodyFamily": {
+      "name": "CliffordChanceVariableVF",
+      "stack": "\"CliffordChanceVariableVF\", Arial, sans-serif",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "16px",
+        "13.28px"
+      ],
+      "lineHeights": [],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "p",
+        "li",
+        "a"
+      ]
+    },
+    "monoFamily": null,
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        1.375,
+        1.067,
+        1.25,
+        1.5
+      ],
+      "matchedScale": null
+    },
+    "loadStrategy": "auto",
+    "levels": {
+      "h1": {
+        "fontSize": 44,
+        "fontWeight": "400",
+        "count": 2,
+        "score": 62.23
+      },
+      "h2": {
+        "fontSize": 44,
+        "fontWeight": "400",
+        "count": 24,
+        "score": 215.56
+      },
+      "h3": {
+        "fontSize": 32,
+        "fontWeight": "400",
+        "count": 28,
+        "score": 169.33
+      },
+      "h5": {
+        "fontSize": 13.28,
+        "fontWeight": "400",
+        "count": 84,
+        "score": 121.71
+      }
+    },
+    "files": [
+      {
+        "url": "https://www.cliffordchance.com/etc/designs/cc/fonts/250718_Clifford Chance/Variable/Web/WOFF2/CliffordChanceVariableVF.woff2",
+        "family": "CliffordChanceVariableVF",
+        "weight": "100 900",
+        "style": "normal",
+        "localPath": "stardust/current/assets/fonts/CliffordChanceVariableVF.woff2",
+        "sourceCssRule": "@font-face{font-family:'CliffordChanceVariableVF';src:url('../fonts/250718_Clifford Chance/Variable/Web/WOFF2/CliffordChanceVariableVF.woff2') format('woff2')}",
+        "licensingFlag": "private"
+      },
+      {
+        "url": "https://www.cliffordchance.com/etc/designs/cc/fonts/250718_Clifford Chance/Variable/Web/WOFF2/CliffordChanceVariable-ItalicVF.woff2",
+        "family": "CliffordChanceVariableVFItalic",
+        "weight": "100 900",
+        "style": "italic",
+        "localPath": "stardust/current/assets/fonts/CliffordChanceVariable-ItalicVF.woff2",
+        "sourceCssRule": "@font-face{font-family:'CliffordChanceVariableVFItalic';src:url('../fonts/250718_Clifford Chance/Variable/Web/WOFF2/CliffordChanceVariable-ItalicVF.woff2') format('woff2')}",
+        "licensingFlag": "private"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": 4,
+    "scale": [
+      4,
+      8,
+      12,
+      16,
+      20,
+      24,
+      32,
+      40,
+      48,
+      64
+    ],
+    "sectionPadding": "40px",
+    "containerMaxWidth": null,
+    "gridGap": "20px"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "12px",
+      "secondary": "8px",
+      "pill": "50px",
+      "primarySources": [
+        "home",
+        "profile"
+      ],
+      "occurrences": {
+        "50px": 120,
+        "12px": 56,
+        "15px": 44,
+        "10px": 32,
+        "8px": 30
+      }
+    },
+    "shadows": [],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "hero-carousel",
+        "evidence": "home full-width photo carousel, 5 slides"
+      },
+      {
+        "name": "card-grid",
+        "evidence": "home Thought Leadership 3-up cards, News grid"
+      },
+      {
+        "name": "blurred-photo-band",
+        "evidence": "profile name band over blurred office photo"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#4053fc",
+        "color": "#ffffff",
+        "borderRadius": "50px",
+        "padding": "12px 24px",
+        "fontWeight": 400,
+        "shadow": null,
+        "hoverDelta": "to #ffffff background"
+      }
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#e6eeff",
+      "borderRadius": "12px",
+      "padding": "24px",
+      "shadow": null,
+      "border": null
+    },
+    "inputs": {
+      "borderRadius": "50px",
+      "padding": "10px 16px",
+      "border": "1px solid #ebebeb",
+      "focusRing": null
+    }
+  },
+  "systemComponents": [
+    {
+      "name": "site-header",
+      "kind": "header",
+      "occurrences": 100,
+      "headingSequence": [],
+      "ctaLabels": [
+        "People & places",
+        "Expertise",
+        "Insights",
+        "Briefings",
+        "Innovation",
+        "About us",
+        "Careers",
+        "Client Portal",
+        "Search"
+      ]
+    },
+    {
+      "name": "site-footer",
+      "kind": "footer",
+      "occurrences": 100,
+      "headingSequence": [
+        "Log in"
+      ],
+      "ctaLabels": [
+        "Log in",
+        "Client Portal",
+        "Sitemap"
+      ]
+    }
+  ],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "Investing in the United States through cross-border M&A",
+    "firstParagraph": "We combine deep legal and commercial intelligence to grow, transform, protect and defend your business across every critical moment.",
+    "ctaSamples": [
+      "Find out more",
+      "Email me",
+      "Find a person"
+    ],
+    "heroImage": "https://www.cliffordchance.com/content/dam/cliffordchance/Thought_Leadership/m-and-a-trends-2026-homepage.jpg",
+    "heroMedium": null,
+    "tagline": "Creating advantage for your business drives everything we do"
+  },
+  "voiceTable": {},
+  "crossPromo": {},
+  "register": "brand"
+}

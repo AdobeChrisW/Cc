@@ -1,0 +1,44 @@
+{
+  "$schema": "https://stardust/schema/component/1",
+  "name": "header",
+  "title": "Header",
+  "anatomy": [
+    { "part": "bar", "selector": ".site-header-bar", "description": "Fixed white bar in the 1300px shell" },
+    { "part": "brand", "selector": ".site-header-brand", "description": "Logo link (nav section 1)" },
+    { "part": "nav", "selector": ".nav-primary > ul", "description": "Top-level items, one per nav section" },
+    { "part": "item", "selector": ".nav-primary > ul > li", "repeats": true },
+    { "part": "panel", "selector": ".mega", "description": "Hover/focus mega menu (desktop)" },
+    { "part": "intro", "selector": ".mega-intro", "description": "Panel lead text, people search form or client-portal toolkit list" },
+    { "part": "group", "selector": ".mega-group", "repeats": true, "description": "Column group: heading link + link list" },
+    { "part": "mobile-toggles", "selector": ".nav-show", "description": "Search and menu toggles below 1000px" },
+    { "part": "finder", "selector": ".site-finder", "description": "Site search form opened by the Search control" }
+  ],
+  "properties": [
+    { "name": "logo", "type": "image", "required": true, "part": "brand", "description": "Section 1: logo image" },
+    { "name": "home-link", "type": "link", "required": true, "part": "brand", "description": "Section 1: link to the home page" },
+    {
+      "name": "items",
+      "type": "list",
+      "required": true,
+      "part": "item",
+      "description": "Sections 2+: one per top-level item",
+      "of": [
+        { "name": "trigger", "type": "link", "required": true, "description": "Heading (h2) holding the item link" },
+        { "name": "intro", "type": "richtext", "description": "Panel intro paragraph(s); a lone link paragraph becomes the people search form; a following list becomes the toolkit links" },
+        {
+          "name": "groups",
+          "type": "list",
+          "part": "group",
+          "description": "Last list: each item is a group heading link with a nested list of links",
+          "of": [
+            { "name": "heading", "type": "link", "required": true },
+            { "name": "links", "type": "list", "of": [{ "name": "link", "type": "link" }] }
+          ]
+        }
+      ]
+    }
+  ],
+  "looks": [
+    { "name": "default" }
+  ]
+}

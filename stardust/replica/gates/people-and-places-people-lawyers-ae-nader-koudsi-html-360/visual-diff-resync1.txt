@@ -1,0 +1,306 @@
+
+Visual diff @ 360px (profile "generic") — screenshots in stardust/replica/gates/people-and-places-people-lawyers-ae-nader-koudsi-html-360/vdiff-resync1/
+
+build red flags (advisory): 
+  • IMAGERY GAP: source renders 5 images, build renders 2. The build renders far fewer images than the source — confirm intended (CSS backgrounds) vs missing assets.
+  • HEADING FACE ×6: "CliffordChanceVariableVF" → "Liberation Sans" on every differing heading (source → build). A matched heading at another size or family — match the source; a deliberate font substitution is one ×N line, justify it once.
+
+Full metrics JSON (compare source vs build: heading colors, eyebrow colors, image dims, full-bleed):
+{
+ "source": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4105,
+  "textLen": 2503,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "169x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "original",
+    "natural": "1200x1000",
+    "rendered": "360x300",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": 0,
+    "failedToLoad": false
+   },
+   {
+    "src": "powered_by_logo.svg",
+    "natural": "568x53",
+    "rendered": "0x0",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Nader Koudsi is an English-quali",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "News and client work",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Briefings",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Blog articles",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Podcasts",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact details",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "CliffordChanceVariableVF",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Islamic finance",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Global Financial Markets",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Banking & finance",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "United Arab Emirates",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Turkey",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "United Kingdom",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Global Financial Markets",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Debt capital markets",
+    "color": "rgb(102, 102, 102)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "section_language_tab",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "ul_searchlist",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "section_language_tab",
+    "width": 282,
+    "left": 40
+   }
+  ]
+ },
+ "build": {
+  "viewport": 360,
+  "blankRender": false,
+  "mainHeight": 4105,
+  "textLen": 2457,
+  "images": [
+   {
+    "src": "CC_Logo_Main.png",
+    "natural": "2846x345",
+    "rendered": "169x20",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   },
+   {
+    "src": "625153-half.png",
+    "natural": "1200x1000",
+    "rendered": "360x300",
+    "fit": "fill",
+    "stretched": false,
+    "failedToLoad": false
+   }
+  ],
+  "headings": [
+   {
+    "tag": "h3",
+    "text": "Nader Koudsi is an English-quali",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "News and client work",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Briefings",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Blog articles",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h3",
+    "text": "Podcasts",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "32px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   },
+   {
+    "tag": "h2",
+    "text": "Contact details",
+    "color": "rgb(0, 0, 0)",
+    "fontSize": "16px",
+    "family": "Liberation Sans",
+    "fontLoaded": true
+   }
+  ],
+  "eyebrows": [
+   {
+    "text": "Islamic finance",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Global Financial Markets",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Banking & finance",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "United Arab Emirates",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Turkey",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "United Kingdom",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Global Financial Markets",
+    "color": "rgb(102, 102, 102)"
+   },
+   {
+    "text": "Debt capital markets",
+    "color": "rgb(102, 102, 102)"
+   }
+  ],
+  "flushText": [],
+  "contentBoxes": [
+   {
+    "sel": "profile__summary",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "result__link",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "result__link",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "result__link",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "result__link",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "result__link",
+    "width": 320,
+    "left": 20
+   },
+   {
+    "sel": "contact-card",
+    "width": 322,
+    "left": 20
+   }
+  ]
+ }
+}

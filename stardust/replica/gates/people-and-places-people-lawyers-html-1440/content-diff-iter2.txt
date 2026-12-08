@@ -1,0 +1,201 @@
+
+Content diff @ 1440px (profile "generic", roots: #section_main, header, footer)
+root "#section_main"
+  source: 420 text nodes — 3 headings, 4 eyebrows, 218 CTAs, 195 body; 40 img
+  build: 424 text nodes — 3 headings, 4 eyebrows, 222 CTAs, 195 body; 40 img
+  editable texts (outermost h*/p/ul/ol): source 256 / build 258
+  attributes (placeholder/aria-label/title): source 142 / build 123; icons: source 0 / build 0
+root "header"
+  source: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 2 img
+  build: 225 text nodes — 0 headings, 0 eyebrows, 215 CTAs, 10 body; 1 img
+  editable texts (outermost h*/p/ul/ol): source 1 / build 1
+  attributes (placeholder/aria-label/title): source 3 / build 3; icons: source 32 / build 32
+root "footer"
+  source: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  build: 18 text nodes — 0 headings, 0 eyebrows, 17 CTAs, 1 body; 0 img
+  editable texts (outermost h*/p/ul/ol): source 3 / build 3
+  attributes (placeholder/aria-label/title): source 0 / build 0; icons: source 1 / build 1
+
+Findings: 181 (25 structural 🔴)
+Tiers: looks-same 🔴 25 · nothing-lost 🟡 0 · accepted 🟢 0 (owner 0, auto 0) · advisory 156
+  🔴 MISSING CTA [#section_main]: source cta "Astrid A. Kepper Senior Associate a.i." → https://www.cliffordchance.com/people_and_places/people/lawyers/nl/astrid-a-kepper.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Astrid" → mailto:Astrid.Kepper@CliffordChance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Suhail AbaAlkhayl Associate" → https://www.cliffordchance.com/people_and_places/people/lawyers/sa/suhail-abaalkhayl.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Suhail" → mailto:suhail.abaalkhayle@ashcliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Ghulam Abbas Payroll Manager" → https://www.cliffordchance.com/people_and_places/people/lawyers/gb/ghulam-abbas.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Ghulam" → mailto:ghulam.abbas@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Sabir Abdullahi Lawyer" → https://www.cliffordchance.com/people_and_places/people/lawyers/gb/sabir-abdullahi.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Sabir" → mailto:Sabir.Abdullahi@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Ryokei Abe Qualified Lawyer" → https://www.cliffordchance.com/people_and_places/people/lawyers/jp/ryokei-abe.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Office Clifford Chance, Tokyo" → https://www.cliffordchance.com/people_and_places/places/asia_pacific/japan.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Ryokei" → mailto:ryokei.abe@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Dr. Andrea Abele Transaction Lawyer" → https://www.cliffordchance.com/people_and_places/people/lawyers/de/andrea-abele.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Office Clifford Chance, Düsseldorf" → https://www.cliffordchance.com/people_and_places/places/europe/germany.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Dr. Andrea" → mailto:andrea.abele@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Bobby Abraham Global Head – HR Reporting and Ana" → https://www.cliffordchance.com/people_and_places/people/lawyers/gb/bobby-abraham.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Bobby" → mailto:Bobby.Abraham@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Arifa Abrahim (She/Her) Associate" → https://www.cliffordchance.com/people_and_places/people/lawyers/us/arifa-abrahim.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Arifa" → mailto:arifa.abrahim@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Shavi Abrol Client Questionnaire Coordinator - A" → https://www.cliffordchance.com/people_and_places/people/lawyers/gb/shavi-abrol.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Shavi" → mailto:Shavi.Abrol@cliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Yara Abushanan Associate" → https://www.cliffordchance.com/people_and_places/people/lawyers/sa/yara-abushanan.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Office Riyadh (AS&H Clifford Chance)" → https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Email Yara" → mailto:yara.abushanan@ashcliffordchance.com has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Office Clifford Chance, Amsterdam" → https://www.cliffordchance.com/people_and_places/people/offices/amsterdam.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🔴 MISSING CTA [#section_main]: source cta "Office Riyadh (AS&H Clifford Chance)" → https://www.cliffordchance.com/people_and_places/places/middle_east/saudi_arabia.html has no build link. A link present in the source is absent in the build — confirm it was intentionally removed.
+  🟠 EXTRA [#section_main]: build cta "Sarah Ahmad Lawyer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Sarah" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Jenny Ahn Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Washington, DC" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Jenny" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Fola Ajayi Senior Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Fola" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Timi Ajibola Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Paris" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Timi" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Seline Akdeniz Lawyer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Brussels" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Seline" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Roman Akerib Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Paris" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Roman" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Hafsah Akhtar Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Dubai" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Hafsah" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Damilola Akinrele Lawyer" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Damilola" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Adebola Akisanya Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, Houston" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Adebola" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Daniel Aklog Associate" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Email Daniel" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Previous page of lawyers" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "6" has no source source — Unexpected node with no source.
+  🟠 EXTRA [#section_main]: build cta "Office Clifford Chance, London" has no source source — Unexpected node with no source.
+  🟡 MISSING BODY [#section_main]: source body "Senior Associate a.i."… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+31207119095"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+966114819822"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Payroll Manager"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+442070066006"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+442070061291"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Qualified Lawyer"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+81366326672"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Transaction Lawyer"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Litigation, dispute resolution & risk management"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+49 211 4355 5125"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Global Head – HR Reporting and Analytics"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+911244530123"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+12128783083"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "Client Questionnaire Coordinator - Assistant Man"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+911244536114"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "+966114819798"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 MISSING BODY [#section_main]: source body "1-10"… not found in build. Source body copy not found in the build — confirm a rewrite vs a drop.
+  🟡 EXTRA [#section_main]: build body "31-40" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+442070062945" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+12029125923" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Senior Associate" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+442070062274" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+33144055183" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Lawyer" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Infrastructure" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+32 2 533 50 84" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+33144055474" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Associate" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+97145032664" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Lawyer" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+442070063334" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Associate" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+17138608693" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "Associate" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 EXTRA [#section_main]: build body "+12128783080" has no source source — Build copy with no source — invented/placeholder; confirm intended.
+  🟡 MISSING TITLE [#section_main]: source <a> title="A" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="B" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="C" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="D" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="E" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="F" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="G" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="H" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="I" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="J" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="K" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="L" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="M" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="N" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="O" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="P" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Q" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="R" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="S" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="T" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="U" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="V" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="W" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="X" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Y" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Z" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Fahad Abuhimed" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Fahad Abuhimed" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Max Alles" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Max Alles" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Astrid A. Kepper" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Astrid A. Kepper" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Suhail AbaAlkhayl" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Suhail AbaAlkhayl" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Ghulam Abbas" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Ghulam Abbas" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Sabir Abdullahi" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Sabir Abdullahi" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Ryokei Abe" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Ryokei Abe" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Clifford Chance, Tokyo" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Dr. Andrea Abele" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Dr. Andrea Abele" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Clifford Chance, Düsseldorf" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Bobby Abraham" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Bobby Abraham" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Arifa Abrahim (She/Her)" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Arifa Abrahim (She/Her)" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Shavi Abrol" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Shavi Abrol" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Yara Abushanan" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Yara Abushanan" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Riyadh (AS&H Clifford Chance)" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Clifford Chance, Amsterdam" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 MISSING TITLE [#section_main]: source <a> title="Riyadh (AS&H Clifford Chance)" has no build <a> with that title (build <a> titles: "Yusuke Abe", "Yusuke Abe", "Clifford Chance, Tokyo"). Authored text a user or assistive tech reads, dropped by the build — carry it over verbatim.
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <section> aria-label="Find a person results" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr Fahad Abuhimed" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr Fahad Abuhimed" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr. Max Alles" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Dr. Max Alles" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Sarah Ahmad" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Sarah Ahmad" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Jenny Ahn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Jenny Ahn" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Washington, DC" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Fola Ajayi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Fola Ajayi" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Timi Ajibola" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Timi Ajibola" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Paris" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Seline Akdeniz" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Seline Akdeniz" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Brussels" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Roman Akerib" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Roman Akerib" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Paris" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Hafsah Akhtar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Hafsah Akhtar" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Dubai" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Damilola Akinrele" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Damilola Akinrele" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Adebola Akisanya" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Adebola Akisanya" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, Houston" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Daniel Aklog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Daniel Aklog" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA TITLE [#section_main]: build <a> title="Clifford Chance, London" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).
+  🟡 EXTRA ARIA-LABEL [#section_main]: build <nav> aria-label="Results pages" has no source source. Build-only attribute — confirm it is intended (an unregistered change is a fidelity bug).

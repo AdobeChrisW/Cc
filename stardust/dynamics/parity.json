@@ -1,0 +1,153 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:dynamics",
+    "writtenAt": "2026-12-07T20:32:10.494Z"
+  },
+  "method": "Chrome rebuilt natively from the header contract; search, people search and sign-in kept on the source (interim, decisions named); martech scaffolded with every part disabled; RUM from the platform.",
+  "features": [
+    {
+      "id": "chrome-menu",
+      "feature": "header mega menus, mobile menu, filter popup",
+      "class": "M",
+      "pages": 100,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "7 mega panels, 9 primary nav items on home, listing and profile; chrome parity gated at 1440/360 (C-deliver)",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/home",
+          "selector": "header ul.mega",
+          "min": 7
+        },
+        {
+          "type": "dom-count",
+          "path": "/people-and-places/people/lawyers",
+          "selector": "header ul.mega",
+          "min": 7
+        },
+        {
+          "type": "dom-count",
+          "path": "/people-and-places/people/lawyers/ae/nader-koudsi",
+          "selector": "header ul.mega",
+          "min": 7
+        }
+      ]
+    },
+    {
+      "id": "chrome-search",
+      "feature": "header site search",
+      "class": "S",
+      "pages": 100,
+      "disposition": "index-backed",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "owner": "D1: the source site search indexes insights/news only (0 results for migrated people, e.g. Koudsi, Tirmizey, probed 2026-12-07); none of its corpus is in this 100-page scope, so a /query-index.json search over the migrated pages would answer differently. Interim: the header form submits to the source search.html. Decide whether the search corpus moves with a later wave.",
+      "verifiedBy": "form.site-search action https://www.cliffordchance.com/search.html on 3 archetypes",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/home",
+          "selector": "header form.site-search[action=\"https://www.cliffordchance.com/search.html\"] input[name=query]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "search-results-api",
+      "feature": "source search results API (search-2019)",
+      "class": "S",
+      "pages": 54,
+      "disposition": "data-fed",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "owner": "D1 datasource ownership",
+      "verifiedBy": "finder form action https://www.cliffordchance.com/search-2019.html on 3 archetypes",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/home",
+          "selector": "header form[action=\"https://www.cliffordchance.com/search-2019.html\"]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "people-search",
+      "feature": "people search (nav Search people, directory Find a person)",
+      "class": "S",
+      "pages": 45,
+      "disposition": "data-fed",
+      "reproducibility": "needs-business-decision",
+      "status": "interim",
+      "owner": "D2 people data (2,214 people) — move to a query index over people pages or keep on the source",
+      "verifiedBy": "#peoplesearchform on the listing and the nav people form, both submitting to the source people_and_places/people.html",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/people-and-places/people/lawyers",
+          "selector": "main form#peoplesearchform[action=\"https://www.cliffordchance.com/people_and_places/people.html\"]",
+          "min": 1
+        },
+        {
+          "type": "dom-count",
+          "path": "/home",
+          "selector": "header form[action=\"https://www.cliffordchance.com/people_and_places/people.html\"]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "client-sign-in",
+      "feature": "Okta client sign-in (Log in)",
+      "class": "F",
+      "pages": 100,
+      "disposition": "embed-passthrough",
+      "reproducibility": "needs-backend",
+      "status": "interim",
+      "owner": "D3 Okta redirect URIs for the new host",
+      "verifiedBy": "footer form → https://www.cliffordchance.com/client-portal.html on 3 archetypes",
+      "checks": [
+        {
+          "type": "dom-count",
+          "path": "/home",
+          "selector": "footer form[action=\"https://www.cliffordchance.com/client-portal.html\"]",
+          "min": 1
+        }
+      ]
+    },
+    {
+      "id": "data-layer",
+      "feature": "digitalData / dataLayer objects",
+      "class": "A",
+      "pages": 100,
+      "disposition": "static-snapshot",
+      "reproducibility": "self",
+      "status": "scaffolded-awaiting-owner",
+      "owner": "D4 — the data layer only feeds Launch/GTM, which stay off until the owner enables them in the martech contract; page metadata (title, description) carries its values",
+      "verifiedBy": "no tag fires while disabled (martech gate check)",
+      "checks": []
+    },
+    {
+      "id": "rum",
+      "feature": "EDS RUM",
+      "class": "T",
+      "pages": 100,
+      "disposition": "rebuild-native",
+      "reproducibility": "self",
+      "status": "done",
+      "verifiedBy": "aem.js RUM; no uncaught page errors on 3 archetypes",
+      "checks": [
+        {
+          "type": "no-page-errors",
+          "paths": [
+            "/home",
+            "/people-and-places/people/lawyers",
+            "/people-and-places/people/lawyers/ae/nader-koudsi"
+          ]
+        }
+      ]
+    }
+  ]
+}

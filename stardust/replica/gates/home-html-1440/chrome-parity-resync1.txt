@@ -1,0 +1,13 @@
+chrome-parity @ 1440px, tolerance 1px
+  live:  https://www.cliffordchance.com/home.html (live side from cache stardust/replica/gates/home-html-1440/chrome-live.json, probed 2026-12-07T11:44:18.487Z — delete the file to re-probe)
+  build: http://localhost:8796/home-html-proposed.html
+
+■ header: ✓ parity — 9 paired of 9/9 texts, 2/2 icons
+  region live:  header#header_main.header_whitecopy.header_deeper — outermost <header>, the one with the nav / most links of 2, box 0,0 1440×175; selector #header_main
+  region build: header#header_main.site-header — outermost <header>, box 0,0 1440×175; selector #header_main
+
+■ footer: ✓ parity — 21 paired of 21/21 texts, 1/1 icons
+  region live:  footer#footer_main — outermost <footer>, box 0,2221 1440×1332; selector #footer_main
+  region build: footer#footer_main.site-footer — outermost <footer>, box 0,2221 1440×1332; selector #footer_main
+
+✓ chrome parity within tolerance — run crop-compare (pass bar item 5) to confirm in pixels.

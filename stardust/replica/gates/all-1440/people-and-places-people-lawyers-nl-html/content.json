@@ -1,0 +1,7549 @@
+{
+ "_provenance": {
+  "writtenBy": "content-presence.mjs",
+  "at": "2026-12-07T18:32:12.053Z",
+  "width": 1440,
+  "variable": [],
+  "tier": "chrome"
+ },
+ "origin": {
+  "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/nl.html",
+  "at": "2026-12-07T18:32:11.833Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2627,
+  "root": "main#okta-sign-in",
+  "items": [
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#div_fixed_header > h1",
+    "x": 70,
+    "y": 1,
+    "w": 1300,
+    "h": 174,
+    "level": 1,
+    "text": "clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#div_fixed_header > h1 > a",
+    "x": 70,
+    "y": 57,
+    "w": 1220,
+    "h": 31,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "h1 > a > img.header_logo",
+    "x": 70,
+    "y": 57,
+    "w": 328,
+    "h": 31,
+    "text": "clifford chance",
+    "file": "CC_Logo_Main"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_0 > a.selected",
+    "x": 142,
+    "y": 116,
+    "w": 113,
+    "h": 59,
+    "text": "people & places",
+    "href": "/people_and_places.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_1 > a",
+    "x": 287,
+    "y": 116,
+    "w": 67,
+    "h": 59,
+    "text": "expertise",
+    "href": "/expertise.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_2 > a",
+    "x": 386,
+    "y": 116,
+    "w": 55,
+    "h": 59,
+    "text": "insights",
+    "href": "/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_3 > a",
+    "x": 473,
+    "y": 116,
+    "w": 62,
+    "h": 59,
+    "text": "briefings",
+    "href": "/briefings.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_4 > a",
+    "x": 568,
+    "y": 116,
+    "w": 77,
+    "h": 59,
+    "text": "innovation",
+    "href": "/innovation-hub/innovation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_5 > a",
+    "x": 677,
+    "y": 116,
+    "w": 65,
+    "h": 59,
+    "text": "about us",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_6 > a",
+    "x": 774,
+    "y": 116,
+    "w": 54,
+    "h": 59,
+    "text": "careers",
+    "href": "/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#nav_primary_li_7 > a",
+    "x": 861,
+    "y": 116,
+    "w": 88,
+    "h": 59,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.nav_primary_ul_level_1 > li#li_search_2020 > a",
+    "x": 980,
+    "y": 111,
+    "w": 20,
+    "h": 21,
+    "text": "search",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div.div_image_container > img#img_main",
+    "x": 70,
+    "y": 175,
+    "w": 1300,
+    "h": 340,
+    "text": "people & places",
+    "file": "people-and-places-2520x680"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > div#header_h2_h3 > h2",
+    "x": 142,
+    "y": 239,
+    "w": 710,
+    "h": 53,
+    "level": 2,
+    "text": "people & places"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.peopledirectory.section > aside#aside_main > h1#h1_peoplesearch",
+    "x": 900,
+    "y": 665,
+    "w": 390,
+    "h": 40,
+    "level": 1,
+    "text": "find a person"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > label.searchlabel",
+    "x": 910,
+    "y": 715,
+    "w": 280,
+    "h": 16,
+    "text": "First name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > label.searchlabel",
+    "x": 910,
+    "y": 781,
+    "w": 280,
+    "h": 16,
+    "text": "Surname"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > label.searchlabel",
+    "x": 910,
+    "y": 847,
+    "w": 280,
+    "h": 16,
+    "text": "Sectors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > select#industry",
+    "x": 910,
+    "y": 873,
+    "w": 370,
+    "h": 25,
+    "label": "sectors",
+    "value": "all",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > label.searchlabel",
+    "x": 910,
+    "y": 908,
+    "w": 280,
+    "h": 16,
+    "text": "Offices"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.searchfieldswrapper > div.namestyle > select#location",
+    "x": 910,
+    "y": 934,
+    "w": 370,
+    "h": 25,
+    "label": "offices",
+    "value": "all",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.atozwrapper > div.atozheading > p",
+    "x": 910,
+    "y": 989,
+    "w": 280,
+    "h": 16,
+    "text": "Browse alphabetically by surname"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-lft-brd > a.azlink",
+    "x": 910,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "a",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 941,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "b",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 972,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "c",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1003,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "d",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1034,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "e",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1065,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "f",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1096,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "g",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-lft-brd > a.azlink",
+    "x": 1127,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "h",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1158,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "i",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 910,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "j",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 941,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "k",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 972,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "l",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1003,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "m",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1034,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "n",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-lft-brd > a.azlink",
+    "x": 1065,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "o",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1096,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "p",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1127,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "q",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 1158,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "r",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 910,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "s",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 941,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "t",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li > a.azlink",
+    "x": 972,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "u",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-lft-brd.no-btm-brd > a.azlink",
+    "x": 1003,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "v",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-btm-brd > a.azlink",
+    "x": 1034,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "w",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-btm-brd > a.azlink",
+    "x": 1065,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "x",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-btm-brd > a.azlink",
+    "x": 1096,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "y",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul.browse-people.cf > li.no-btm-brd > a.azlink",
+    "x": 1127,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "z",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#menu > li.activeTab > a#partnersTab",
+    "x": 150,
+    "y": 610,
+    "w": 120,
+    "h": 36,
+    "text": "partners (726)",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#menu > li > a#counselsTab",
+    "x": 271,
+    "y": 610,
+    "w": 310,
+    "h": 36,
+    "text": "senior lawyers and consultants (430)",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#menu > li > a#lawyersTab",
+    "x": 582,
+    "y": 610,
+    "w": 270,
+    "h": 36,
+    "text": "associates and executives (2216)",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#menu > li > a#othersTab",
+    "x": 853,
+    "y": 610,
+    "w": 220,
+    "h": 36,
+    "text": "business management (100)",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#peopledirectory1 > header.header_results > p",
+    "x": 150,
+    "y": 676,
+    "w": 131,
+    "h": 16,
+    "text": "Results of"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#peopledirectory1 > header.header_results > select#page-items",
+    "x": 689,
+    "y": 666,
+    "w": 146,
+    "h": 27,
+    "label": "search results per page",
+    "value": "10 results per page",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 718,
+    "w": 120,
+    "h": 120,
+    "text": "yusuke abe",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 726,
+    "w": 168,
+    "h": 140,
+    "text": "yusuke abe",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 703,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "yusuke abe managing partner, tokyo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 703,
+    "w": 685,
+    "h": 30,
+    "text": "yusuke abe managing partner, tokyo",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 823,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 736,
+    "w": 181,
+    "h": 16,
+    "text": "office clifford chance, tokyo",
+    "href": "/people_and_places/places/asia_pacific/japan.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 755,
+    "w": 685,
+    "h": 22,
+    "text": "+81366326332"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 780,
+    "w": 82,
+    "h": 16,
+    "text": "email yusuke",
+    "href": "yusuke.abe@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 869,
+    "w": 120,
+    "h": 120,
+    "text": "robin abraham",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 877,
+    "w": 168,
+    "h": 140,
+    "text": "robin abraham",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 854,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "robin abraham partner, executive committee member"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 854,
+    "w": 685,
+    "h": 30,
+    "text": "robin abraham partner, executive committee member",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 974,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 887,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 906,
+    "w": 685,
+    "h": 22,
+    "text": "+442070062626"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 931,
+    "w": 74,
+    "h": 16,
+    "text": "email robin",
+    "href": "robin.abraham@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1020,
+    "w": 120,
+    "h": 120,
+    "text": "fahad abuhimed",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1028,
+    "w": 168,
+    "h": 140,
+    "text": "fahad abuhimed",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1005,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "dr fahad abuhimed managing partner, as&h clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1005,
+    "w": 685,
+    "h": 30,
+    "text": "dr fahad abuhimed managing partner, as&h clifford chance",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1125,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1038,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1057,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819750"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1082,
+    "w": 76,
+    "h": 16,
+    "text": "email fahad",
+    "href": "fahad.abuhimed@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1171,
+    "w": 120,
+    "h": 120,
+    "text": "julian acratopulo",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1179,
+    "w": 168,
+    "h": 140,
+    "text": "julian acratopulo",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1156,
+    "w": 685,
+    "h": 50,
+    "level": 1,
+    "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sector"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1156,
+    "w": 685,
+    "h": 50,
+    "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sect",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1276,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1209,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1228,
+    "w": 685,
+    "h": 22,
+    "text": "+442070068708"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1253,
+    "w": 73,
+    "h": 16,
+    "text": "email julian",
+    "href": "julian.acratopulo@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1322,
+    "w": 120,
+    "h": 120,
+    "text": "charles adams",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1330,
+    "w": 168,
+    "h": 140,
+    "text": "charles adams",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1307,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "charles adams global managing partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1307,
+    "w": 685,
+    "h": 30,
+    "text": "charles adams global managing partner",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1427,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1340,
+    "w": 178,
+    "h": 16,
+    "text": "office clifford chance, milan",
+    "href": "/people_and_places/people/offices/milan.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1359,
+    "w": 685,
+    "h": 22,
+    "text": "+3902806341"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1384,
+    "w": 85,
+    "h": 16,
+    "text": "email charles",
+    "href": "Astrella.Kaye@CliffordChance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1473,
+    "w": 120,
+    "h": 120,
+    "text": "aysh ahmed chaudhry",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1481,
+    "w": 168,
+    "h": 140,
+    "text": "aysh ahmed chaudhry",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1458,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "aysh ahmed chaudhry partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1458,
+    "w": 685,
+    "h": 30,
+    "text": "aysh ahmed chaudhry partner",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1578,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1491,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1510,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819753"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1535,
+    "w": 68,
+    "h": 16,
+    "text": "email aysh",
+    "href": "aysh.chaudhry@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1624,
+    "w": 120,
+    "h": 120,
+    "text": "imogen ainsworth",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1632,
+    "w": 168,
+    "h": 140,
+    "text": "imogen ainsworth",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1609,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "imogen ainsworth partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1609,
+    "w": 685,
+    "h": 30,
+    "text": "imogen ainsworth partner",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1729,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1642,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1661,
+    "w": 685,
+    "h": 22,
+    "text": "+442070062184"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1686,
+    "w": 85,
+    "h": 16,
+    "text": "email imogen",
+    "href": "imogen.ainsworth@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1775,
+    "w": 120,
+    "h": 120,
+    "text": "abdullah alajlan",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1783,
+    "w": 168,
+    "h": 140,
+    "text": "abdullah alajlan",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1760,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "abdullah alajlan partner, head of dispute resolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1760,
+    "w": 685,
+    "h": 30,
+    "text": "abdullah alajlan partner, head of dispute resolution",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 1880,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1793,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1812,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819715"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1837,
+    "w": 94,
+    "h": 16,
+    "text": "email abdullah",
+    "href": "abdullah.alajlan@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 1926,
+    "w": 120,
+    "h": 120,
+    "text": "alwaleed albazaie",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 1934,
+    "w": 168,
+    "h": 140,
+    "text": "alwaleed albazaie",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 1911,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "alwaleed albazaie partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 1911,
+    "w": 685,
+    "h": 30,
+    "text": "alwaleed albazaie partner",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 2031,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 1944,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 1963,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819752"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 1988,
+    "w": 95,
+    "h": 16,
+    "text": "email alwaleed",
+    "href": "alwaleed.albazaie@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > a",
+    "x": 150,
+    "y": 2077,
+    "w": 120,
+    "h": 120,
+    "text": "sultan alfayez",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > a > img",
+    "x": 122,
+    "y": 2085,
+    "w": 168,
+    "h": 140,
+    "text": "sultan alfayez",
+    "file": "original"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > h1",
+    "x": 150,
+    "y": 2062,
+    "w": 685,
+    "h": 30,
+    "level": 1,
+    "text": "sultan alfayez partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > h1 > a",
+    "x": 150,
+    "y": 2062,
+    "w": 685,
+    "h": 30,
+    "text": "sultan alfayez partner",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p.p_contact_link > a.icon_profile",
+    "x": 695,
+    "y": 2182,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a",
+    "x": 285,
+    "y": 2095,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.article_result > p",
+    "x": 150,
+    "y": 2114,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819714"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "article.article_result > p > a.space_before_10",
+    "x": 285,
+    "y": 2139,
+    "w": 77,
+    "h": 16,
+    "text": "email sultan",
+    "href": "sultan.alfayez@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li.activeTab > a",
+    "x": 160,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "1",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 195,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "2",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 230,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "3",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 265,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "4",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 300,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "5",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "div.resultListFooter > ul > li",
+    "x": 335,
+    "y": 2223,
+    "w": 8,
+    "h": 30,
+    "text": "..."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 348,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "72",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 383,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "73",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": false,
+    "path": "ul > li > a.a_previous_next",
+    "x": 418,
+    "y": 2223,
+    "w": 24,
+    "h": 30,
+    "text": "next",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section#section_tkosp > div.page_container > h2#h2_tkosp_button",
+    "x": 1237,
+    "y": 0,
+    "w": 61,
+    "h": 137,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page_container > h2#h2_tkosp_button > a#a_tkosp_button",
+    "x": 1237,
+    "y": 114,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Client Portal",
+    "x": 142,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Toolkit",
+    "x": 339,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "financial markets toolkit",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Insights",
+    "x": 536,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "talking tech insights",
+    "href": "/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_tkosp_toolkits_list > li > a#Blogs",
+    "x": 732,
+    "y": -380,
+    "w": 176,
+    "h": 117,
+    "text": "blogs",
+    "href": "/insights/resources/blogs.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "span.o-form-input-name-remember > div.custom-checkbox > label",
+    "x": 1065,
+    "y": -227,
+    "w": 85,
+    "h": 16,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "form#form19 > div.o-form-button-bar > input#okta-signin-submit",
+    "x": 1029,
+    "y": -180,
+    "w": 269,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.primary-auth-container > a.undefined.default-custom-button",
+    "x": 1029,
+    "y": -108,
+    "w": 269,
+    "h": 16,
+    "text": "clifford chance sign-in",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.primary-auth > div.auth-footer > a.link.help",
+    "x": 1101,
+    "y": -80,
+    "w": 124,
+    "h": 16,
+    "text": "need help signing in?",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > span.registration-label",
+    "x": 1072,
+    "y": -52,
+    "w": 140,
+    "h": 16,
+    "text": "Don't have an account?"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": true,
+    "path": "div.registration-container > div.content-container > a.registration-link",
+    "x": 1212,
+    "y": -52,
+    "w": 43,
+    "h": 16,
+    "text": "sign up",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_0 > a",
+    "x": 620,
+    "y": 2330,
+    "w": 59,
+    "h": 18,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_1 > a",
+    "x": 620,
+    "y": 2370,
+    "w": 89,
+    "h": 18,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_2 > a",
+    "x": 620,
+    "y": 2410,
+    "w": 118,
+    "h": 18,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_3 > a",
+    "x": 620,
+    "y": 2450,
+    "w": 146,
+    "h": 18,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_4 > a",
+    "x": 620,
+    "y": 2490,
+    "w": 82,
+    "h": 18,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_5 > a",
+    "x": 620,
+    "y": 2530,
+    "w": 77,
+    "h": 18,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_6 > a",
+    "x": 870,
+    "y": 2330,
+    "w": 158,
+    "h": 18,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_7 > a",
+    "x": 870,
+    "y": 2370,
+    "w": 122,
+    "h": 18,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_8 > a",
+    "x": 870,
+    "y": 2410,
+    "w": 140,
+    "h": 18,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_9 > a",
+    "x": 870,
+    "y": 2450,
+    "w": 52,
+    "h": 18,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul#ul_footer > li#nav_footer_li_10 > a",
+    "x": 870,
+    "y": 2490,
+    "w": 71,
+    "h": 18,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "footer#footer_main > div.page_container > p.li_copyright",
+    "x": 1110,
+    "y": 2331,
+    "w": 170,
+    "h": 24,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 1,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 168,
+    "controls": 122,
+    "total": 1
+   },
+   "groups": [
+    {
+     "kind": "TEXT HIDDEN",
+     "advisory": false,
+     "n": 1,
+     "clipper": "li#li_search_2020",
+     "path": "nav.nav_primary > ul.nav_primary_ul_level_1 > li#li_search_2020 > a",
+     "text": "search",
+     "cutMin": 18,
+     "cutMax": 18
+    }
+   ]
+  }
+ },
+ "eds": {
+  "url": "https://main--1b59072c--aemcoder.aem.live/people-and-places/people/lawyers/nl",
+  "at": "2026-12-07T18:32:09.348Z",
+  "status": 200,
+  "settlePasses": 2,
+  "docH": 2627,
+  "root": "main#startcontent",
+  "items": [
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.site-header-bar > div.site-header-brand > a",
+    "x": 70,
+    "y": 57,
+    "w": 1220,
+    "h": 31,
+    "text": "clifford chance",
+    "href": "/"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "a > picture > img",
+    "x": 70,
+    "y": 57,
+    "w": 328,
+    "h": 31,
+    "text": "clifford chance",
+    "file": "media_1c8d67ea4591ba4841cefc597871a405ed"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.is-current.has-panel",
+    "x": 142,
+    "y": 116,
+    "w": 113,
+    "h": 59,
+    "text": "people & places",
+    "href": "/people_and_places.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 287,
+    "y": 116,
+    "w": 67,
+    "h": 59,
+    "text": "expertise",
+    "href": "/expertise.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 386,
+    "y": 116,
+    "w": 55,
+    "h": 59,
+    "text": "insights",
+    "href": "/insights.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a",
+    "x": 473,
+    "y": 116,
+    "w": 62,
+    "h": 59,
+    "text": "briefings",
+    "href": "/briefings.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 568,
+    "y": 116,
+    "w": 77,
+    "h": 59,
+    "text": "innovation",
+    "href": "/innovation-hub/innovation.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 677,
+    "y": 116,
+    "w": 65,
+    "h": 59,
+    "text": "about us",
+    "href": "/about_us.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 774,
+    "y": 116,
+    "w": 54,
+    "h": 59,
+    "text": "careers",
+    "href": "/careers.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li > a.has-panel",
+    "x": 861,
+    "y": 116,
+    "w": 88,
+    "h": 59,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul > li.nav-search > a",
+    "x": 980,
+    "y": 111,
+    "w": 20,
+    "h": 21,
+    "text": "search",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.marquee-media > picture > img",
+    "x": 70,
+    "y": 175,
+    "w": 1300,
+    "h": 340,
+    "text": "people & places",
+    "file": "media_159399f64d9c42f462909d2b08051f1ec3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.page-container > div.marquee-title > h2#people--places",
+    "x": 142,
+    "y": 239,
+    "w": 710,
+    "h": 53,
+    "level": 2,
+    "text": "people & places"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside#aside_main > div.finder-title > h1#find-a-person",
+    "x": 900,
+    "y": 665,
+    "w": 390,
+    "h": 40,
+    "level": 1,
+    "text": "find a person"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#peoplesearchform > label > p",
+    "x": 910,
+    "y": 715,
+    "w": 280,
+    "h": 16,
+    "text": "First name"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#peoplesearchform > label > p",
+    "x": 910,
+    "y": 781,
+    "w": 280,
+    "h": 16,
+    "text": "Surname"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#peoplesearchform > label > p",
+    "x": 910,
+    "y": 847,
+    "w": 280,
+    "h": 16,
+    "text": "Sectors"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside#aside_main > form#peoplesearchform > select#pf-tags",
+    "x": 910,
+    "y": 873,
+    "w": 370,
+    "h": 25,
+    "label": "sectors",
+    "value": "all",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#peoplesearchform > label > p",
+    "x": 910,
+    "y": 908,
+    "w": 280,
+    "h": 16,
+    "text": "Offices"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "aside#aside_main > form#peoplesearchform > select#pf-office",
+    "x": 910,
+    "y": 934,
+    "w": 370,
+    "h": 25,
+    "label": "offices",
+    "value": "all",
+    "via": "select"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "form#peoplesearchform > div.atoz > p",
+    "x": 910,
+    "y": 989,
+    "w": 280,
+    "h": 16,
+    "text": "Browse alphabetically by surname"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 910,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "a",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 941,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "b",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 972,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "c",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1003,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "d",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1034,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "e",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1065,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "f",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1096,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "g",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1127,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "h",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1158,
+    "y": 1006,
+    "w": 30,
+    "h": 30,
+    "text": "i",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 910,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "j",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 941,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "k",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 972,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "l",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1003,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "m",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1034,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "n",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1065,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "o",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1096,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "p",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1127,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "q",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1158,
+    "y": 1037,
+    "w": 30,
+    "h": 30,
+    "text": "r",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 910,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "s",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 941,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "t",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 972,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "u",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1003,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "v",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1034,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "w",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1065,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "x",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1096,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "y",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 1127,
+    "y": 1068,
+    "w": 30,
+    "h": 30,
+    "text": "z",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results-tabs > li > a#pf-tab-1",
+    "x": 150,
+    "y": 610,
+    "w": 120,
+    "h": 36,
+    "text": "partners (726)",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > a#pf-tab-1 > h2#partners-726",
+    "x": 150,
+    "y": 620,
+    "w": 120,
+    "h": 16,
+    "level": 2,
+    "text": "partners (726)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results-tabs > li > a#pf-tab-2",
+    "x": 271,
+    "y": 610,
+    "w": 310,
+    "h": 36,
+    "text": "senior lawyers and consultants (430)",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > a#pf-tab-2 > h2#senior-lawyers-and-consultants-430",
+    "x": 271,
+    "y": 620,
+    "w": 310,
+    "h": 16,
+    "level": 2,
+    "text": "senior lawyers and consultants (430)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results-tabs > li > a#pf-tab-3",
+    "x": 582,
+    "y": 610,
+    "w": 270,
+    "h": 36,
+    "text": "associates and executives (2215)",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > a#pf-tab-3 > h2#associates-and-executives-2215",
+    "x": 582,
+    "y": 620,
+    "w": 270,
+    "h": 16,
+    "level": 2,
+    "text": "associates and executives (2215)"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul.results-tabs > li > a#pf-tab-4",
+    "x": 853,
+    "y": 610,
+    "w": 220,
+    "h": 36,
+    "text": "business management (100)",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "li > a#pf-tab-4 > h2#business-management-100",
+    "x": 853,
+    "y": 620,
+    "w": 220,
+    "h": 16,
+    "level": 2,
+    "text": "business management (100)"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > div.results-head > p",
+    "x": 150,
+    "y": 676,
+    "w": 131,
+    "h": 16,
+    "text": "Results of"
+   },
+   {
+    "kind": "control",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > div.results-head > select#pf-size-1",
+    "x": 689,
+    "y": 666,
+    "w": 146,
+    "h": 28,
+    "label": "search results per page",
+    "value": "10 results per page",
+    "via": "select"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 718,
+    "w": 120,
+    "h": 120,
+    "text": "yusuke abe",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 726,
+    "w": 168,
+    "h": 140,
+    "text": "yusuke abe",
+    "file": "media_14ec665106ece5e04fe94dfcefc782d784"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#yusuke-abe-managing-partner-tokyo",
+    "x": 150,
+    "y": 703,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "yusuke abe managing partner, tokyo"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#yusuke-abe-managing-partner-tokyo > a",
+    "x": 150,
+    "y": 703,
+    "w": 685,
+    "h": 30,
+    "text": "yusuke abe managing partner, tokyo",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 823,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/jp/yusuke_abe.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 736,
+    "w": 181,
+    "h": 16,
+    "text": "office clifford chance, tokyo",
+    "href": "/people_and_places/places/asia_pacific/japan.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 755,
+    "w": 685,
+    "h": 22,
+    "text": "+81366326332"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 780,
+    "w": 82,
+    "h": 16,
+    "text": "email yusuke",
+    "href": "yusuke.abe@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 869,
+    "w": 120,
+    "h": 120,
+    "text": "robin abraham",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 877,
+    "w": 168,
+    "h": 140,
+    "text": "robin abraham",
+    "file": "media_1c270fb5f243dfffe9249b2040acae80c3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#robin-abraham-partner-executive-committee-member",
+    "x": 150,
+    "y": 854,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "robin abraham partner, executive committee member"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#robin-abraham-partner-executive-committee-member > a",
+    "x": 150,
+    "y": 854,
+    "w": 685,
+    "h": 30,
+    "text": "robin abraham partner, executive committee member",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 974,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/robin_abraham.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 887,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 906,
+    "w": 685,
+    "h": 22,
+    "text": "+442070062626"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 931,
+    "w": 74,
+    "h": 16,
+    "text": "email robin",
+    "href": "robin.abraham@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1020,
+    "w": 120,
+    "h": 120,
+    "text": "fahad abuhimed",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1028,
+    "w": 168,
+    "h": 140,
+    "text": "fahad abuhimed",
+    "file": "media_1860b9bdf6727113c00999c48b9aabb972"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#dr-fahad-abuhimed-managing-partner-ash-clifford-chance",
+    "x": 150,
+    "y": 1005,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "dr fahad abuhimed managing partner, as&h clifford chance"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#dr-fahad-abuhimed-managing-partner-ash-clifford-chance > a",
+    "x": 150,
+    "y": 1005,
+    "w": 685,
+    "h": 30,
+    "text": "dr fahad abuhimed managing partner, as&h clifford chance",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1125,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/fahad-abuhimed.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1038,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1057,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819750"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1082,
+    "w": 76,
+    "h": 16,
+    "text": "email fahad",
+    "href": "fahad.abuhimed@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1171,
+    "w": 120,
+    "h": 120,
+    "text": "julian acratopulo",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1179,
+    "w": 168,
+    "h": 140,
+    "text": "julian acratopulo",
+    "file": "media_1ff86a7bfa9165a42a5b424845c92dfeab"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#julian-acratopulo-partner-co-head-of-the-industrials-transport--mobility-sector",
+    "x": 150,
+    "y": 1156,
+    "w": 685,
+    "h": 50,
+    "level": 3,
+    "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sector"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#julian-acratopulo-partner-co-head-of-the-industrials-transport--mobility-sector > a",
+    "x": 150,
+    "y": 1156,
+    "w": 685,
+    "h": 50,
+    "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sect",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1276,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/julian_acratopulo.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1209,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1228,
+    "w": 685,
+    "h": 22,
+    "text": "+442070068708"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1253,
+    "w": 73,
+    "h": 16,
+    "text": "email julian",
+    "href": "julian.acratopulo@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1322,
+    "w": 120,
+    "h": 120,
+    "text": "charles adams",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1330,
+    "w": 168,
+    "h": 140,
+    "text": "charles adams",
+    "file": "media_19847f1dbe97ead25e28b944a3214e46e3"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#charles-adams-global-managing-partner",
+    "x": 150,
+    "y": 1307,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "charles adams global managing partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#charles-adams-global-managing-partner > a",
+    "x": 150,
+    "y": 1307,
+    "w": 685,
+    "h": 30,
+    "text": "charles adams global managing partner",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1427,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/it/charles_adams.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1340,
+    "w": 179,
+    "h": 16,
+    "text": "office clifford chance, milan",
+    "href": "/people_and_places/people/offices/milan.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1359,
+    "w": 685,
+    "h": 22,
+    "text": "+3902806341"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1384,
+    "w": 85,
+    "h": 16,
+    "text": "email charles",
+    "href": "Astrella.Kaye@CliffordChance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1473,
+    "w": 120,
+    "h": 120,
+    "text": "aysh ahmed chaudhry",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1481,
+    "w": 168,
+    "h": 140,
+    "text": "aysh ahmed chaudhry",
+    "file": "media_137c0f04a34c63a3ad291c768e0bb389e7"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#aysh-ahmed-chaudhry-partner",
+    "x": 150,
+    "y": 1458,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "aysh ahmed chaudhry partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#aysh-ahmed-chaudhry-partner > a",
+    "x": 150,
+    "y": 1458,
+    "w": 685,
+    "h": 30,
+    "text": "aysh ahmed chaudhry partner",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1578,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/aysh-chaudhry.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1491,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1510,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819753"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1535,
+    "w": 68,
+    "h": 16,
+    "text": "email aysh",
+    "href": "aysh.chaudhry@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1624,
+    "w": 120,
+    "h": 120,
+    "text": "imogen ainsworth",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1632,
+    "w": 168,
+    "h": 140,
+    "text": "imogen ainsworth",
+    "file": "media_1a7103e9103fc3c59a1d2529e33c431371"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#imogen-ainsworth-partner",
+    "x": 150,
+    "y": 1609,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "imogen ainsworth partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#imogen-ainsworth-partner > a",
+    "x": 150,
+    "y": 1609,
+    "w": 685,
+    "h": 30,
+    "text": "imogen ainsworth partner",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1729,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/gb/imogen_ainsworth.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1642,
+    "w": 192,
+    "h": 16,
+    "text": "office clifford chance, london",
+    "href": "/people_and_places/places/europe/united_kingdom.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1661,
+    "w": 685,
+    "h": 22,
+    "text": "+442070062184"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1686,
+    "w": 85,
+    "h": 16,
+    "text": "email imogen",
+    "href": "imogen.ainsworth@cliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1775,
+    "w": 120,
+    "h": 120,
+    "text": "abdullah alajlan",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1783,
+    "w": 168,
+    "h": 140,
+    "text": "abdullah alajlan",
+    "file": "media_123c4613ab29430002e9c8c4f91d29a0da"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#abdullah-alajlan-partner-head-of-dispute-resolution",
+    "x": 150,
+    "y": 1760,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "abdullah alajlan partner, head of dispute resolution"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#abdullah-alajlan-partner-head-of-dispute-resolution > a",
+    "x": 150,
+    "y": 1760,
+    "w": 685,
+    "h": 30,
+    "text": "abdullah alajlan partner, head of dispute resolution",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 1880,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/abdullah-alajlan.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1793,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1812,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819715"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1837,
+    "w": 94,
+    "h": 16,
+    "text": "email abdullah",
+    "href": "abdullah.alajlan@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 1926,
+    "w": 120,
+    "h": 120,
+    "text": "alwaleed albazaie",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 1934,
+    "w": 168,
+    "h": 140,
+    "text": "alwaleed albazaie",
+    "file": "media_140be68a93930058a57e701921f4a4a385"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#alwaleed-albazaie-partner",
+    "x": 150,
+    "y": 1911,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "alwaleed albazaie partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#alwaleed-albazaie-partner > a",
+    "x": 150,
+    "y": 1911,
+    "w": 685,
+    "h": 30,
+    "text": "alwaleed albazaie partner",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 2031,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/alwaleed-albazaie.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1944,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 1963,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819752"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 1988,
+    "w": 95,
+    "h": 16,
+    "text": "email alwaleed",
+    "href": "alwaleed.albazaie@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div#peopledirectory1 > article.person > a.person-photo",
+    "x": 150,
+    "y": 2077,
+    "w": 120,
+    "h": 120,
+    "text": "sultan alfayez",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "image",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "a.person-photo > picture > img",
+    "x": 122,
+    "y": 2085,
+    "w": 168,
+    "h": 140,
+    "text": "sultan alfayez",
+    "file": "media_1061aac83e354b46ae2efaad3d8fa91ac4"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-name > h3#sultan-alfayez-partner",
+    "x": 150,
+    "y": 2062,
+    "w": 685,
+    "h": 30,
+    "level": 3,
+    "text": "sultan alfayez partner"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-name > h3#sultan-alfayez-partner > a",
+    "x": 150,
+    "y": 2062,
+    "w": 685,
+    "h": 30,
+    "text": "sultan alfayez partner",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-profile > a",
+    "x": 695,
+    "y": 2182,
+    "w": 140,
+    "h": 30,
+    "text": "see my full profile",
+    "href": "/people_and_places/people/partners/sa/sultan-alfayez.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 2095,
+    "w": 233,
+    "h": 16,
+    "text": "office riyadh (as&h clifford chance)",
+    "href": "/people_and_places/places/middle_east/saudi_arabia.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "article.person > div.person-details > p",
+    "x": 150,
+    "y": 2114,
+    "w": 685,
+    "h": 22,
+    "text": "+966114819714"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "div.person-details > p > a",
+    "x": 285,
+    "y": 2139,
+    "w": 77,
+    "h": 16,
+    "text": "email sultan",
+    "href": "sultan.alfayez@ashcliffordchance.com"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 160,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "1",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 195,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "2",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 230,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "3",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 265,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "4",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 300,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "5",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "nav.pager > ul > li",
+    "x": 335,
+    "y": 2223,
+    "w": 8,
+    "h": 30,
+    "text": "..."
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 348,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "72",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 383,
+    "y": 2223,
+    "w": 30,
+    "h": 30,
+    "text": "73",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": true,
+    "inChrome": false,
+    "path": "ul > li > a",
+    "x": 418,
+    "y": 2223,
+    "w": 24,
+    "h": 30,
+    "text": "next",
+    "href": "/people_and_places/people.html"
+   },
+   {
+    "kind": "heading",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "section.login-strip > div.page-container > h2#log-in",
+    "x": 1237,
+    "y": 0,
+    "w": 61,
+    "h": 137,
+    "level": 2,
+    "text": "log in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.page-container > h2#log-in > a",
+    "x": 1237,
+    "y": 114,
+    "w": 61,
+    "h": 23,
+    "text": "log in",
+    "href": "/people-and-places/people/lawyers/nl"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 142,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "client portal",
+    "href": "/client-portal.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 339,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "financial markets toolkit",
+    "href": "/"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 536,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "talking tech insights",
+    "href": "/insights/resources/hubs-and-toolkits/talking-tech/en/home.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.login-strip-tools > li > a",
+    "x": 732,
+    "y": -380,
+    "w": 173,
+    "h": 80,
+    "text": "blogs",
+    "href": "/insights/resources/blogs.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -392,
+    "w": 340,
+    "h": 16,
+    "text": "Username"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -304,
+    "w": 340,
+    "h": 16,
+    "text": "Password"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > label",
+    "x": 1006,
+    "y": -216,
+    "w": 340,
+    "h": 17,
+    "text": "Remember me"
+   },
+   {
+    "kind": "button",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div.login-strip-signin > form > input",
+    "x": 1006,
+    "y": -175,
+    "w": 340,
+    "h": 48,
+    "text": "sign in"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2330,
+    "w": 59,
+    "h": 18,
+    "text": "sitemap",
+    "href": "/sitemap.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2370,
+    "w": 89,
+    "h": 18,
+    "text": "accessibility",
+    "href": "/Legal_statements/accessibility.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2410,
+    "w": 118,
+    "h": 18,
+    "text": "alumni network",
+    "href": "/alumni_network.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2450,
+    "w": 146,
+    "h": 18,
+    "text": "attorney advertising",
+    "href": "/Legal_statements/attorney-advertising.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2490,
+    "w": 82,
+    "h": 18,
+    "text": "complaints",
+    "href": "/Legal_statements/complaints.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 620,
+    "y": 2530,
+    "w": 77,
+    "h": 18,
+    "text": "contact us",
+    "href": "/contact.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 2330,
+    "w": 158,
+    "h": 18,
+    "text": "illegal use of our name",
+    "href": "/Legal_statements/illegal_use_of_our_name.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 2370,
+    "w": 122,
+    "h": 18,
+    "text": "legal statements",
+    "href": "/Legal_statements.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 2410,
+    "w": 140,
+    "h": 18,
+    "text": "modern slavery act",
+    "href": "/Legal_statements/modern-slavery-act.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 2450,
+    "w": 52,
+    "h": 18,
+    "text": "privacy",
+    "href": "/Legal_statements/privacy_statement.html"
+   },
+   {
+    "kind": "link",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "ul.footer-legal-links > li > a",
+    "x": 870,
+    "y": 2490,
+    "w": 71,
+    "h": 18,
+    "text": "subscribe",
+    "href": "/Legal_statements/subscribe.html"
+   },
+   {
+    "kind": "text",
+    "state": "visible",
+    "variable": false,
+    "inRoot": false,
+    "inChrome": true,
+    "path": "div#footer_main > div.page-container.footer-legal > p.footer-legal-copy",
+    "x": 1110,
+    "y": 2331,
+    "w": 170,
+    "h": 24,
+    "text": "© 2026 Clifford Chance"
+   }
+  ],
+  "clip": {
+   "counts": {
+    "textClipped": 0,
+    "textHidden": 0,
+    "controlHidden": 0,
+    "controlClipped": 0,
+    "clamped": 0,
+    "collapsed": 0,
+    "scrollHidden": 0,
+    "horizontal": 0,
+    "offPage": 1,
+    "textNodes": 167,
+    "controls": 119,
+    "total": 0
+   },
+   "groups": [],
+   "findings": []
+  }
+ },
+ "bands": [
+  {
+   "index": 0,
+   "heading": "(top)",
+   "variable": false,
+   "origin": {
+    "link": 0,
+    "button": 0,
+    "text": 0,
+    "image": 0
+   },
+   "eds": {
+    "link": 88,
+    "linkHidden": 0,
+    "button": 0,
+    "buttonHidden": 0,
+    "text": 17,
+    "textHidden": 0,
+    "image": 11,
+    "imageHidden": 0
+   },
+   "findings": [
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "EXTRA LINK",
+    "COUNT TEXT",
+    "COUNT IMAGES"
+   ]
+  }
+ ],
+ "findings": [
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"people & places\" (y 239) has no origin heading",
+   "text": "people & places"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"partners (726)\" (y 620) has no origin heading",
+   "text": "partners (726)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"senior lawyers and consultants (430)\" (y 620) has no origin heading",
+   "text": "senior lawyers and consultants (430)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"associates and executives (2215)\" (y 620) has no origin heading",
+   "text": "associates and executives (2215)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h2 \"business management (100)\" (y 620) has no origin heading",
+   "text": "business management (100)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h1 \"find a person\" (y 665) has no origin heading",
+   "text": "find a person"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"yusuke abe managing partner, tokyo\" (y 703) has no origin heading",
+   "text": "yusuke abe managing partner, tokyo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"robin abraham partner, executive committee member\" (y 854) has no origin heading",
+   "text": "robin abraham partner, executive committee member"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"dr fahad abuhimed managing partner, as&h clifford chance\" (y 1005) has no origin heading",
+   "text": "dr fahad abuhimed managing partner, as&h clifford chance"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"julian acratopulo partner, co-head of the industrials, transport & mobility sector\" (y 1156) has no origin heading",
+   "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sector"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"charles adams global managing partner\" (y 1307) has no origin heading",
+   "text": "charles adams global managing partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"aysh ahmed chaudhry partner\" (y 1458) has no origin heading",
+   "text": "aysh ahmed chaudhry partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"imogen ainsworth partner\" (y 1609) has no origin heading",
+   "text": "imogen ainsworth partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"abdullah alajlan partner, head of dispute resolution\" (y 1760) has no origin heading",
+   "text": "abdullah alajlan partner, head of dispute resolution"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"alwaleed albazaie partner\" (y 1911) has no origin heading",
+   "text": "alwaleed albazaie partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA HEADING",
+   "msg": "served h3 \"sultan alfayez partner\" (y 2062) has no origin heading",
+   "text": "sultan alfayez partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"a\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "a"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"b\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "b"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"c\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "c"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"d\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "d"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"e\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "e"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"f\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "f"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"g\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "g"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"h\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "h"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"i\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "i"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"j\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "j"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"k\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "k"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"l\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "l"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"m\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "m"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"n\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "n"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"o\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "o"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"p\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "p"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"q\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "q"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"r\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "r"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"s\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "s"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"t\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "t"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"u\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "u"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"v\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "v"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"w\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "w"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"x\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "x"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"y\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "y"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"z\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "z"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"partners (726)\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "partners (726)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"senior lawyers and consultants (430)\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "senior lawyers and consultants (430)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"associates and executives (2215)\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "associates and executives (2215)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"business management (100)\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "business management (100)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"yusuke abe\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "yusuke abe"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"yusuke abe managing partner, tokyo\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "yusuke abe managing partner, tokyo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×10 \"see my full profile\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 10,
+   "text": "see my full profile"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"office clifford chance, tokyo\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "office clifford chance, tokyo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email yusuke\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email yusuke"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"robin abraham\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "robin abraham"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"robin abraham partner, executive committee member\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "robin abraham partner, executive committee member"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×3 \"office clifford chance, london\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 3,
+   "text": "office clifford chance, london"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email robin\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email robin"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"fahad abuhimed\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "fahad abuhimed"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"dr fahad abuhimed managing partner, as&h clifford chance\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "dr fahad abuhimed managing partner, as&h clifford chance"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "×5 \"office riyadh (as&h clifford chance)\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 5,
+   "text": "office riyadh (as&h clifford chance)"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email fahad\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email fahad"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"julian acratopulo\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "julian acratopulo"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"julian acratopulo partner, co-head of the industrials, transport & mobility sect\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "julian acratopulo partner, co-head of the industrials, transport & mobility sect"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email julian\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email julian"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"charles adams\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "charles adams"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"charles adams global managing partner\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "charles adams global managing partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"office clifford chance, milan\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "office clifford chance, milan"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email charles\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email charles"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"aysh ahmed chaudhry\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "aysh ahmed chaudhry"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"aysh ahmed chaudhry partner\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "aysh ahmed chaudhry partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email aysh\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email aysh"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"imogen ainsworth\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "imogen ainsworth"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"imogen ainsworth partner\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "imogen ainsworth partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email imogen\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email imogen"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"abdullah alajlan\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "abdullah alajlan"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"abdullah alajlan partner, head of dispute resolution\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "abdullah alajlan partner, head of dispute resolution"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email abdullah\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email abdullah"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"alwaleed albazaie\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "alwaleed albazaie"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"alwaleed albazaie partner\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "alwaleed albazaie partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email alwaleed\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email alwaleed"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"sultan alfayez\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "sultan alfayez"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"sultan alfayez partner\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "sultan alfayez partner"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"email sultan\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "email sultan"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"1\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "1"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"2\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "2"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"3\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "3"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"4\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "4"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"5\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "5"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"72\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "72"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"73\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "73"
+  },
+  {
+   "sev": "🟡",
+   "kind": "EXTRA LINK",
+   "msg": "\"next\" served in band \"(top)\", no origin link or button",
+   "band": 0,
+   "n": 1,
+   "text": "next"
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT TEXT",
+   "msg": "band \"(top)\": 0 origin → 17 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 17,
+   "hidden": 0
+  },
+  {
+   "sev": "🟡",
+   "kind": "COUNT IMAGES",
+   "msg": "band \"(top)\": 0 origin → 11 served visible",
+   "band": 0,
+   "origin": 0,
+   "eds": 11,
+   "hidden": 0
+  }
+ ],
+ "totals": {
+  "missingHeadings": 0,
+  "hiddenHeadings": 0,
+  "extraHeadings": 16,
+  "missingLinks": 0,
+  "hiddenLinks": 0,
+  "movedLinks": 0,
+  "extraLinks": 88,
+  "missingButtons": 0,
+  "hiddenButtons": 0,
+  "controlState": 0,
+  "countDeltas": 2,
+  "findings": 91,
+  "structural": 0,
+  "missing": 0,
+  "hidden": 0
+ },
+ "textBoxes": {
+  "origin": [
+   {
+    "x": 142,
+    "y": 115,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 287,
+    "y": 115,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 386,
+    "y": 115,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 115,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 568,
+    "y": 115,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 677,
+    "y": 115,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 774,
+    "y": 115,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 115,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 239,
+    "w": 310,
+    "h": 51
+   },
+   {
+    "x": 900,
+    "y": 671,
+    "w": 148,
+    "h": 28
+   },
+   {
+    "x": 910,
+    "y": 714,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 780,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 846,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 907,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 988,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 920,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1013,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 982,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1013,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1045,
+    "y": 1013,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1076,
+    "y": 1013,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1106,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1137,
+    "y": 1013,
+    "w": 11,
+    "h": 16
+   },
+   {
+    "x": 1171,
+    "y": 1013,
+    "w": 4,
+    "h": 16
+   },
+   {
+    "x": 922,
+    "y": 1044,
+    "w": 6,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1044,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 983,
+    "y": 1044,
+    "w": 7,
+    "h": 16
+   },
+   {
+    "x": 1011,
+    "y": 1044,
+    "w": 13,
+    "h": 16
+   },
+   {
+    "x": 1044,
+    "y": 1044,
+    "w": 11,
+    "h": 16
+   },
+   {
+    "x": 1074,
+    "y": 1044,
+    "w": 12,
+    "h": 16
+   },
+   {
+    "x": 1107,
+    "y": 1044,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1136,
+    "y": 1044,
+    "w": 12,
+    "h": 16
+   },
+   {
+    "x": 1169,
+    "y": 1044,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 921,
+    "y": 1075,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1075,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 982,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1013,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1042,
+    "y": 1075,
+    "w": 14,
+    "h": 16
+   },
+   {
+    "x": 1075,
+    "y": 1075,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 1106,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1138,
+    "y": 1075,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 159,
+    "y": 619,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 224,
+    "y": 619,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 289,
+    "y": 619,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 525,
+    "y": 619,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 599,
+    "y": 619,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 792,
+    "y": 619,
+    "w": 42,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 619,
+    "w": 167,
+    "h": 18
+   },
+   {
+    "x": 1028,
+    "y": 619,
+    "w": 37,
+    "h": 18
+   },
+   {
+    "x": 150,
+    "y": 675,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 205,
+    "y": 675,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 233,
+    "y": 675,
+    "w": 21,
+    "h": 18
+   },
+   {
+    "x": 254,
+    "y": 675,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 285,
+    "y": 714,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 373,
+    "y": 714,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 830,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 736,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 736,
+    "w": 140,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 758,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 758,
+    "w": 91,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 780,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 865,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 402,
+    "y": 865,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 981,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 887,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 887,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 909,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 909,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 931,
+    "w": 74,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1016,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 434,
+    "y": 1016,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1132,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1038,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1038,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1060,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1060,
+    "w": 97,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1082,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1167,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 415,
+    "y": 1167,
+    "w": 400,
+    "h": 18
+   },
+   {
+    "x": 285,
+    "y": 1187,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1283,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1209,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1209,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1231,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1231,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1253,
+    "w": 73,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1318,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 397,
+    "y": 1318,
+    "w": 177,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1434,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1340,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1340,
+    "w": 138,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1362,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1362,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1384,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1469,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 457,
+    "y": 1469,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1585,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1491,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1491,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1513,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1513,
+    "w": 95,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1535,
+    "w": 68,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1620,
+    "w": 137,
+    "h": 18
+   },
+   {
+    "x": 422,
+    "y": 1620,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1736,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1642,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1642,
+    "w": 151,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1664,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1664,
+    "w": 106,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1686,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1771,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 408,
+    "y": 1771,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1887,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1793,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1793,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1815,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1815,
+    "w": 93,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1837,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1922,
+    "w": 137,
+    "h": 18
+   },
+   {
+    "x": 422,
+    "y": 1922,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 2038,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1944,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 1944,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1966,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 1966,
+    "w": 95,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1988,
+    "w": 95,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2073,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 391,
+    "y": 2073,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 2189,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2095,
+    "w": 41,
+    "h": 16
+   },
+   {
+    "x": 326,
+    "y": 2095,
+    "w": 193,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2117,
+    "w": 20,
+    "h": 16
+   },
+   {
+    "x": 305,
+    "y": 2117,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2139,
+    "w": 77,
+    "h": 16
+   },
+   {
+    "x": 173,
+    "y": 2231,
+    "w": 4,
+    "h": 13
+   },
+   {
+    "x": 207,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 242,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 276,
+    "y": 2231,
+    "w": 7,
+    "h": 13
+   },
+   {
+    "x": 312,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 335,
+    "y": 2231,
+    "w": 8,
+    "h": 13
+   },
+   {
+    "x": 357,
+    "y": 2231,
+    "w": 12,
+    "h": 13
+   },
+   {
+    "x": 392,
+    "y": 2231,
+    "w": 12,
+    "h": 13
+   },
+   {
+    "x": 418,
+    "y": 2231,
+    "w": 24,
+    "h": 13
+   },
+   {
+    "x": 1246,
+    "y": 113,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 166,
+    "y": -353,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 363,
+    "y": -353,
+    "w": 125,
+    "h": 18
+   },
+   {
+    "x": 363,
+    "y": -329,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 560,
+    "y": -353,
+    "w": 86,
+    "h": 18
+   },
+   {
+    "x": 560,
+    "y": -329,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 756,
+    "y": -353,
+    "w": 39,
+    "h": 18
+   },
+   {
+    "x": 1065,
+    "y": -227,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 1097,
+    "y": -108,
+    "w": 134,
+    "h": 16
+   },
+   {
+    "x": 1101,
+    "y": -80,
+    "w": 124,
+    "h": 16
+   },
+   {
+    "x": 1072,
+    "y": -52,
+    "w": 135,
+    "h": 16
+   },
+   {
+    "x": 1212,
+    "y": -52,
+    "w": 43,
+    "h": 16
+   },
+   {
+    "x": 620,
+    "y": 2330,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2370,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2410,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2450,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2490,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2530,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2330,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2370,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2410,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2450,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2490,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 1110,
+    "y": 2334,
+    "w": 169,
+    "h": 18
+   }
+  ],
+  "eds": [
+   {
+    "x": 142,
+    "y": 115,
+    "w": 113,
+    "h": 18
+   },
+   {
+    "x": 287,
+    "y": 115,
+    "w": 67,
+    "h": 18
+   },
+   {
+    "x": 386,
+    "y": 115,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 473,
+    "y": 115,
+    "w": 62,
+    "h": 18
+   },
+   {
+    "x": 568,
+    "y": 115,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 677,
+    "y": 115,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 774,
+    "y": 115,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 115,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 980,
+    "y": 134,
+    "w": 48,
+    "h": 18
+   },
+   {
+    "x": 142,
+    "y": 239,
+    "w": 310,
+    "h": 51
+   },
+   {
+    "x": 900,
+    "y": 671,
+    "w": 148,
+    "h": 28
+   },
+   {
+    "x": 910,
+    "y": 714,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 780,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 846,
+    "w": 54,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 907,
+    "w": 51,
+    "h": 18
+   },
+   {
+    "x": 910,
+    "y": 988,
+    "w": 244,
+    "h": 18
+   },
+   {
+    "x": 920,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1013,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 982,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1013,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1045,
+    "y": 1013,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1076,
+    "y": 1013,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1106,
+    "y": 1013,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1137,
+    "y": 1013,
+    "w": 11,
+    "h": 16
+   },
+   {
+    "x": 1171,
+    "y": 1013,
+    "w": 4,
+    "h": 16
+   },
+   {
+    "x": 922,
+    "y": 1044,
+    "w": 6,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1044,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 983,
+    "y": 1044,
+    "w": 7,
+    "h": 16
+   },
+   {
+    "x": 1011,
+    "y": 1044,
+    "w": 13,
+    "h": 16
+   },
+   {
+    "x": 1044,
+    "y": 1044,
+    "w": 11,
+    "h": 16
+   },
+   {
+    "x": 1074,
+    "y": 1044,
+    "w": 12,
+    "h": 16
+   },
+   {
+    "x": 1107,
+    "y": 1044,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 1136,
+    "y": 1044,
+    "w": 12,
+    "h": 16
+   },
+   {
+    "x": 1169,
+    "y": 1044,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 921,
+    "y": 1075,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 952,
+    "y": 1075,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 982,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1013,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1042,
+    "y": 1075,
+    "w": 14,
+    "h": 16
+   },
+   {
+    "x": 1075,
+    "y": 1075,
+    "w": 9,
+    "h": 16
+   },
+   {
+    "x": 1106,
+    "y": 1075,
+    "w": 10,
+    "h": 16
+   },
+   {
+    "x": 1138,
+    "y": 1075,
+    "w": 8,
+    "h": 16
+   },
+   {
+    "x": 159,
+    "y": 619,
+    "w": 65,
+    "h": 18
+   },
+   {
+    "x": 224,
+    "y": 619,
+    "w": 36,
+    "h": 18
+   },
+   {
+    "x": 289,
+    "y": 619,
+    "w": 236,
+    "h": 18
+   },
+   {
+    "x": 525,
+    "y": 619,
+    "w": 38,
+    "h": 18
+   },
+   {
+    "x": 600,
+    "y": 619,
+    "w": 193,
+    "h": 18
+   },
+   {
+    "x": 793,
+    "y": 619,
+    "w": 41,
+    "h": 18
+   },
+   {
+    "x": 861,
+    "y": 619,
+    "w": 167,
+    "h": 18
+   },
+   {
+    "x": 1028,
+    "y": 619,
+    "w": 37,
+    "h": 18
+   },
+   {
+    "x": 150,
+    "y": 675,
+    "w": 55,
+    "h": 18
+   },
+   {
+    "x": 205,
+    "y": 675,
+    "w": 28,
+    "h": 18
+   },
+   {
+    "x": 233,
+    "y": 675,
+    "w": 21,
+    "h": 18
+   },
+   {
+    "x": 254,
+    "y": 675,
+    "w": 27,
+    "h": 18
+   },
+   {
+    "x": 285,
+    "y": 714,
+    "w": 88,
+    "h": 18
+   },
+   {
+    "x": 373,
+    "y": 714,
+    "w": 175,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 830,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 736,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 736,
+    "w": 143,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 758,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 758,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 780,
+    "w": 82,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 865,
+    "w": 117,
+    "h": 18
+   },
+   {
+    "x": 402,
+    "y": 865,
+    "w": 277,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 981,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 887,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 887,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 909,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 909,
+    "w": 111,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 931,
+    "w": 74,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1016,
+    "w": 149,
+    "h": 18
+   },
+   {
+    "x": 434,
+    "y": 1016,
+    "w": 290,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1132,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1038,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1038,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1060,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1060,
+    "w": 100,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1082,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1167,
+    "w": 130,
+    "h": 18
+   },
+   {
+    "x": 415,
+    "y": 1167,
+    "w": 400,
+    "h": 18
+   },
+   {
+    "x": 285,
+    "y": 1187,
+    "w": 46,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1283,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1209,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1209,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1231,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1231,
+    "w": 112,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1253,
+    "w": 73,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1318,
+    "w": 112,
+    "h": 18
+   },
+   {
+    "x": 397,
+    "y": 1318,
+    "w": 177,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1434,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1340,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1340,
+    "w": 141,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1362,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1362,
+    "w": 91,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1384,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1469,
+    "w": 172,
+    "h": 18
+   },
+   {
+    "x": 457,
+    "y": 1469,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1585,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1491,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1491,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1513,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1513,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1535,
+    "w": 68,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1620,
+    "w": 137,
+    "h": 18
+   },
+   {
+    "x": 422,
+    "y": 1620,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1736,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1642,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1642,
+    "w": 155,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1664,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1664,
+    "w": 109,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1686,
+    "w": 85,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1771,
+    "w": 123,
+    "h": 18
+   },
+   {
+    "x": 408,
+    "y": 1771,
+    "w": 254,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 1887,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1793,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1793,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1815,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1815,
+    "w": 96,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1837,
+    "w": 94,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1922,
+    "w": 137,
+    "h": 18
+   },
+   {
+    "x": 422,
+    "y": 1922,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 2038,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1944,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 1944,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1966,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 1966,
+    "w": 98,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 1988,
+    "w": 95,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2073,
+    "w": 106,
+    "h": 18
+   },
+   {
+    "x": 391,
+    "y": 2073,
+    "w": 53,
+    "h": 18
+   },
+   {
+    "x": 705,
+    "y": 2189,
+    "w": 113,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2095,
+    "w": 38,
+    "h": 16
+   },
+   {
+    "x": 323,
+    "y": 2095,
+    "w": 196,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2117,
+    "w": 17,
+    "h": 16
+   },
+   {
+    "x": 302,
+    "y": 2117,
+    "w": 97,
+    "h": 16
+   },
+   {
+    "x": 285,
+    "y": 2139,
+    "w": 77,
+    "h": 16
+   },
+   {
+    "x": 173,
+    "y": 2231,
+    "w": 4,
+    "h": 13
+   },
+   {
+    "x": 207,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 242,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 276,
+    "y": 2231,
+    "w": 7,
+    "h": 13
+   },
+   {
+    "x": 312,
+    "y": 2231,
+    "w": 6,
+    "h": 13
+   },
+   {
+    "x": 335,
+    "y": 2231,
+    "w": 8,
+    "h": 13
+   },
+   {
+    "x": 357,
+    "y": 2231,
+    "w": 12,
+    "h": 13
+   },
+   {
+    "x": 392,
+    "y": 2231,
+    "w": 12,
+    "h": 13
+   },
+   {
+    "x": 418,
+    "y": 2231,
+    "w": 24,
+    "h": 13
+   },
+   {
+    "x": 1246,
+    "y": 113,
+    "w": 43,
+    "h": 18
+   },
+   {
+    "x": 158,
+    "y": -360,
+    "w": 76,
+    "h": 16
+   },
+   {
+    "x": 355,
+    "y": -360,
+    "w": 108,
+    "h": 16
+   },
+   {
+    "x": 355,
+    "y": -336,
+    "w": 39,
+    "h": 16
+   },
+   {
+    "x": 552,
+    "y": -360,
+    "w": 75,
+    "h": 16
+   },
+   {
+    "x": 552,
+    "y": -336,
+    "w": 45,
+    "h": 16
+   },
+   {
+    "x": 748,
+    "y": -360,
+    "w": 34,
+    "h": 16
+   },
+   {
+    "x": 1006,
+    "y": -392,
+    "w": 62,
+    "h": 16
+   },
+   {
+    "x": 1006,
+    "y": -304,
+    "w": 59,
+    "h": 16
+   },
+   {
+    "x": 1019,
+    "y": -215,
+    "w": 88,
+    "h": 16
+   },
+   {
+    "x": 620,
+    "y": 2330,
+    "w": 59,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2370,
+    "w": 89,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2410,
+    "w": 118,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2450,
+    "w": 146,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2490,
+    "w": 82,
+    "h": 18
+   },
+   {
+    "x": 620,
+    "y": 2530,
+    "w": 77,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2330,
+    "w": 158,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2370,
+    "w": 122,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2410,
+    "w": 140,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2450,
+    "w": 52,
+    "h": 18
+   },
+   {
+    "x": 870,
+    "y": 2490,
+    "w": 71,
+    "h": 18
+   },
+   {
+    "x": 1110,
+    "y": 2334,
+    "w": 169,
+    "h": 18
+   }
+  ]
+ }
+}

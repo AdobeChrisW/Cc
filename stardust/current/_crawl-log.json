@@ -1,0 +1,1345 @@
+{
+  "discovery": {
+    "fetchTechnique": "chrome",
+    "count": 36,
+    "selection": "pages",
+    "max": 0,
+    "concurrency": 2
+  },
+  "consent": {
+    "method": "auto"
+  },
+  "favicon": {
+    "url": "https://www.cliffordchance.com/content/dam/cliffordchance/icons/cc-Favicon.png",
+    "file": "assets/favicon.png"
+  },
+  "crawl": {
+    "failures": [],
+    "degraded": [],
+    "pageTimeoutMs": 120000
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "dynamicSurface": {
+    "pages": 36,
+    "pagesWithSameSiteData": 36,
+    "pagesWithSearchForm": 0,
+    "pagesHydrated": 0,
+    "truncatedPages": 0,
+    "endpoints": [
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}.json",
+        "query": [],
+        "resourceType": "xhr",
+        "contentType": "application/x-javascript",
+        "sameSite": false,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/4ee03e1e-f127-4127-b0b8-88a1e8b4c252.json",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cliffordchance.com",
+        "path": "/cc/ipidentifier",
+        "query": [
+          "cb"
+        ],
+        "resourceType": "xhr",
+        "contentType": null,
+        "sameSite": true,
+        "example": "https://www.cliffordchance.com/cc/ipidentifier",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/consent/{uuid}/{uuid}/en.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/x-javascript",
+        "sameSite": false,
+        "example": "https://cdn-ukwest.onetrust.com/consent/4ee03e1e-f127-4127-b0b8-88a1e8b4c252/3f7cf2aa-c6a9-4ef6-9bc4-bdf53e1283ea/en.json",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otFlat.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otFlat.json",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "application/json",
+        "sameSite": false,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/v2/otPcCenter.json",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "cdn-ukwest.onetrust.com",
+        "path": "/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "query": [],
+        "resourceType": "fetch",
+        "contentType": "text/css",
+        "sameSite": false,
+        "example": "https://cdn-ukwest.onetrust.com/scripttemplates/202210.1.0/assets/otCommonStyles.css",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "POST",
+        "host": "px.ads.linkedin.com",
+        "path": "/wa/",
+        "query": [
+          "fmt",
+          "medium"
+        ],
+        "resourceType": "fetch",
+        "contentType": null,
+        "sameSite": false,
+        "example": "https://px.ads.linkedin.com/wa/",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cliffordchance.com",
+        "path": "/content/cliffordchance/search-2019/search-2019-results.html",
+        "query": [
+          "_charset_",
+          "c",
+          "date",
+          "exact",
+          "facets",
+          "options",
+          "page",
+          "pageitems",
+          "path",
+          "query",
+          "sort"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.cliffordchance.com/content/cliffordchance/search-2019/search-2019-results.html",
+        "pages": 30,
+        "examples": [
+          "people-and-places-people-lawyers-ae-greg-jehle-html",
+          "people-and-places-people-lawyers-ae-callum-gribbin-html",
+          "people-and-places-people-lawyers-ae-inaamul-laher-html"
+        ]
+      },
+      {
+        "method": "GET",
+        "host": "www.cliffordchance.com",
+        "path": "/search-2019/search-2019-results.html",
+        "query": [
+          "_charset_",
+          "c",
+          "date",
+          "exact",
+          "facets",
+          "options",
+          "page",
+          "pageitems",
+          "path",
+          "query",
+          "sort"
+        ],
+        "resourceType": "xhr",
+        "contentType": "text/html",
+        "sameSite": true,
+        "example": "https://www.cliffordchance.com/search-2019/search-2019-results.html",
+        "pages": 30,
+        "examples": [
+          "people-and-places-people-lawyers-ae-greg-jehle-html",
+          "people-and-places-people-lawyers-ae-callum-gribbin-html",
+          "people-and-places-people-lawyers-ae-inaamul-laher-html"
+        ]
+      }
+    ],
+    "thirdPartyScriptHosts": [
+      {
+        "host": "assets.adobedtm.com",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "host": "cdn-ukwest.onetrust.com",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "host": "rum.hlx.page",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "host": "global.oktacdn.com",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "host": "snap.licdn.com",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "host": "siteimproveanalytics.com",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      }
+    ],
+    "frameworkHints": [],
+    "globalState": [
+      {
+        "name": "dataLayer",
+        "pages": 36,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      }
+    ],
+    "formTargets": [
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people.html",
+        "method": "get",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "fname",
+          "lname",
+          "tags",
+          "office"
+        ],
+        "pages": 6,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 6,
+        "examples": [
+          "people-and-places-people-lawyers-gb-html",
+          "people-and-places-people-lawyers-it-html",
+          "people-and-places-people-lawyers-jp-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-greg-jehle-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-callum-gribbin-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/partners/ae/inaamul-laher.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-inaamul-laher-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-stephen-chance-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-damon-dae-il-kim-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-jonathan-roux-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-mhairi-cruickshank-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-josh-morrison-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-aishah-bashir-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-tanvi-pahwa-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-sami-rahim-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-stavros-paterakis-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-sophie-larsen-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-victoria-st-amour-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-nicole-buncher-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-marya-manna-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-saby-mahmud-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-marius-fritz-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-belinda-brady-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-terrence-moloney-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-serena-chang-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-maya-al-qazaz-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-nabeela-afifi-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-pearl-mahaga-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-alekhya-prakash-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-adil-tirmizey-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-ibrahim-hassan-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-daniel-corban-html"
+        ]
+      },
+      {
+        "action": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html",
+        "method": "post",
+        "sameOrigin": true,
+        "search": false,
+        "fieldNames": [
+          "username",
+          "password",
+          "remember"
+        ],
+        "pages": 1,
+        "examples": [
+          "people-and-places-people-lawyers-ae-matthew-judkins-html"
+        ]
+      }
+    ]
+  },
+  "runs": [
+    {
+      "at": "2026-12-07T11:17:01.868Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 100,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 3
+      },
+      "crawl": {
+        "failures": [
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/gb.html",
+            "slug": "people-and-places-people-lawyers-gb-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-07T11:03:38.310Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/it.html",
+            "slug": "people-and-places-people-lawyers-it-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-07T11:03:39.998Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/jp.html",
+            "slug": "people-and-places-people-lawyers-jp-html",
+            "errorClass": "BotChallenge",
+            "message": "bot-management challenge not cleared: HTTP 403 + CloudFront/AWS WAF edge signature (server/x-cache)",
+            "at": "2026-12-07T11:03:40.386Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/sg.html",
+            "slug": "people-and-places-people-lawyers-sg-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-07T11:05:28.020Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/tr.html",
+            "slug": "people-and-places-people-lawyers-tr-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-07T11:05:36.272Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/us.html",
+            "slug": "people-and-places-people-lawyers-us-html",
+            "errorClass": "TimeoutError",
+            "message": "page deadline 60 s exceeded (--page-timeout)",
+            "at": "2026-12-07T11:05:43.798Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/inaamul-laher.html",
+            "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+            "errorClass": "Error",
+            "message": "page.goto: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.686Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/callum-gribbin.html",
+            "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+            "errorClass": "Error",
+            "message": "page.goto: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.703Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/greg-jehle.html",
+            "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+            "errorClass": "Error",
+            "message": "page.waitForTimeout: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.722Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stephen-chance.html",
+            "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Protocol error (Target.createTarget): Failed to open a new tab",
+            "at": "2026-12-07T11:17:01.734Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/damon-dae-il-kim.html",
+            "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Protocol error (Target.createTarget): Failed to open a new tab",
+            "at": "2026-12-07T11:17:01.736Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/jonathan-roux.html",
+            "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Protocol error (Target.createTarget): Failed to open a new tab",
+            "at": "2026-12-07T11:17:01.740Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/mhairi-cruickshank.html",
+            "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Protocol error (Target.createTarget): Failed to open a new tab",
+            "at": "2026-12-07T11:17:01.743Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/josh-morrison.html",
+            "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Protocol error (Target.createTarget): Failed to open a new tab",
+            "at": "2026-12-07T11:17:01.743Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/aishah-bashir.html",
+            "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-dxZ5V3 --remote-debugging-pipe --no-startup-window\n<launched> pid=475\n[pid=475][err] [1207/110202.479841:WARNING:chrome/app/chrome_main_linux.cc:84] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA\n[pid=475][err] [475:494:1207/110202.784619:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.785420:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.798033:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825011:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825073:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825095:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.835254:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867248:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867351:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867361:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.628905:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.664694:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.664805:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.664803:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.664833:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.670426:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672684:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672707:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.673285:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673300:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673354:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110203.673387:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:475:1207/110203.677939:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.677990:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.678037:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.678206:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: \n[pid=475][err] [475:475:1207/110203.679566:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.679921:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.679980:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [525:532:1207/110204.394294:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110207.741309:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110209.930347:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110210.551918:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [475:475:1207/110403.928414:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110503.574604:ERROR:services/on_device_model/public/cpp/service_client.cc:37] Unexpected on_device_model service disconnect; reason: 1, description: Error loading backend.\n[pid=475][err] [475:475:1207/110606.840115:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110806.912069:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111007.257939:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111620.885367:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475] <gracefully close start>",
+            "at": "2026-12-07T11:17:01.758Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/tanvi-pahwa.html",
+            "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-dxZ5V3 --remote-debugging-pipe --no-startup-window\n<launched> pid=475\n[pid=475][err] [1207/110202.479841:WARNING:chrome/app/chrome_main_linux.cc:84] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA\n[pid=475][err] [475:494:1207/110202.784619:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.785420:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.798033:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825011:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825073:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825095:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.835254:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867248:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867351:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867361:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.628905:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.664694:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.664805:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.664803:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.664833:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.670426:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672684:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672707:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.673285:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673300:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673354:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110203.673387:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:475:1207/110203.677939:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.677990:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.678037:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.678206:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: \n[pid=475][err] [475:475:1207/110203.679566:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.679921:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.679980:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [525:532:1207/110204.394294:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110207.741309:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110209.930347:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110210.551918:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [475:475:1207/110403.928414:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110503.574604:ERROR:services/on_device_model/public/cpp/service_client.cc:37] Unexpected on_device_model service disconnect; reason: 1, description: Error loading backend.\n[pid=475][err] [475:475:1207/110606.840115:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110806.912069:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111007.257939:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111620.885367:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475] <gracefully close start>",
+            "at": "2026-12-07T11:17:01.758Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sami-rahim.html",
+            "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed\nBrowser logs:\n\n<launching> /opt/google/chrome/chrome --disable-field-trial-config --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-back-forward-cache --disable-breakpad --disable-component-extensions-with-background-pages --disable-component-update --no-default-browser-check --disable-default-apps --disable-dev-shm-usage --disable-edgeupdater --disable-extensions --disable-features=AvoidUnnecessaryBeforeUnloadCheckSync,DestroyProfileOnBrowserClose,HttpsUpgrades,HttpsFirstBalancedModeAutoEnable,LensOverlay,MediaRouter,PaintHolding,ThirdPartyStoragePartitioning,AvoidCorsURLLoaderRestartOnRedirect,TcpPortRandomizationWin,OptimizationHints,NetworkTimeServiceQuerying,AimEnabled,PreconnectToSearch,msForceBrowserSignIn,msEdgeUpdateLaunchServicesPreferredVersion --enable-features=CDPScreenshotNewSurface,SkipListAccountsWithoutGaiaCookies --allow-pre-commit-input --disable-hang-monitor --disable-ipc-flooding-protection --disable-popup-blocking --disable-prompt-on-repost --disable-renderer-backgrounding --disable-updater-scheduler --force-color-profile=srgb --metrics-recording-only --no-first-run --password-store=basic --use-mock-keychain --no-service-autorun --disable-search-engine-choice-screen --unsafely-disable-devtools-self-xss-warnings --enable-unsafe-swiftshader --edge-skip-compat-layer-relaunch --disable-stack-profiler --disable-infobars --disable-sync --do-not-de-elevate --headless --hide-scrollbars --mute-audio --blink-settings=primaryHoverType=2,availableHoverTypes=2,primaryPointerType=4,availablePointerTypes=4 --no-sandbox --user-data-dir=/tmp/playwright_chromiumdev_profile-dxZ5V3 --remote-debugging-pipe --no-startup-window\n<launched> pid=475\n[pid=475][err] [1207/110202.479841:WARNING:chrome/app/chrome_main_linux.cc:84] Read channel stable from /opt/google/chrome/CHROME_VERSION_EXTRA\n[pid=475][err] [475:494:1207/110202.784619:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.785420:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.798033:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825011:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825073:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110202.825095:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110202.835254:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867248:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867351:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:499:1207/110202.867361:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.628905:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.664694:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.664805:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.664803:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.664833:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.670426:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672684:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.672707:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.673285:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673300:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:494:1207/110203.673354:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:494:1207/110203.673387:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Failed to connect to socket /run/dbus/system_bus_socket: No such file or directory\n[pid=475][err] [475:475:1207/110203.677939:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:475:1207/110203.677990:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.678037:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.678206:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.Properties.GetAll: object_path= /org/freedesktop/UPower/devices/DisplayDevice: unknown error type: \n[pid=475][err] [475:475:1207/110203.679566:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [475:494:1207/110203.679921:ERROR:dbus/bus.cc:406] Failed to connect to the bus: Could not parse server address: Unknown address type (examples of valid types are \"tcp\" and on UNIX \"unix\")\n[pid=475][err] [475:475:1207/110203.679980:ERROR:dbus/object_proxy.cc:572] Failed to call method: org.freedesktop.DBus.NameHasOwner: object_path= /org/freedesktop/DBus: unknown error type: \n[pid=475][err] [525:532:1207/110204.394294:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110207.741309:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110209.930347:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [525:532:1207/110210.551918:ERROR:net/socket/ssl_client_socket_impl.cc:949] handshake failed; returned -1, SSL error code 1, net_error -183\n[pid=475][err] [475:475:1207/110403.928414:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110503.574604:ERROR:services/on_device_model/public/cpp/service_client.cc:37] Unexpected on_device_model service disconnect; reason: 1, description: Error loading backend.\n[pid=475][err] [475:475:1207/110606.840115:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/110806.912069:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111007.257939:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475][err] [475:475:1207/111620.885367:ERROR:chrome/browser/ui/views/user_education/impl/browser_user_education_interface_impl.cc:186] Attempting to show IPH IPH_ExtensionsZeroStatePromo before browser initialization complete; IPH will not be shown.\n[pid=475] <gracefully close start>",
+            "at": "2026-12-07T11:17:01.760Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/stavros-paterakis.html",
+            "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.760Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/sophie-larsen.html",
+            "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.760Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/victoria-st-amour.html",
+            "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.760Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nicole-buncher.html",
+            "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.761Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marya-manna.html",
+            "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.761Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/saby-mahmud.html",
+            "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.761Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/marius-fritz.html",
+            "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.761Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/cheuk-yin-cheung.html",
+            "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.761Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/belinda-brady.html",
+            "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.762Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/terrence-moloney.html",
+            "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.762Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/serena-chang.html",
+            "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.762Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/maya-al-qazaz.html",
+            "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.762Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/nabeela-afifi.html",
+            "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/pearl-mahaga.html",
+            "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/alekhya-prakash.html",
+            "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/adil-tirmizey.html",
+            "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/ibrahim-hassan.html",
+            "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/daniel-corban.html",
+            "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          },
+          {
+            "url": "https://www.cliffordchance.com/people_and_places/people/lawyers/ae/matthew-judkins.html",
+            "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+            "errorClass": "Error",
+            "message": "browserContext.newPage: Target page, context or browser has been closed",
+            "at": "2026-12-07T11:17:01.763Z"
+          }
+        ],
+        "degraded": [],
+        "pageTimeoutMs": 60000
+      }
+    },
+    {
+      "at": "2026-12-07T11:22:44.867Z",
+      "discovery": {
+        "fetchTechnique": "chrome",
+        "count": 36,
+        "selection": "pages",
+        "max": 0,
+        "concurrency": 2
+      },
+      "crawl": {
+        "failures": [],
+        "degraded": [],
+        "pageTimeoutMs": 120000
+      }
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "home-html",
+      "verdict": "ok",
+      "notes": "Rendered home; hero carousel slide 1 \"Investing in the United States through cross-border M&A\" matches headings[0] (other headings are carousel slides). Logo visible. OneTrust cookie banner overlays bottom of hero. Hero/thought-leadership/news imagery present in record."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-html",
+      "verdict": "suspect",
+      "notes": "Rendered People page (redirect), \"People & places\" hero + Find a person form match headings. Logo visible. Results list is EMPTY in pixels (pagination shows \"Results 2321-2214 of 2214\", out of range) while record lists ~29 portrait imgs; hero photo (likely CSS background) not in media.imgs. OneTrust cookie banner overlays the form/results area."
+    },
+    {
+      "slug": "people-and-places-people-partners-html",
+      "verdict": "suspect",
+      "notes": "Rendered People page (redirect), \"People & places\" hero + Find a person form match headings. Logo visible. Results list is EMPTY in pixels (pagination shows \"Results 2321-2214 of 2214\", out of range) while record lists ~29 portrait imgs; hero photo (likely CSS background) not in media.imgs. No cookie banner. Pixel-identical to lawyers-gb."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-gb-html",
+      "verdict": "suspect",
+      "notes": "Rendered People page (redirect), \"People & places\" hero + Find a person form match headings. Logo visible. Results list is EMPTY in pixels (pagination shows \"Results 2321-2214 of 2214\", out of range) while record lists ~29 portrait imgs; hero photo (likely CSS background) not in media.imgs. No cookie banner. Pixel-identical to partners."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adil-tirmizey-html",
+      "verdict": "ok",
+      "notes": "Name/title (Adil Tirmizey, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-adrian-low-html",
+      "verdict": "ok",
+      "notes": "Name/title match. No portrait (placeholder blurred hero only), consistent with record (logo-only imgs). Minimal page: contact card only."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ahmed-shafiek-html",
+      "verdict": "ok",
+      "notes": "Name/title (Ahmed Shafiek, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-aishah-bashir-html",
+      "verdict": "ok",
+      "notes": "Name/title (Aishah Bashir, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-alekhya-prakash-html",
+      "verdict": "ok",
+      "notes": "Name/title (Alekhya Prakash, Counsel) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-angad-chaturvedi-html",
+      "verdict": "ok",
+      "notes": "Name/title (Angad Chaturvedi, Counsel) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-belinda-brady-html",
+      "verdict": "ok",
+      "notes": "Name/title (Belinda Brady, Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-callum-gribbin-html",
+      "verdict": "ok",
+      "notes": "Name/title (Callum Gribbin, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-cheuk-yin-cheung-html",
+      "verdict": "ok",
+      "notes": "Name/title (Cheuk yin Cheung, Head of Structured Products – Middle East) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-damon-dae-il-kim-html",
+      "verdict": "ok",
+      "notes": "Name/title (Damon Dae-Il Kim, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-daniel-corban-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible. Minimal page: contact card only (consistent with headings[2] Contact details)."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-emma-milne-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible. Minimal page: contact card only."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gareth-dray-html",
+      "verdict": "ok",
+      "notes": "Name/title (Gareth Dray, Legal Director, M&A) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gavin-goodwin-html",
+      "verdict": "ok",
+      "notes": "Name and title (Global Chief Operating Officer) match; finalUrl is /directors/ not /lawyers/ae/. Portrait visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-gibbs-johnson-html",
+      "verdict": "ok",
+      "notes": "Name/title (Gibbs Johnson, Consultant) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-greg-jehle-html",
+      "verdict": "ok",
+      "notes": "Name/title (Greg Jehle, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-html",
+      "verdict": "suspect",
+      "notes": "/ae/ directory URL redirects to the same People page; same empty results list (out-of-range pagination) as other directory captures. Logo visible, no cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ibrahim-hassan-html",
+      "verdict": "ok",
+      "notes": "Name/title (Ibrahim Hassan, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-ilaria-ribis-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible. Minimal page: contact card with email only."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-inaamul-laher-html",
+      "verdict": "ok",
+      "notes": "Name/Partner match; finalUrl under /partners/ae/. Portrait, bio lead, long experience list visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-james-dadford-html",
+      "verdict": "ok",
+      "notes": "Name/title (James Dadford, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-jonathan-roux-html",
+      "verdict": "ok",
+      "notes": "Name/title (Jonathan Roux, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-josh-morrison-html",
+      "verdict": "ok",
+      "notes": "Name/title (Josh Morrison, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-kimberly-ng-html",
+      "verdict": "ok",
+      "notes": "Name/title (Kimberly Ng, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marius-fritz-html",
+      "verdict": "ok",
+      "notes": "Name/title (Marius Fritz, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-marya-manna-html",
+      "verdict": "ok",
+      "notes": "Name/title (Marya Manna, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-massimiliano-valli-html",
+      "verdict": "ok",
+      "notes": "Name/title (Massimiliano Valli, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-matthew-judkins-html",
+      "verdict": "ok",
+      "notes": "Name/title (Matthew Judkins, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-maya-al-qazaz-html",
+      "verdict": "ok",
+      "notes": "Name/title (Maya Al Qazaz, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-mhairi-cruickshank-html",
+      "verdict": "ok",
+      "notes": "Name/title (Mhairi Cruickshank, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nabeela-afifi-html",
+      "verdict": "ok",
+      "notes": "Name/title (Nabeela Afifi, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nader-koudsi-html",
+      "verdict": "ok",
+      "notes": "Name/title (Nader Koudsi, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicholas-chan-html",
+      "verdict": "ok",
+      "notes": "Name/title (Nicholas Chan, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-nicole-buncher-html",
+      "verdict": "ok",
+      "notes": "Name/title (Nicole Buncher, Counsel) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-noor-alkooheji-html",
+      "verdict": "ok",
+      "notes": "Pixels and h1 read \"Noor Al Kooheji\" (title tag \"Noor AlKooheji\"). Portrait visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-oonagh-mccullagh-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible. Minimal page: contact card only."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-paul-langley-html",
+      "verdict": "ok",
+      "notes": "Name/title (Paul Langley, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-pearl-mahaga-html",
+      "verdict": "ok",
+      "notes": "Name/title (Pearl Mahaga, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-prachi-trivedi-html",
+      "verdict": "ok",
+      "notes": "Name/title (Prachi Trivedi, Counsel) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-rachael-petersen-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible; bio lead matches headings[2] (text says \"Peterson\"). Short page."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-saby-mahmud-html",
+      "verdict": "ok",
+      "notes": "Name/title match. No portrait shown, consistent with record (logo-only imgs). News list visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sami-rahim-html",
+      "verdict": "ok",
+      "notes": "Name/title (Sami Rahim, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-serena-chang-html",
+      "verdict": "ok",
+      "notes": "Name/title (Serena Chang, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sher-khan-html",
+      "verdict": "ok",
+      "notes": "Name/title (Sher Khan, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sima-al-baterni-html",
+      "verdict": "ok",
+      "notes": "Name/title (Sima Al Baterni, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-sophie-larsen-html",
+      "verdict": "ok",
+      "notes": "Name/title (Sophie Larsen, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stavros-paterakis-html",
+      "verdict": "ok",
+      "notes": "Name/title (Stavros Paterakis, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-stephen-chance-html",
+      "verdict": "ok",
+      "notes": "Name/title (Stephen Chance, Head of Asset Finance, MENA) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-suzanne-dand-html",
+      "verdict": "ok",
+      "notes": "Name/title (Suzanne Dand, Senior Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tanvi-pahwa-html",
+      "verdict": "ok",
+      "notes": "Name/title (Tanvi Pahwa, Associate) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-terrence-moloney-html",
+      "verdict": "ok",
+      "notes": "Name/title match incl. \"U.S. Counsel (Registered Foreign Lawyer)*\". Portrait visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tom-lloyd-html",
+      "verdict": "ok",
+      "notes": "Name/title (Tom Lloyd, Counsel) match; portrait and logo visible; \"News and client work\" section visible. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-tosin-murana-html",
+      "verdict": "ok",
+      "notes": "Name/title (Tosin Murana, Senior Associate) match; portrait and logo visible; bio lead matches headings[2]. No cookie banner."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-vany-attarian-html",
+      "verdict": "ok",
+      "notes": "Name/title match. No portrait shown, consistent with record (logo-only imgs). News list visible."
+    },
+    {
+      "slug": "people-and-places-people-lawyers-ae-victoria-st-amour-html",
+      "verdict": "ok",
+      "notes": "Name/title match, portrait visible; bio lead matches headings[2]. Shows Briefings + Blog articles instead of News list."
+    }
+  ],
+  "visionCheckNote": "45 directory urls share one redirect target (people.html, identical content hash); 3 of them checked visually. Directory suspect = empty result list as the live page hydrates it (pager past the last page); replicated as captured."
+}
